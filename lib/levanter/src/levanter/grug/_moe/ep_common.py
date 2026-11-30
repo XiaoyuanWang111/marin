@@ -164,6 +164,36 @@ def _prefix_cap_counts(counts: Int[Array, "*batch E"], *, capacity: int | Int[Ar
     return jnp.minimum(counts, jnp.maximum(jnp.asarray(capacity, dtype=jnp.int32) - starts, 0))
 
 
+def _receiver_ranks(
+    received_experts: Int[Array, " N"],
+    *,
+    local_experts: int,
+) -> Int[Array, " N"]:
+    expert_indicators = jax.nn.one_hot(received_experts, local_experts, dtype=jnp.int32)
+    inclusive_counts = jnp.cumsum(expert_indicators, axis=0, dtype=jnp.int32)
+    return jnp.sum((inclusive_counts - 1) * expert_indicators, axis=1, dtype=jnp.int32)
+
+
+def _proportional_cap_counts(counts: Int[Array, "E"], *, capacity: Int[Array, ""]) -> Int[Array, "E"]:
+    """Scale ``counts`` to sum to ``min(sum(counts), capacity)``, each to within one of its proportional share.
+
+    Each count keeps the floor of ``count * budget / total``. The slots the floors leave go one each to the counts
+    with the largest remainders, the first in order among equal remainders. Under capacity every count is kept whole.
+    """
+    total = jnp.sum(counts, dtype=jnp.int32)
+    budget = jnp.minimum(total, capacity)
+    # `count * budget` reaches 2**36 on a shard of 262,144 assignments.
+    with jax.enable_x64():
+        scaled = counts.astype(jnp.int64) * budget.astype(jnp.int64)
+        divisor = jnp.maximum(total, 1).astype(jnp.int64)
+        floors = (scaled // divisor).astype(jnp.int32)
+        order = jnp.argsort(-(scaled % divisor), stable=True)
+        remainder_rank = jnp.argsort(order).astype(jnp.int32)
+    leftover = budget - jnp.sum(floors, dtype=jnp.int32)
+    # Fewer slots are left than counts with a remainder, so a count without one never gets a slot.
+    return floors + (remainder_rank < leftover).astype(jnp.int32)
+
+
 def _clip_receiver_group_sizes(
     global_group_sizes: Int[Array, "S E"],
     *,

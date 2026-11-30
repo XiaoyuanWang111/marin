@@ -17,6 +17,7 @@ from levanter.grug._moe.ep_common import (
     _assignment_sources,
     _combine_gather_sum,
     _ranks_within_groups,
+    _receiver_ranks,
     _token_sources,
 )
 from levanter.grug._moe.sonic import sonic_gather_sum_available, sonic_gather_sum_masked
@@ -236,16 +237,6 @@ def _in_band_expert_header(
         .reshape(expert_shards, metadata_rows, hidden_dim)
         .astype(dtype)
     )
-
-
-def _receiver_ranks(
-    received_experts: Int[Array, " N"],
-    *,
-    local_experts: int,
-) -> Int[Array, " N"]:
-    expert_indicators = jax.nn.one_hot(received_experts, local_experts, dtype=jnp.int32)
-    inclusive_counts = jnp.cumsum(expert_indicators, axis=0, dtype=jnp.int32)
-    return jnp.sum((inclusive_counts - 1) * expert_indicators, axis=1, dtype=jnp.int32)
 
 
 def _interleaved_receiver_ranks(

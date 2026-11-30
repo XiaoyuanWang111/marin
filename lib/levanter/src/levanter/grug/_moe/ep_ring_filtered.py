@@ -192,8 +192,8 @@ def _moe_mlp_ep_ring_filtered_local(
     guarantee: when routing concentrates on a destination, its tokens past the limit drop even if
     the destination has expert capacity to spare, so a factor that drops nothing on one workload
     can drop on another. ``capacity_factor`` keeps ring's meaning: each expert shard
-    runs at most ``capacity_factor * Tlocal * K`` assignments, allocated in local-expert order
-    (receiver drops).
+    runs at most ``capacity_factor * Tlocal * K`` assignments. Over that, each local expert keeps
+    its proportional share, spread evenly over the assignments it received (receiver drops).
     """
     tokens, topk = selected_experts_local.shape
     hidden_dim = x_local.shape[1]
@@ -266,13 +266,17 @@ def _moe_mlp_ep_ring_filtered_local(
         received_ids = jnp.round(received_ids).astype(jnp.int32).reshape(received_assignments)
         assignment_mask = received_ids >= 0
         local_expert = jnp.where(assignment_mask, received_ids, 0)
-        logical_capacity = _scaled_capacity(
-            group_valid_assignments,
-            capacity_factor=capacity_factor,
-            divisor=ep_size,
-            minimum=local_experts,
-            maximum=expert_capacity,
-        )
+        if capacity_factor >= ep_size:
+            # The expert capacity is then every received assignment, so no shard can be over capacity.
+            logical_capacity = None
+        else:
+            logical_capacity = _scaled_capacity(
+                group_valid_assignments,
+                capacity_factor=capacity_factor,
+                divisor=ep_size,
+                minimum=local_experts,
+                maximum=expert_capacity,
+            )
         group_sizes, receiver_dropped, picked, dispatch_valid = _select_local_assignments(
             local_expert,
             assignment_mask,

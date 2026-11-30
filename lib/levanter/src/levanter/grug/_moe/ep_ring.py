@@ -22,7 +22,30 @@ from levanter.grug._moe.common import (
     _scaled_capacity,
     CapacityDrops,
 )
-from levanter.grug._moe.ep_common import _assignment_sources, _prefix_cap_counts
+from levanter.grug._moe.ep_common import _assignment_sources, _proportional_cap_counts, _receiver_ranks
+
+
+def _evenly_spaced_keep(
+    local_expert: Int[Array, "A"],
+    local_mask: Bool[Array, "A"],
+    counts: Int[Array, "Elocal"],
+    accepted_counts: Int[Array, "Elocal"],
+) -> Bool[Array, "A"]:
+    """Keep ``accepted_counts[e]`` of local expert ``e``'s ``counts[e]`` valid assignments, evenly spaced."""
+    # Each valid assignment's rank among its expert's valid assignments, in flat position order.
+    rank = _receiver_ranks(jnp.where(local_mask, local_expert, -1), local_experts=counts.shape[0])
+    # Flat position follows token order, so keeping each expert's first ranks would drop the batch's last tokens
+    # every step. Rank r is kept iff round((r + 1) * a / c) > round(r * a / c), rounding halves up: exactly a of an
+    # expert's c assignments, evenly spaced, with the first drop about half a gap in rather than always at rank 0,
+    # the expert's first token. In integers round(x / c) = (2x + c) // 2c, and (2r + 2) * a + c reaches 2**37 on a
+    # shard of 262,144 assignments.
+    with jax.enable_x64():
+        rank64 = rank.astype(jnp.int64)
+        accepted64 = accepted_counts[local_expert].astype(jnp.int64)
+        count64 = jnp.maximum(counts[local_expert], 1).astype(jnp.int64)
+        rounded_next = ((2 * rank64 + 2) * accepted64 + count64) // (2 * count64)
+        rounded = (2 * rank64 * accepted64 + count64) // (2 * count64)
+        return local_mask & (rounded_next > rounded)
 
 
 def _select_local_assignments(
@@ -30,15 +53,24 @@ def _select_local_assignments(
     local_mask: Bool[Array, "A"],
     *,
     local_experts: int,
-    logical_capacity: jax.Array,
+    logical_capacity: Int[Array, ""] | None,
     physical_capacity: int,
 ) -> tuple[Int[Array, "Elocal"], jax.Array, Int[Array, "C"], Bool[Array, "C"]]:
-    """Pick this shard's assignments in (local expert id, flat position) order under ring's capacity rule.
+    """Pick at most ``logical_capacity`` of this shard's assignments, in (local expert id, flat position) order.
+
+    At or under capacity every valid assignment is picked. Over it, each local expert keeps its proportional share
+    of its assignments, to within one (``_proportional_cap_counts``), and the ones it keeps are spread evenly over
+    flat position. ``logical_capacity`` is None when the shard can hold every assignment it receives, which then
+    skips that split; ``physical_capacity`` must then equal the assignment count.
 
     ``local_expert`` must be zero where ``local_mask`` is false. Returns accepted counts per expert, the dropped
     assignment count, picked flat positions, and validity for each of the ``physical_capacity`` picks.
     """
     assignments = local_expert.shape[0]
+    if logical_capacity is None and physical_capacity != assignments:
+        raise ValueError(
+            f"physical_capacity={physical_capacity} must equal the {assignments} assignments without a logical capacity"
+        )
     # TPU lowers this small-expert count reduction better as a dense compare+sum than as `bincount`.
     expert_ids = jnp.arange(local_experts, dtype=jnp.int32)
     counts = jnp.sum(
@@ -46,7 +78,11 @@ def _select_local_assignments(
         axis=0,
         dtype=jnp.int32,
     )
-    accepted_counts = _prefix_cap_counts(counts, capacity=logical_capacity)
+    if logical_capacity is None:
+        accepted_counts, keep = counts, local_mask
+    else:
+        accepted_counts = _proportional_cap_counts(counts, capacity=logical_capacity)
+        keep = _evenly_spaced_keep(local_expert, local_mask, counts, accepted_counts)
     accepted_total = jnp.sum(accepted_counts, dtype=jnp.int32)
     dropped = jnp.sum(counts, dtype=jnp.int32) - accepted_total
     valid = jnp.arange(physical_capacity, dtype=jnp.int32) < accepted_total
@@ -54,7 +90,7 @@ def _select_local_assignments(
     # A top_k over (local expert id, flat position) keys avoids a global argsort while preserving the
     # grouped layout expected by ragged_dot.
     order_key = local_expert * assignments + jnp.arange(assignments, dtype=jnp.int32)
-    selection_key = jnp.where(local_mask, local_experts * assignments - order_key, -1)
+    selection_key = jnp.where(keep, local_experts * assignments - order_key, -1)
     _, picked = jax.lax.top_k(selection_key, physical_capacity)
     # `picked` pads with invalid rows at the end. They stay outside every group, so ragged_dot skips them and leaves
     # their output unspecified; the dispatch and combine read only the valid rows.
@@ -228,13 +264,17 @@ def _moe_mlp_ep_ring_local(
         physical_capacity = min(assignments, max(local_experts, physical_capacity))
         assignment_valid = _assignment_validity(token_valid_global, tokens=tokens, topk=topk)
         valid_assignments = jnp.sum(assignment_valid, dtype=jnp.int32)
-        logical_capacity = _scaled_capacity(
-            valid_assignments,
-            capacity_factor=capacity_factor,
-            divisor=ep_size,
-            minimum=local_experts,
-            maximum=physical_capacity,
-        )
+        if capacity_factor >= ep_size:
+            # The physical capacity is then every gathered assignment, so no shard can be over capacity.
+            logical_capacity = None
+        else:
+            logical_capacity = _scaled_capacity(
+                valid_assignments,
+                capacity_factor=capacity_factor,
+                divisor=ep_size,
+                minimum=local_experts,
+                maximum=physical_capacity,
+            )
 
         expert_axis = jax.lax.axis_index("expert")
         expert_start = expert_axis * local_experts

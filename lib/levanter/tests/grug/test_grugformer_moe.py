@@ -29,13 +29,12 @@ from levanter.grug._moe.common import (
     _scaled_capacity,
     _swiglu_gate_up_backward,
 )
-from levanter.grug._moe.ep_common import _combine_gather_sum
+from levanter.grug._moe.ep_common import _combine_gather_sum, _receiver_ranks
 from levanter.grug._moe.ep_deepep import _pack_deepep_local_assignments
 from levanter.grug._moe.ep_fixed_all_to_all import _moe_mlp_ep_fixed_a2a_local
 from levanter.grug._moe.ep_fixed_pooled_wave_all_to_all import (
     _interleaved_receiver_ranks,
     _moe_mlp_ep_fixed_pooled_wave_a2a_local,
-    _receiver_ranks,
 )
 from levanter.grug._moe.ep_ragged_all_to_all import (
     _RaggedDotExpertMlp,
@@ -46,7 +45,7 @@ from levanter.grug._moe.ep_ragged_all_to_all import (
     _transport_buffer,
     _unpermute_from_global_expert,
 )
-from levanter.grug._moe.ep_ring import _gather_dispatch_combine
+from levanter.grug._moe.ep_ring import _gather_dispatch_combine, _select_local_assignments
 from levanter.grug._moe.ep_ring_filtered import _down_project_combine, _slot_weights
 from levanter.grug._moe.sonic import sonic_gather_sum, sonic_scatter_rows
 from levanter.grug._moe.topk import top_k_indices
@@ -340,6 +339,141 @@ def test_interleaved_receiver_ranks_spread_overflow_evenly_across_sources():
         expert_shards, pool_capacity
     )
     assert plain.sum(axis=1).max() - plain.sum(axis=1).min() == pool_capacity
+
+
+def _select_on_one_shard(
+    received: np.ndarray, *, local_experts: int, capacity: int | None, physical_capacity: int
+) -> tuple[np.ndarray, int, np.ndarray, np.ndarray]:
+    """Ring's jitted capacity selection on one shard whose assignments carry local expert ids, -1 for invalid ones.
+
+    A None capacity means the shard can hold every assignment. Returns the accepted count per expert, the dropped
+    count, the picked flat positions and their validity.
+    """
+    select = jax.jit(
+        functools.partial(_select_local_assignments, local_experts=local_experts, physical_capacity=physical_capacity)
+    )
+    group_sizes, dropped, picked, valid = select(
+        jnp.asarray(np.maximum(received, 0), dtype=jnp.int32),
+        jnp.asarray(received >= 0),
+        logical_capacity=None if capacity is None else jnp.int32(capacity),
+    )
+    return np.asarray(group_sizes), int(dropped), np.asarray(picked), np.asarray(valid)
+
+
+def test_ring_capacity_keeps_each_experts_share_over_capacity():
+    """Over capacity, every local expert keeps its proportional share of its assignments to within one, the shard
+    keeps exactly its capacity, and the picks stay grouped by expert for ragged_dot. An expert-id prefix of the same
+    capacity would keep all of the first expert's assignments and none of the last's."""
+    counts, capacity = np.array([7, 5, 3, 9]), 10
+    rng = np.random.default_rng(0)
+    received = rng.permutation(np.concatenate([np.repeat(np.arange(4), counts), np.full(6, -1)]))
+
+    group_sizes, dropped, picked, valid = _select_on_one_shard(
+        received, local_experts=4, capacity=capacity, physical_capacity=12
+    )
+
+    np.testing.assert_array_equal(received[picked[valid]], np.repeat(np.arange(4), group_sizes))
+    assert group_sizes.sum() == capacity and dropped == counts.sum() - capacity
+    assert np.all(np.abs(group_sizes - counts * capacity / counts.sum()) < 1)
+    assert group_sizes[0] < counts[0] and group_sizes[-1] > 0
+
+
+@pytest.mark.parametrize(
+    "counts, expected",
+    [
+        # Shares of 1.25, 2.08, 2.5 and 4.17 round down to 1, 2, 2 and 4; the slot left goes to expert 2.
+        ([3, 5, 6, 10], [1, 2, 3, 4]),
+        # Shares of 3.33 round down to 3; the slot left goes to the lowest id among the equal remainders.
+        ([5, 5, 5, 0], [4, 3, 3, 0]),
+    ],
+    ids=["largest_remainder", "equal_remainders"],
+)
+def test_ring_capacity_leftover_slot_goes_to_the_largest_remainder(counts, expected):
+    """The slots that the rounded-down shares leave go to the experts whose shares lose the most to rounding, the
+    lowest id first among equal remainders."""
+    counts, capacity = np.array(counts), 10
+    rng = np.random.default_rng(2)
+    received = rng.permutation(np.concatenate([np.repeat(np.arange(4), counts), np.full(6, -1)]))
+
+    group_sizes, dropped, _, _ = _select_on_one_shard(
+        received, local_experts=4, capacity=capacity, physical_capacity=12
+    )
+
+    np.testing.assert_array_equal(group_sizes, expected)
+    assert dropped == counts.sum() - capacity
+
+
+@pytest.mark.parametrize("count, capacity", [(9, 8), (12, 9), (12, 5)])
+def test_ring_capacity_spreads_an_experts_drops_evenly_over_position(count, capacity):
+    """Inside an over-capacity expert the kept assignments are not a prefix: every window of consecutive ranks keeps
+    its share to within one, the dropped ranks are evenly spaced, and the first drop sits about half a gap in
+    instead of at rank 0, the expert's first token."""
+    rng = np.random.default_rng(count)
+    # Two experts with equal counts keep `capacity` each. Invalid assignments between them make ranks differ from
+    # flat positions.
+    received = rng.permutation(np.repeat([0, 1, -1], count))
+
+    group_sizes, _, picked, valid = _select_on_one_shard(
+        received, local_experts=2, capacity=2 * capacity, physical_capacity=2 * capacity
+    )
+
+    np.testing.assert_array_equal(group_sizes, [capacity, capacity])
+    share = capacity / count
+    gap = count / (count - capacity)
+    for expert in range(2):
+        kept = np.isin(np.flatnonzero(received == expert), picked[valid])  # indexed by rank
+        kept_before = np.concatenate([[0], np.cumsum(kept)])
+        ends = np.arange(count + 1)
+        windows = kept_before[None, :] - kept_before[:, None] - (ends[None, :] - ends[:, None]) * share
+        assert np.all(np.abs(windows) < 1)
+        dropped = np.flatnonzero(~kept)
+        assert np.all(np.abs(np.diff(dropped) - gap) < 1)
+        assert abs(dropped[0] - gap / 2) < 1
+
+
+@pytest.mark.parametrize("spare", [0, 3, None], ids=["at_capacity", "under_capacity", "no_capacity"])
+def test_ring_capacity_at_or_under_capacity_picks_every_valid_assignment_in_expert_order(spare):
+    """At or under capacity, or with none, nothing drops: every valid assignment is picked, grouped by expert and
+    in flat position order inside each expert, and no invalid assignment is picked."""
+    received = np.random.default_rng(1).integers(-1, 3, size=40)
+    valid_positions = np.flatnonzero(received >= 0)
+    total = valid_positions.size
+
+    group_sizes, dropped, picked, valid = _select_on_one_shard(
+        received,
+        local_experts=3,
+        capacity=None if spare is None else total + spare,
+        physical_capacity=received.size,
+    )
+
+    expected = valid_positions[np.argsort(received[valid_positions], kind="stable")]
+    np.testing.assert_array_equal(picked[valid], expected)
+    np.testing.assert_array_equal(valid, np.arange(received.size) < total)
+    np.testing.assert_array_equal(group_sizes, np.bincount(received[valid_positions], minlength=3))
+    assert dropped == 0
+
+
+def test_ring_capacity_spread_stays_exact_past_32_bit_products():
+    """On one shard of 262,144 assignments, `count * capacity` and the rank products pass 2**31; the jitted
+    selection still keeps exact shares at evenly spaced ranks."""
+    assignments, capacity = 262_144, 65_536
+    received = np.arange(assignments) % 2
+    received[-1] = 0  # expert counts 131,073 and 131,071
+
+    group_sizes, dropped, picked, valid = _select_on_one_shard(
+        received, local_experts=2, capacity=capacity, physical_capacity=capacity
+    )
+
+    # Shares of 32,768.25 and 32,767.75: the floors leave one slot, which goes to expert 1, the larger remainder.
+    np.testing.assert_array_equal(group_sizes, [32_768, 32_768])
+    assert dropped == assignments - capacity
+    kept = np.zeros(assignments, dtype=bool)
+    kept[picked[valid]] = True
+    for expert, accepted in enumerate(group_sizes):
+        kept_before = np.concatenate([[0], np.cumsum(kept[received == expert])])
+        # Every prefix of an expert's ranks keeps its share to within half an assignment.
+        share = np.arange(kept_before.size) * accepted / (kept_before.size - 1)
+        assert np.all(np.abs(kept_before - share) <= 0.5)
 
 
 def test_moe_mlp_runs_without_ep_axis():
@@ -2365,6 +2499,62 @@ def test_moe_mlp_reports_positive_drop_count_in_ring_ep_when_over_capacity():
     assert out.shape == (tokens, hidden_dim)
     assert dispatch_counts.dropped.shape == ()
     assert int(dispatch_counts.dropped) > 0
+
+
+@pytest.mark.multidevice
+def test_ring_over_capacity_shard_runs_and_trains_each_of_its_experts():
+    """Every token routes to experts 0 and 1, which share shard 0 of 2, so at capacity factor 1 that shard receives
+    twice its capacity. Both experts keep half their assignments and both get a gradient; an expert-id prefix would
+    keep none of expert 1's assignments and leave its gradient exactly zero."""
+    with use_test_devices(2) as devices:
+        mesh = Mesh(
+            np.asarray(devices).reshape(1, 2, 1),
+            axis_names=("data", "expert", "model"),
+            axis_types=(AxisType.Explicit, AxisType.Explicit, AxisType.Explicit),
+        )
+        tokens, hidden, inter, experts = 16, 4, 3, 4
+        rng = np.random.default_rng(0)
+        # Positive inputs and weights under a linear activation make every expert output row positive.
+        x = rng.uniform(0.5, 1.5, (tokens, hidden)).astype(np.float32)
+        w_up_gate = rng.uniform(0.5, 1.5, (experts, hidden, 2 * inter)).astype(np.float32)
+        # Expert e writes only output column e, so a token's column e is nonzero exactly when expert e ran it.
+        w_down = np.zeros((experts, inter, hidden), dtype=np.float32)
+        w_down[np.arange(experts), :, np.arange(experts)] = rng.uniform(0.5, 1.5, (experts, inter))
+
+        batch = NamedSharding(mesh, P(("data", "expert"), None))
+        expert_sharding = NamedSharding(mesh, P("expert", None, None))
+        x = jax.device_put(x, batch)
+        selected = jax.device_put(np.tile(np.array([[0, 1]], dtype=np.int32), (tokens, 1)), batch)
+        weights = jax.device_put(np.full((tokens, 2), 0.5, dtype=np.float32), batch)
+
+        def loss(w_up_gate, w_down):
+            out, counts = moe_mlp(
+                x,
+                selected,
+                weights,
+                w_up_gate,
+                w_down,
+                activation=lambda a: a,
+                implementation="ring",
+                mesh=mesh,
+                capacity_factor=1.0,
+                report_capacity_overflow=True,
+            )
+            return jnp.sum(out), (out, counts.dropped)
+
+        with jax.set_mesh(mesh):
+            (_, (out, dropped)), grads = jax.jit(jax.value_and_grad(loss, argnums=(0, 1), has_aux=True))(
+                jax.device_put(w_up_gate, expert_sharding), jax.device_put(w_down, expert_sharding)
+            )
+        ran = np.asarray(out)[:, :2] > 0
+        dropped = int(dropped)
+        expert_gradients = [np.asarray(gradient)[:2] for gradient in grads]
+
+    # The shard keeps its capacity: half of the 2 * tokens assignments it receives.
+    assert dropped == tokens
+    np.testing.assert_array_equal(ran.sum(axis=0), [tokens // 2, tokens // 2])
+    for gradient in expert_gradients:
+        assert np.all(np.any(gradient != 0, axis=(1, 2)))
 
 
 @pytest.mark.tpu

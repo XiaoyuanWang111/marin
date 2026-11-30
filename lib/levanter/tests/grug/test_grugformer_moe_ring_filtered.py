@@ -5,6 +5,7 @@
 
 import math
 from collections.abc import Callable
+from fractions import Fraction
 
 import jax
 import jax.numpy as jnp
@@ -16,6 +17,10 @@ from levanter.grug._moe import ep_ring, ep_ring_filtered
 from levanter.grug._moe.ep_ring_filtered import destination_hit_fraction
 from levanter.grug.grug_moe import moe_mlp
 from levanter.testing.devices import use_test_devices
+
+
+def _round_half_up(value: Fraction) -> int:
+    return math.floor(value + Fraction(1, 2))
 
 
 @pytest.mark.timeout(240)
@@ -82,20 +87,34 @@ def test_ring_filtered_matches_ring_and_dense_with_drops(
         valid_assignments = int(token_valid.sum()) * topk
         expected_sender_dropped = valid_assignments - int(keep.sum())
 
-        # Ring's receiver capacity: each destination runs at most L of the assignments it receives, in (expert,
-        # token) order, with L set by the valid demand before sender drops.
+        # Ring's receiver capacity: each destination runs at most L of the assignments it receives, with L set by
+        # the valid demand before sender drops. Over L, an expert with c of the destination's n received
+        # assignments keeps a = floor(c * L / n) of them; the slots those floors leave go one each to the experts
+        # with the largest remainders, the lowest id first on ties. It keeps rank r of its c assignments in token
+        # order iff round((r + 1) * a / c) > round(r * a / c), rounding halves up.
         receiver_capacity = min(
             max(local_experts, math.ceil(capacity_factor * valid_assignments / shards)),
             max(local_experts, math.ceil(capacity_factor * tokens_per_shard * topk)),
         )
         expected_receiver_dropped = 0
         for dest in range(shards):
-            accepted = 0
-            for expert in range(dest * local_experts, (dest + 1) * local_experts):
-                for t, k in zip(*np.nonzero(keep & (sel_np == expert))):
-                    if accepted < receiver_capacity:
-                        accepted += 1
-                    else:
+            received = [
+                list(zip(*np.nonzero(keep & (sel_np == expert)), strict=True))
+                for expert in range(dest * local_experts, (dest + 1) * local_experts)
+            ]
+            total = sum(len(members) for members in received)
+            if total <= receiver_capacity:
+                continue
+            shares = [divmod(len(members) * receiver_capacity, total) for members in received]
+            leftover = receiver_capacity - sum(floor for floor, _ in shares)
+            by_remainder = sorted(range(len(shares)), key=lambda e: (-shares[e][1], e))
+            extra = set(by_remainder[:leftover])
+            for e, (members, (floor, _)) in enumerate(zip(received, shares, strict=True)):
+                accepted = floor + int(e in extra)
+                count = len(members)
+                for r, (t, k) in enumerate(members):
+                    rounded_next = _round_half_up(Fraction((r + 1) * accepted, count))
+                    if rounded_next == _round_half_up(Fraction(r * accepted, count)):
                         keep[t, k] = False
                         expected_receiver_dropped += 1
         keep = jnp.asarray(keep, jnp.float32)
