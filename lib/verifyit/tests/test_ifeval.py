@@ -1147,6 +1147,20 @@ def test_check_of_degenerate_text_finishes_within_its_deadline(name, params, tex
     assert call_bounded(CONSTRAINTS[name], text, params, timeout=5)[0] is passed
 
 
+@pytest.mark.parametrize(
+    "text, passed",
+    [
+        ('```JSON\n{"park": "Prospect Park"}\n```', True),
+        ('```Json\n{"park": "Prospect Park"}\n```', True),
+        ('```json\n{"park": "Prospect Park"}\n```', True),
+        ("```JSON\npark: Prospect Park\n```", False),
+    ],
+)
+def test_json_format_reads_a_fence_tagged_json_in_any_case(text, passed):
+    # Two IFEval JSON prompts show a ```JSON fence as their example.
+    assert CONSTRAINTS["detectable_format:json_format"](text, {})[0] is passed
+
+
 def test_empty_keyword_finishes_within_its_deadline():
     # An empty keyword matches at every position, so the search must still advance.
     assert call_bounded(CONSTRAINTS["keywords:existence"], "Hello world.", {"keywords": [""]}, timeout=5)[0] is True

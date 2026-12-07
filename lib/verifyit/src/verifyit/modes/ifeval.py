@@ -109,7 +109,7 @@ SQUARE_BRACKETS = re.compile(r"\[(?=[^\[\]\n]*[^\[\]\s])[^\[\]\n]*\]")
 ONE_WORD_BRACKETS = re.compile(r"\[[^\[\]\s]*\]")
 TITLE_MARKER = re.compile(r"<<(?=[^<>\n]*[^<>\s])[^<>\n]*>>")
 DOUBLE_ANGLE_SPAN = re.compile(r"<<((?:(?!<<|>>)[^\n])*)>>")
-JSON_FENCE = re.compile(r"^```(?:json)?[ \t]*\r?\n(.*)\n```\s*$", re.DOTALL)
+JSON_FENCE = re.compile(r"^```(?i:json)?[ \t]*\r?\n(.*)\n```\s*$", re.DOTALL)
 # One to three asterisks on each side; as in CommonMark, the span does not start or end with whitespace.
 MARKDOWN_HIGHLIGHT = re.compile(r"(?<!\*)(\*{1,3})(?![\s*])([^*\n]*?[^\s*])\1(?!\*)")
 # How far sentence_hyphens reads around final marks with no space after them for an initial, an abbreviation or an
