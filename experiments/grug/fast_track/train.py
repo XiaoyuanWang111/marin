@@ -672,7 +672,7 @@ def initial_state(
         # The table stays bf16 (the param policy would make it float32).
         params = eqx.tree_at(lambda m: m.bigram_embed, params, params.bigram_embed.astype(jnp.bfloat16))
         num_rows, dim = params.bigram_embed.shape
-        sparse_bigram = init_sparse_bigram_state(num_rows, *batch_shape, dim, _BATCH_AXES)
+        sparse_bigram = init_sparse_bigram_state(num_rows, *batch_shape, dim, _BATCH_AXES, model_config.bigram_row_axes)
     opt_state = optimizer.init(params)
     return GrugTrainState(
         step=jax.sharding.reshard(jnp.array(0, dtype=jnp.int32), P()),
@@ -1734,6 +1734,7 @@ def _sparse_bigram_update(config: GrugRunConfig) -> SparseBigramUpdate:
         learning_rate=opt.lr_scheduler(num_steps, override_lr=opt.adam_lr * BIGRAM_TABLE_LR_MULT),
         beta2=opt.beta2,
         epsilon=opt.epsilon,
+        row_axes=config.model.bigram_row_axes,
     )
 
 

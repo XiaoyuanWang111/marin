@@ -59,7 +59,7 @@ from experiments.grug.fast_track.router_metrics import (
     reduce_router_stats,
     summarize_router_metrics,
 )
-from experiments.grug.fast_track.sparse_bigram import bigram_hash_ids
+from experiments.grug.fast_track.sparse_bigram import bigram_hash_ids, sharded_row_lookup
 from experiments.grug.moe.kda import chunk_kda, kda_fused
 from experiments.grug.moe.kda_prep_pallas import GateFn, GateKind, gate_log_decay
 from experiments.grug.moe.kda_state_pallas import StateGrads
@@ -494,6 +494,12 @@ class GrugModelConfig:
     for the step at hand (``is_bigram_update_step``), so neither holds a conditional around the update. Same
     results as off, where the one train step chooses inside itself. Needs ``bigram_sparse_rows``."""
 
+    bigram_sparse_row_sharded: bool = False
+    """Split the ``bigram_sparse_rows`` table, its second moments and counts by rows over the batch axes in contiguous
+    blocks instead of replicating them (``sparse_bigram.sharded_row_lookup``, ``apply_row_adam_sharded``): lookups
+    and updates move only the touched rows, by all-to-all. Same lookups as off, and the same updates up to float32
+    summation order. Needs ``bigram_sparse_rows`` divisible by the batch axes' device count."""
+
     def __post_init__(self) -> None:
         if self.attn_res_two_layer_blocks and self.attn_res_block_starts:
             raise ValueError("attn_res_two_layer_blocks excludes attn_res_block_starts")
@@ -501,6 +507,8 @@ class GrugModelConfig:
             raise ValueError("bigram_sparse_rows needs attn_res")
         if self.bigram_sparse_host_update and not self.bigram_sparse_rows:
             raise ValueError("bigram_sparse_host_update needs bigram_sparse_rows")
+        if self.bigram_sparse_row_sharded and not self.bigram_sparse_rows:
+            raise ValueError("bigram_sparse_row_sharded needs bigram_sparse_rows")
         random_draw = self.random_active_experts or self.random_active_experts_per_layer
         if random_draw and (not self.attn_res or self.dense_mlp or self.num_experts_per_token % 2):
             raise ValueError("random_active_experts needs attn_res, routed experts and an even num_experts_per_token")
@@ -551,6 +559,11 @@ class GrugModelConfig:
     def kv_source_layers(self) -> int:
         """The leading layers whose outputs ``attn_res_kv_layers`` read (``attn_res_kv_source_layers``)."""
         return self.num_layers // 2 if self.attn_res_kv_source_layers is None else self.attn_res_kv_source_layers
+
+    @property
+    def bigram_row_axes(self) -> tuple[str, ...] | None:
+        """The mesh axes the ``bigram_sparse_rows`` table is split over by rows; ``None``: replicated."""
+        return _BATCH_AXES if self.bigram_sparse_row_sharded else None
 
     @property
     def Embed(self) -> Axis:
@@ -2062,9 +2075,12 @@ class Transformer(eqx.Module):
             ),
             skip_router_bias=jnp.zeros((), jnp.float32) if cfg.skip_router_layers else None,
             bigram_embed=(
-                reshard(
-                    _init_weight(random.fold_in(key, 11), (cfg.bigram_sparse_rows, cfg.hidden_dim), cfg.initializer_std),
-                    P(None, None),
+                # Drawn in place, so a row-sharded table never exists whole on a device (same values either way).
+                _init_weight(
+                    random.fold_in(key, 11),
+                    (cfg.bigram_sparse_rows, cfg.hidden_dim),
+                    cfg.initializer_std,
+                    out_sharding=P(cfg.bigram_row_axes, None),
                 ).astype(jnp.bfloat16)
                 if cfg.bigram_sparse_rows
                 else None
@@ -2223,7 +2239,9 @@ class Transformer(eqx.Module):
         """The RMS-normed bigram rows of ``bigram_sparse_rows`` (the table itself takes no gradient)."""
         assert self.bigram_embed is not None and self.bigram_norm is not None
         ids = bigram_hash_ids(token_ids, doc_ids, self.config.bigram_sparse_rows)
-        rows = _embedding_gather(jax.lax.stop_gradient(self.bigram_embed), ids)
+        table = jax.lax.stop_gradient(self.bigram_embed)
+        row_axes = self.config.bigram_row_axes
+        rows = _embedding_gather(table, ids) if row_axes is None else sharded_row_lookup(table, ids, row_axes)
         if grad_probe is not None:
             rows = rows + grad_probe.astype(rows.dtype)
         return self.bigram_norm(rows)
@@ -2543,8 +2561,10 @@ def _lm_head_grad_probe_bwd(raw_clip, g):
 lm_head_grad_probe.defvjp(_lm_head_grad_probe_fwd, _lm_head_grad_probe_bwd)
 
 
-def _init_weight(key: PRNGKeyArray, shape: tuple[int, ...], std: float) -> Float[Array, "..."]:
-    return std * random.truncated_normal(key, -3, 3, shape)
+def _init_weight(
+    key: PRNGKeyArray, shape: tuple[int, ...], std: float, out_sharding: P | None = None
+) -> Float[Array, "..."]:
+    return std * random.truncated_normal(key, -3, 3, shape, out_sharding=out_sharding)
 
 
 # Lookup tables: a token reads one row, so they cost no matmul FLOPs.

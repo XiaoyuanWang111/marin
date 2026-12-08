@@ -10,6 +10,7 @@ import os
 import subprocess
 import sys
 import textwrap
+from pathlib import Path
 
 import equinox as eqx
 import jax
@@ -17,10 +18,13 @@ import jax.numpy as jnp
 import jmp
 import numpy as np
 import optax
-from jax.sharding import AxisType, Mesh
+import pytest
+from jax.sharding import AxisType, Mesh, reshard
+from jax.sharding import PartitionSpec as P
 from levanter.callbacks.watch import WatchConfig
 from levanter.data.text.examples import GrugLmExample
 from levanter.grug.attention import AttentionMask
+from levanter.testing.cpu_devices import run_on_cpu_devices
 from levanter.trainer import TrainerConfig
 
 from experiments.grug.fast_track.model import GrugModelConfig
@@ -31,7 +35,10 @@ from experiments.grug.fast_track.sparse_bigram import (
     SparseBigramUpdate,
     apply_row_adam,
     bigram_hash_ids,
+    init_sparse_bigram_state,
     is_bigram_update_step,
+    sharded_row_lookup,
+    sparse_bigram_step,
 )
 from experiments.grug.fast_track.train import (
     GrugRunConfig,
@@ -155,7 +162,7 @@ def test_train_step_updates_only_the_touched_rows_once_every_few_steps():
     cfg = _config()
     tx = optax.set_to_zero()
     mp = jmp.get_policy("params=float32,compute=float32,output=float32")
-    update = SparseBigramUpdate(learning_rate=lambda step: jnp.float32(_LR), beta2=_BETA2, epsilon=_EPS)
+    update = SparseBigramUpdate(learning_rate=lambda step: jnp.float32(_LR), beta2=_BETA2, epsilon=_EPS, row_axes=None)
     step = eqx.filter_jit(_make_train_step(tx, mp, z_loss_weight=1e-4, sparse_bigram=update))
     tokens = jax.random.randint(jax.random.key(1), (_BATCH, _SEQ), 0, cfg.vocab_size)
     segment_ids = jnp.asarray(np.repeat([0, 1], [_SEQ // 2, _SEQ // 2])[None].repeat(_BATCH, 0), jnp.int32)
@@ -301,13 +308,13 @@ def inputs(i):
 
 
 def train(host, resume):
-    update = SparseBigramUpdate(learning_rate=lambda step: jnp.float32(0.1), beta2=0.95, epsilon=1e-8)
+    update = SparseBigramUpdate(learning_rate=lambda step: jnp.float32(0.1), beta2=0.95, epsilon=1e-8, row_axes=None)
     steps = {
         apply: jax.jit(lambda t, s, n, i, g, apply=apply: sparse_bigram_step(t, s, n, i, g, update, apply))
         for apply in ((False, True) if host else (None,))
     }
     table = (jax.random.normal(jax.random.key(7), (ROWS, DIM)) * 0.5).astype(jnp.bfloat16)
-    carry = (reshard(table, P(None, None)), init_sparse_bigram_state(ROWS, BATCH, SEQ, DIM, "data"))
+    carry = (reshard(table, P(None, None)), init_sparse_bigram_state(ROWS, BATCH, SEQ, DIM, "data", None))
     for n in range(STEPS):
         if resume and n == RESUME_AT:
             leaves, treedef = jax.tree.flatten(carry)
@@ -359,3 +366,245 @@ def test_the_optimizer_leaves_the_table_to_the_train_step():
     labels = GrugMoeMuonHConfig().create_mask(eqx.filter(state.params, eqx.is_array))
     assert labels.bigram_embed == "bigram_sparse"
     assert labels.bigram_norm.weight == "adam"
+
+
+# The row-sharded table (``bigram_sparse_row_sharded``) on eight CPU devices, one sequence per device. Per round, each
+# device sends each block at most ceil(tokens per step / devices) ids or row gradients, over the whole block for a
+# lookup and over a quarter of it (one window per buffered step) for an update; a device with more distinct rows of
+# one window than that takes the narrow windowed rounds.
+_DEVICES = 8
+_SHARD_AXES = ("data",)
+_SHARD_BATCH, _SHARD_SEQ, _SHARD_DIM = _DEVICES, 16, 8
+_BLOCK = _ROWS // _DEVICES
+_CAPACITY = -(-_SHARD_SEQ // _DEVICES)
+_LOOKUP_WINDOW = _BLOCK
+_UPDATE_WINDOW = _BLOCK // BIGRAM_UPDATE_EVERY
+
+
+def _id_batches() -> dict[str, np.ndarray]:
+    """Row ids ``[_SHARD_BATCH, _SHARD_SEQ]`` of several shapes, by name."""
+    rng = np.random.default_rng(0)
+    edges = np.array([block * _BLOCK + offset for block in range(_DEVICES) for offset in (0, _BLOCK - 1)])
+    # Four tokens: few distinct pairs, read many times on every device; each document start reads the sentinel.
+    tokens = rng.integers(0, 4, (_SHARD_BATCH, _SHARD_SEQ))
+    segments = np.repeat([0, 1], _SHARD_SEQ // 2)[None].repeat(_SHARD_BATCH, 0)
+    # Every device reads 12 distinct rows of block 3, and one of them 4 more times.
+    spread = 3 * _BLOCK + rng.permuted(np.tile(np.arange(_BLOCK), (_SHARD_BATCH, 1)), axis=1)[:, : _SHARD_SEQ - 4]
+    # Every device reads every row of one half of block 5, in its own order: every window of rows is full.
+    halves = [
+        5 * _BLOCK + rng.permuted(np.tile(np.arange(_SHARD_SEQ) + half * _SHARD_SEQ, (_SHARD_BATCH, 1)), axis=1)
+        for half in (0, 1)
+    ]
+    return {
+        "uniform": rng.integers(0, _ROWS, (_SHARD_BATCH, _SHARD_SEQ)),
+        "block edges": rng.choice(edges, (_SHARD_BATCH, _SHARD_SEQ)),
+        "three rows on every device": rng.choice([9, 20, _ROWS - 1], (_SHARD_BATCH, _SHARD_SEQ)),
+        # Crowds one window of block 2 and leaves the rest of the block empty.
+        "three neighbouring rows": rng.choice(2 * _BLOCK + np.arange(1, 4), (_SHARD_BATCH, _SHARD_SEQ)),
+        "hashed pairs": np.asarray(bigram_hash_ids(jnp.asarray(tokens), jnp.asarray(segments), _ROWS)),
+        "skewed into one block": np.concatenate([spread, np.repeat(spread[:, :1], 4, axis=1)], axis=1),
+        "first half of a block": halves[0],
+        "second half of a block": halves[1],
+    }
+
+
+# One cycle whose rows fit the update's usual windows, three that need the narrow windowed rounds.
+_SCHEDULE = (
+    ("block edges", "three rows on every device", "block edges", "three rows on every device"),
+    ("uniform", "skewed into one block", "hashed pairs", "uniform"),
+    ("first half of a block", "uniform", "second half of a block", "skewed into one block"),
+    ("three neighbouring rows", "block edges", "three neighbouring rows", "block edges"),
+)
+
+
+def _most_rows_of_one_window(id_arrays: list[np.ndarray], width: int) -> int:
+    """The most distinct rows of one ``width``-row window of a block that one device reads in ``id_arrays`` (device d
+    holds sequence d)."""
+    per_device = np.concatenate([ids.reshape(_SHARD_BATCH, -1) for ids in id_arrays], axis=1)
+    windows = [(np.unique(rows) // _BLOCK) * _BLOCK + (np.unique(rows) % _BLOCK) // width for rows in per_device]
+    return max(np.unique(window, return_counts=True)[1].max() for window in windows)
+
+
+def _normal_grads(n: int) -> jax.Array:
+    return jax.random.normal(jax.random.key(1000 + n), (_SHARD_BATCH, _SHARD_SEQ, _SHARD_DIM))
+
+
+def _integer_grads(n: int) -> jax.Array:
+    # Row sums of these stay small integers, exact in float32 in any summation order.
+    return jnp.asarray(np.random.default_rng(n).integers(-2, 3, (_SHARD_BATCH, _SHARD_SEQ, _SHARD_DIM)), jnp.float32)
+
+
+def _positive_grads(n: int) -> jax.Array:
+    return jnp.asarray(np.random.default_rng(n).integers(1, 3, (_SHARD_BATCH, _SHARD_SEQ, _SHARD_DIM)), jnp.float32)
+
+
+def _shard_table() -> jax.Array:
+    return (jax.random.normal(jax.random.key(7), (_ROWS, _SHARD_DIM)) * 0.5).astype(jnp.bfloat16)
+
+
+def _train_table(row_axes, grads_at, host_placed=False, schedule=_SCHEDULE) -> tuple[np.ndarray, ...]:
+    """Table, second moments and counts after ``sparse_bigram_step`` over ``schedule``'s id batches."""
+    update = SparseBigramUpdate(
+        learning_rate=lambda step: jnp.float32(_LR), beta2=_BETA2, epsilon=_EPS, row_axes=row_axes
+    )
+    steps = {
+        apply: jax.jit(lambda t, s, n, i, g, apply=apply: sparse_bigram_step(t, s, n, i, g, update, apply))
+        for apply in (False, True, None)
+    }
+    state = init_sparse_bigram_state(_ROWS, _SHARD_BATCH, _SHARD_SEQ, _SHARD_DIM, _SHARD_AXES, row_axes)
+    carry = (reshard(_shard_table(), P(row_axes, None)), state)
+    batches = _id_batches()
+    for n, name in enumerate(itertools.chain(*schedule)):
+        step = steps[is_bigram_update_step(n) if host_placed else None]
+        ids = reshard(jnp.asarray(batches[name], jnp.int32), P(_SHARD_AXES, None))
+        carry = step(*carry, jnp.int32(n), ids, reshard(grads_at(n), P(_SHARD_AXES, None, None)))
+    table, state = carry
+    if row_axes is not None:
+        assert table.sharding.shard_shape(table.shape) == (_BLOCK, _SHARD_DIM)
+        assert state.second_moment.sharding.shard_shape(state.second_moment.shape) == (_BLOCK,)
+    return np.asarray(table, np.float32), np.asarray(state.second_moment), np.asarray(state.count)
+
+
+def _eight_device_mesh() -> Mesh:
+    return jax.make_mesh((_DEVICES,), ("data",), axis_types=(AxisType.Explicit,))
+
+
+def _bf16_ulp(x: np.ndarray) -> np.ndarray:
+    """The spacing of bf16 values at ``|x|`` (0 at 0)."""
+    with np.errstate(divide="ignore"):
+        return 2.0 ** (np.floor(np.log2(np.abs(x))) - 7)
+
+
+def check_row_sharded_lookup():
+    windowed = []
+    with jax.set_mesh(_eight_device_mesh()):
+        table = (jax.random.normal(jax.random.key(7), (_ROWS, _SHARD_DIM)) + 4.0).astype(jnp.bfloat16)
+        lookup = jax.jit(lambda t, i: sharded_row_lookup(t, i, _SHARD_AXES))
+        sharded = reshard(table, P(_SHARD_AXES, None))
+        for name, ids in _id_batches().items():
+            got = np.asarray(lookup(sharded, reshard(jnp.asarray(ids, jnp.int32), P(_SHARD_AXES, None))))
+            want = np.asarray(table)[ids]
+            np.testing.assert_array_equal(got.view(np.uint16), want.view(np.uint16), err_msg=name)
+            windowed.append(_most_rows_of_one_window([ids], _LOOKUP_WINDOW) > _CAPACITY)
+    assert any(windowed) and not all(windowed)
+
+
+def check_row_sharded_update_close():
+    with jax.set_mesh(_eight_device_mesh()):
+        want = _train_table(None, _normal_grads)
+        got = _train_table(_SHARD_AXES, _normal_grads)
+    np.testing.assert_array_equal(got[2], want[2])
+    # Some rows took every update, some fewer, some none.
+    assert want[2].min() == 0 and want[2].max() == len(_SCHEDULE) and len(set(want[2])) > 2
+    # Float32 summation order only.
+    np.testing.assert_allclose(got[1], want[1], rtol=1e-6, atol=0)
+    # A step that differs in its last float32 bit can round to the neighbouring bf16 value: one bf16 ulp per update.
+    assert (np.abs(got[0] - want[0]) <= len(_SCHEDULE) * _bf16_ulp(want[0])).all()
+
+
+def check_row_sharded_update_exact():
+    batches = _id_batches()
+    fits = [_most_rows_of_one_window([batches[n] for n in cycle], _UPDATE_WINDOW) <= _CAPACITY for cycle in _SCHEDULE]
+    assert fits == [True, False, False, False]
+    with jax.set_mesh(_eight_device_mesh()):
+        want = _train_table(None, _integer_grads)
+        for host_placed in (False, True):
+            got = _train_table(_SHARD_AXES, _integer_grads, host_placed=host_placed)
+            for got_part, want_part in zip(got, want, strict=True):
+                np.testing.assert_array_equal(got_part, want_part)
+
+
+def check_row_sharded_update_keeps_every_entry():
+    # Every device reads all rows of one block: the row gradients go out in the windowed rounds, every window full.
+    # The gradients are positive integers, so leaving out any entry would lower its row's summed gradient.
+    cycle = ("first half of a block", "skewed into one block", "second half of a block", "uniform")
+    batches = _id_batches()
+    assert _most_rows_of_one_window([batches[name] for name in cycle], _UPDATE_WINDOW) > _CAPACITY
+    with jax.set_mesh(_eight_device_mesh()):
+        table, second_moment, count = _train_table(_SHARD_AXES, _positive_grads, schedule=(cycle,))
+        ids = np.concatenate([batches[name].reshape(-1) for name in cycle])
+        grads = np.concatenate([np.asarray(_positive_grads(n)).reshape(-1, _SHARD_DIM) for n in range(len(cycle))])
+        start = np.asarray(_shard_table(), np.float32)
+    want = _reference_row_adam(start, np.zeros(_ROWS, np.float32), np.zeros(_ROWS, np.int32), ids, grads)
+    np.testing.assert_array_equal(count, want[2])
+    np.testing.assert_allclose(second_moment, want[1], rtol=1e-6, atol=0)
+    # The float32 step is rounded to bf16, then its sum with the bf16 row: within half a bf16 ulp of each.
+    bound = (_bf16_ulp(want[0] - start) + _bf16_ulp(np.maximum(np.abs(want[0]), np.abs(table)))) / 2
+    assert (np.abs(table - want[0]) <= bound).all()
+
+
+def check_row_sharded_train_step():
+    mesh = Mesh(
+        np.array(jax.devices()[:_DEVICES], dtype=object).reshape((1, _DEVICES, 1, 1)),
+        ("replica_dcn", "data", "expert", "model"),
+        axis_types=(AxisType.Explicit,) * 4,
+    )
+    batch_size, steps = _DEVICES, BIGRAM_UPDATE_EVERY + 1
+    segment_ids = jnp.asarray(np.repeat([0, 1], [_SEQ // 2, _SEQ // 2])[None].repeat(batch_size, 0), jnp.int32)
+
+    def train(cfg: GrugModelConfig) -> tuple:
+        tx = optax.adam(1e-3)
+        mp = jmp.get_policy("params=float32,compute=float32,output=float32")
+        update = SparseBigramUpdate(
+            learning_rate=lambda step: jnp.float32(_LR), beta2=_BETA2, epsilon=_EPS, row_axes=cfg.bigram_row_axes
+        )
+        step = eqx.filter_jit(_make_train_step(tx, mp, z_loss_weight=1e-4, sparse_bigram=update))
+        state = initial_state(cfg, optimizer=tx, mp=mp, key=jax.random.key(0), batch_shape=(batch_size, _SEQ))
+        rows_per_device = state.params.bigram_embed.sharding.shard_shape(state.params.bigram_embed.shape)[0]
+        losses = []
+        for i in range(steps):
+            tokens = jax.random.randint(jax.random.key(100 + i), (batch_size, _SEQ), 0, cfg.vocab_size)
+            batch = GrugLmExample(
+                tokens=tokens,
+                loss_weight=jnp.ones(tokens.shape, jnp.float32),
+                attn_mask=AttentionMask(is_causal=True, segment_ids=(segment_ids, segment_ids)),
+            )
+            state, metrics, _ = step(state, batch)
+            losses.append(float(metrics["train/loss"]))
+        table = np.asarray(state.params.bigram_embed, np.float32)
+        sparse = state.sparse_bigram
+        return rows_per_device, np.array(losses), table, np.asarray(sparse.second_moment), np.asarray(sparse.count)
+
+    with jax.set_mesh(mesh):
+        want = train(_config())
+        got = train(dataclasses.replace(_config(), bigram_sparse_row_sharded=True))
+
+    assert want[0] == _ROWS and got[0] == _ROWS // _DEVICES
+    # Before the update both read the same table, and the sharded lookup returns the same rows bit for bit.
+    np.testing.assert_array_equal(got[1][:BIGRAM_UPDATE_EVERY], want[1][:BIGRAM_UPDATE_EVERY])
+    # After it, a row whose float32 step rounds to the neighbouring bf16 value may differ by one bf16 ulp.
+    np.testing.assert_allclose(got[1], want[1], rtol=1e-5)
+    assert (np.abs(got[2] - want[2]) <= _bf16_ulp(want[2])).all()
+    np.testing.assert_allclose(got[3], want[3], rtol=1e-6, atol=0)
+    np.testing.assert_array_equal(got[4], want[4])
+    assert want[4].max() == 1
+
+
+def _run_on_eight_devices(check: str) -> None:
+    run_on_cpu_devices(
+        f"import sys; sys.path.insert(0, {str(Path(__file__).parent)!r}); "
+        f"import test_fast_track_bigram_sparse_rows as t; t.{check}()",
+        device_count=_DEVICES,
+    )
+
+
+def test_row_sharded_lookup_returns_the_replicated_rows_bitwise_on_eight_devices():
+    _run_on_eight_devices("check_row_sharded_lookup")
+
+
+def test_row_sharded_update_matches_the_replicated_update_up_to_float32_summation_order():
+    _run_on_eight_devices("check_row_sharded_update_close")
+
+
+def test_row_sharded_update_is_bitwise_equal_when_row_sums_are_exact_traced_or_host_placed():
+    _run_on_eight_devices("check_row_sharded_update_exact")
+
+
+def test_row_sharded_update_keeps_every_entry_when_one_block_overflows_the_exchange():
+    _run_on_eight_devices("check_row_sharded_update_keeps_every_entry")
+
+
+# Compiles the model twice in a fresh interpreter: about 30 s alone, close to the default limit under parallel load.
+@pytest.mark.timeout(180)
+def test_train_step_with_a_row_sharded_table_matches_the_replicated_table_on_eight_devices():
+    _run_on_eight_devices("check_row_sharded_train_step")
