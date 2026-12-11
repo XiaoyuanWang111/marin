@@ -1,0 +1,705 @@
+view	source	locator	eval_item	benchmark	sim	label_on_file	found_k5_A_0.5	also_as_embedded	reading	reading_note	reader
+as embedded	numina_math	data/train-00004-of-00005.parquet:121867	imo-bench-combinatorics-021	imo-answerbench	0.976390	real	True	True			
+as embedded	deepscaler	deepscaler.json:3019	imo-bench-combinatorics-032	imo-answerbench	0.958039	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:22638	imo-bench-combinatorics-064	imo-answerbench	0.944781	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:43546	imo-bench-combinatorics-016	imo-answerbench	0.943845	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:13879	imo-bench-combinatorics-047	imo-answerbench	0.941216	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:12976	imo-bench-combinatorics-018	imo-answerbench	0.929942	real	True	True			
+as embedded	deepscaler	deepscaler.json:38218	d5aeeab54d66402884025a6038acd942	supergpqa	0.915835	real	True	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:12726	ff08acf886a048119cc4651bd9185258	supergpqa	0.901330	real	True	True			
+as embedded	deepscaler	deepscaler.json:11643	imo-bench-combinatorics-086	imo-answerbench	0.900332	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:3792	imo-bench-combinatorics-038	imo-answerbench	0.897612	real	True	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13835	imo-bench-combinatorics-012	imo-answerbench	0.896380	none	False	True	changed	same problem; the task fixes the size parameter to its smallest case; the item adds a distractor sentence	first reader
+as embedded	polaris	polaris-data-53K.jsonl:49463	imo-bench-geometry-020	imo-answerbench	0.896258	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:14918	f336f4f7863447c1afefde9e74281434	supergpqa	0.895512	real	True	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:11277	imo-bench-combinatorics-077	imo-answerbench	0.894925	real	True	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13517	imo-bench-combinatorics-080	imo-answerbench	0.893429	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:5889	PB-Basic-008	imo-proofbench	0.892551	none	False	True	different	shared frame only: another inequality under the same constraint	first reader
+as embedded	polaris	polaris-data-53K.jsonl:45097	imo-bench-geometry-020	imo-answerbench	0.892085	real	True	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13390	1d107b258b384df5ab7c3017c1772ef6	supergpqa	0.886972	real	True	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:12726	imo-bench-combinatorics-025	imo-answerbench	0.885901	real	True	True			
+as embedded	deepscaler	deepscaler.json:36891	imo-bench-algebra-073	imo-answerbench	0.875935	none	False	True	different	other constraint and other objective	first reader
+as embedded	polaris	polaris-data-53K.jsonl:39713	imo-bench-geometry-022	imo-answerbench	0.872788	real	True	True			
+as embedded	numina_math	data/train-00001-of-00005.parquet:46700	imo-bench-algebra-077	imo-answerbench	0.871956	none	False	True	different	other constraint and other objective	first reader
+as embedded	polaris	polaris-data-53K.jsonl:11500	PB-Advanced-011	imo-proofbench	0.870406	none	False	True	different	other functional equation on another domain	first reader
+as embedded	polaris	polaris-data-53K.jsonl:24785	imo-bench-algebra-077	imo-answerbench	0.870048	none	False	True	different	other constraint and other objective	first reader
+as embedded	polaris	polaris-data-53K.jsonl:9857	imo-bench-geometry-022	imo-answerbench	0.869635	real	True	True			
+as embedded	numina_math	data/train-00004-of-00005.parquet:135992	imo-bench-algebra-073	imo-answerbench	0.866946	none	False	True	different	other constraint and other objective	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:14287	imo-bench-combinatorics-079	imo-answerbench	0.866455	real	True	True			
+as embedded	deepscaler	deepscaler.json:6058	PB-Advanced-011	imo-proofbench	0.866316	not real	False	True			
+as embedded	deepscaler	deepscaler.json:27059	c038df43b31d466b9b002e81a315a952	supergpqa	0.863866	none	False	True	copy	same question; the allowed digits are stated by exclusion instead of listed	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:57	imo-bench-combinatorics-064	imo-answerbench	0.862049	real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:45660	imo-bench-geometry-088	imo-answerbench	0.861488	real	True	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:10238	d5aeeab54d66402884025a6038acd942	supergpqa	0.858867	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:52270	PB-Basic-008	imo-proofbench	0.858323	none	False	True	different	shared frame only: another inequality	first reader
+as embedded	polaris	polaris-data-53K.jsonl:39722	imo-bench-geometry-023	imo-answerbench	0.856638	none	False	True	changed	same configuration; the task proves the identity whose value the item asks for	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:12070	8d4f9664b8bc4fdea191b6b99550974f	supergpqa	0.855314	real	True	True			
+as embedded	deepscaler	deepscaler.json:2895	imo-bench-combinatorics-019	imo-answerbench	0.855238	real	True	True			
+as embedded	numina_math	data/train-00001-of-00005.parquet:152859	imo-bench-algebra-073	imo-answerbench	0.853376	none	False	True	different	other constraint and other objective	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:13960	cf8c845c5b8641bcabf5f335c56e5b76	supergpqa	0.853065	real	False	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:8573	cf8c845c5b8641bcabf5f335c56e5b76	supergpqa	0.850989	real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:29080	PB-Advanced-011	imo-proofbench	0.848166	none	False	True	different	other functional equation	first reader
+as embedded	deepscaler	deepscaler.json:25290	imo-bench-algebra-073	imo-answerbench	0.845702	none	False	True	different	other constraint and other objective	first reader
+as embedded	polaris	polaris-data-53K.jsonl:33025	imo-bench-algebra-081	imo-answerbench	0.843677	none	False	True	different	shared frame only: another polynomial identity	first reader
+as embedded	deepscaler	deepscaler.json:7938	PB-Basic-009	imo-proofbench	0.843202	real	True	True			
+as embedded	deepscaler	deepscaler.json:2715	imo-bench-geometry-057	imo-answerbench	0.841470	real	True	True			
+as embedded	numina_math	data/train-00001-of-00005.parquet:2693	PB-Basic-003	imo-proofbench	0.840592	not real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:5107	imo-bench-geometry-009	imo-answerbench	0.839658	none	False	True	copy	same question, renamed and reworded	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:1087	imo-bench-combinatorics-079	imo-answerbench	0.835849	none	False	True	different	shared frame only: another table condition and size	first reader
+as embedded	deepscaler	deepscaler.json:6374	imo-bench-algebra-016	imo-answerbench	0.834902	none	False	True	changed	same problem; the task asks for the reciprocal constant of the item's ask	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:220	imo-bench-combinatorics-064	imo-answerbench	0.834469	real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:36632	PB-Advanced-006	imo-proofbench	0.831428	none	False	True	different	other functional equation	first reader
+as embedded	polaris	polaris-data-53K.jsonl:43517	imo-bench-number_theory-013	imo-answerbench	0.831350	none	False	True	copy	same question, renamed and reworded	first reader
+as embedded	deepscaler	deepscaler.json:6312	PB-Basic-001	imo-proofbench	0.831286	not real	False	True			
+as embedded	deepscaler	deepscaler.json:27162	imo-bench-algebra-005	imo-answerbench	0.831116	none	False	True	different	other constraint and other objective	first reader
+as embedded	polaris	polaris-data-53K.jsonl:4178	imo-bench-number_theory-019	imo-answerbench	0.831101	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:8269	PB-Advanced-011	imo-proofbench	0.830853	none	False	True	different	other functional equation	first reader
+as embedded	numina_math	data/train-00002-of-00005.parquet:95099	imo-bench-number_theory-066	imo-answerbench	0.830588	unread	False	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13172	174290122c3d4c73a6443bbfc3fc3ee1	supergpqa	0.829938	real	False	True			
+as embedded	deepscaler	deepscaler.json:36875	imo-bench-algebra-073	imo-answerbench	0.827983	none	False	True	different	other constraint and other objective	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:14266	174290122c3d4c73a6443bbfc3fc3ee1	supergpqa	0.827690	real	False	True			
+as embedded	deepscaler	deepscaler.json:36608	imo-bench-algebra-073	imo-answerbench	0.827076	none	False	True	different	other constraint and other objective	first reader
+as embedded	numina_math	data/train-00003-of-00005.parquet:21366	ffd6249ae0ec46e4ad8ecbb8d89c72dd	supergpqa	0.826284	none	False	True	different	other counting problem: which side is distinct is swapped and the ask differs	first reader
+as embedded	numina_math	data/train-00000-of-00005.parquet:84314	PB-Basic-003	imo-proofbench	0.826054	not real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:2208	e8958358575f4342b08487de6ce01e5b	supergpqa	0.825656	none	False	True	different	other mechanics setup and other ask	first reader
+as embedded	deepscaler	deepscaler.json:6041	PB-Basic-001	imo-proofbench	0.823774	none	False	True	different	other functional equation on another domain	first reader
+as embedded	polaris	polaris-data-53K.jsonl:32903	PB-Advanced-013	imo-proofbench	0.823476	none	False	True	different	other inequality and other hypotheses	first reader
+as embedded	polaris	polaris-data-53K.jsonl:7611	imo-bench-combinatorics-034	imo-answerbench	0.822968	none	False	True	changed	same problem; the item specialises the three general parameters to fixed values	first reader
+as embedded	polaris	polaris-data-53K.jsonl:51966	imo-bench-combinatorics-023	imo-answerbench	0.822947	none	False	True	copy	same question, reworded	first reader
+as embedded	deepscaler	deepscaler.json:6400	imo-bench-number_theory-011	imo-answerbench	0.822269	none	False	True	different	other sequence and other condition	first reader
+as embedded	deepscaler	deepscaler.json:7255	imo-bench-geometry-051	imo-answerbench	0.822156	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:22156	imo-bench-number_theory-079	imo-answerbench	0.820996	none	False	True	different	other sequences and other ask	first reader
+as embedded	deepscaler	deepscaler.json:21521	4eee2c95638141cc9d215f37702ba8f1	supergpqa	0.820431	none	False	True	different	other probability question	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:8931	cecfd9e5f6ac4989b9aea5571e9c5a7a	supergpqa	0.819997	real	True	True			
+as embedded	deepscaler	deepscaler.json:6139	imo-bench-number_theory-074	imo-answerbench	0.819170	none	False	True	different	other equation over the rationals	first reader
+as embedded	deepscaler	deepscaler.json:6153	PB-Advanced-011	imo-proofbench	0.819078	none	False	True	different	other functional equation	first reader
+as embedded	numina_math	data/train-00002-of-00005.parquet:86879	PB-Basic-003	imo-proofbench	0.818810	none	False	True	different	other functional equation	first reader
+as embedded	polaris	polaris-data-53K.jsonl:4178	imo-bench-number_theory-004	imo-answerbench	0.818660	none	False	True	different	other Diophantine equation	first reader
+as embedded	polaris	polaris-data-53K.jsonl:29012	PB-Advanced-011	imo-proofbench	0.818410	none	False	True	different	other functional equation	first reader
+as embedded	polaris	polaris-data-53K.jsonl:9019	PB-Advanced-011	imo-proofbench	0.817419	not real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:11500	PB-Basic-003	imo-proofbench	0.815961	none	False	True	different	other functional equation	first reader
+as embedded	polaris	polaris-data-53K.jsonl:29080	PB-Basic-003	imo-proofbench	0.814891	not real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:21607	imo-bench-number_theory-012	imo-answerbench	0.813597	none	False	True	different	other gcd condition and other ask	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:14293	imo-bench-combinatorics-086	imo-answerbench	0.813472	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:17119	PB-Basic-001	imo-proofbench	0.813160	none	False	True	different	other functional equation on another domain	first reader
+as embedded	dapo_math	data/dapo-math-17k.parquet:13523	imo-bench-combinatorics-058	imo-answerbench	0.811133	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:35116	imo-bench-combinatorics-059	imo-answerbench	0.810788	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:14108	PB-Basic-027	imo-proofbench	0.810178	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:29468	PB-Advanced-013	imo-proofbench	0.809913	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:3352	imo-bench-number_theory-012	imo-answerbench	0.809152	none	False	True			
+as embedded	deepscaler	deepscaler.json:6088	imo-bench-number_theory-012	imo-answerbench	0.808956	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:40711	imo-bench-number_theory-038	imo-answerbench	0.808287	none	False	True			
+as embedded	deepscaler	deepscaler.json:7344	imo-bench-geometry-064	imo-answerbench	0.808267	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:3304	imo-bench-number_theory-040	imo-answerbench	0.807655	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:33823	PB-Advanced-011	imo-proofbench	0.806833	none	False	True			
+as embedded	numina_math	data/train-00000-of-00005.parquet:84314	PB-Advanced-011	imo-proofbench	0.805270	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:45875	imo-bench-combinatorics-086	imo-answerbench	0.804283	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:4105	imo-bench-geometry-033	imo-answerbench	0.803509	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:22795	PB-Basic-003	imo-proofbench	0.802224	not real	False	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:14268	imo-bench-combinatorics-062	imo-answerbench	0.801740	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:34958	imo-bench-number_theory-035	imo-answerbench	0.801697	none	False	True			
+as embedded	numina_math	data/train-00002-of-00005.parquet:119153	b42ad302b1224bbd9a04f22647a903ac	supergpqa	0.801567	none	False	True			
+as embedded	deepscaler	deepscaler.json:6315	PB-Advanced-011	imo-proofbench	0.801380	none	False	True			
+as embedded	deepscaler	deepscaler.json:22260	imo-bench-algebra-073	imo-answerbench	0.800684	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:20689	imo-bench-number_theory-047	imo-answerbench	0.800636	none	False	True			
+as embedded	deepscaler	deepscaler.json:12658	imo-bench-number_theory-047	imo-answerbench	0.800603	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:52357	imo-bench-combinatorics-052	imo-answerbench	0.800530	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:4326	PB-Basic-001	imo-proofbench	0.800221	none	False	True			
+as embedded	deepscaler	deepscaler.json:25290	imo-bench-algebra-100	imo-answerbench	0.800199	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:32533	imo-bench-combinatorics-059	imo-answerbench	0.799832	none	False	True			
+as embedded	numina_math	data/train-00000-of-00005.parquet:23829	imo-bench-number_theory-014	imo-answerbench	0.798840	none	False	True			
+as embedded	numina_math	data/train-00002-of-00005.parquet:110456	imo-bench-number_theory-091	imo-answerbench	0.798125	none	False	True			
+as embedded	deepscaler	deepscaler.json:6038	PB-Basic-001	imo-proofbench	0.798037	none	False	True			
+as embedded	deepscaler	deepscaler.json:25944	imo-bench-algebra-077	imo-answerbench	0.797896	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:9378	8050fed3a48c4035b0376bc9c1badb7a	supergpqa	0.797833	none	False	True			
+as embedded	numina_math	data/train-00000-of-00005.parquet:41846	imo-bench-number_theory-074	imo-answerbench	0.797434	none	False	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13128	c14387a7b0014a41af41f32be5e17a66	supergpqa	0.797180	real	True	True			
+as embedded	numina_math	data/train-00004-of-00005.parquet:91621	imo-bench-geometry-037	imo-answerbench	0.796410	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:36919	imo-bench-combinatorics-012	imo-answerbench	0.796058	none	False	True			
+as embedded	numina_math	data/train-00004-of-00005.parquet:32110	PB-Basic-018	imo-proofbench	0.795938	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:52692	imo-bench-geometry-057	imo-answerbench	0.795808	none	False	True			
+as embedded	deepscaler	deepscaler.json:6400	imo-bench-algebra-091	imo-answerbench	0.795547	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:3187	PB-Advanced-026	imo-proofbench	0.794997	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:10035	imo-bench-number_theory-027	imo-answerbench	0.794761	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:26198	imo-bench-algebra-063	imo-answerbench	0.794686	none	False	True			
+as embedded	deepscaler	deepscaler.json:3445	imo-bench-combinatorics-059	imo-answerbench	0.794537	none	False	True			
+as embedded	deepscaler	deepscaler.json:36388	imo-bench-algebra-073	imo-answerbench	0.794344	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:23806	imo-bench-number_theory-001	imo-answerbench	0.794112	none	False	True			
+as embedded	numina_math	data/train-00004-of-00005.parquet:102461	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.794048	none	False	True			
+as embedded	deepscaler	deepscaler.json:31223	imo-bench-algebra-063	imo-answerbench	0.793613	none	False	True			
+as embedded	deepscaler	deepscaler.json:4377	PB-Advanced-011	imo-proofbench	0.793479	none	False	True			
+as embedded	deepscaler	deepscaler.json:6157	imo-bench-number_theory-066	imo-answerbench	0.792893	none	False	True			
+as embedded	numina_math	data/train-00001-of-00005.parquet:152859	imo-bench-algebra-053	imo-answerbench	0.792307	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:20312	imo-bench-number_theory-035	imo-answerbench	0.792264	none	False	True			
+as embedded	deepscaler	deepscaler.json:25138	imo-bench-geometry-095	imo-answerbench	0.792130	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:11500	PB-Basic-001	imo-proofbench	0.792018	not real	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:14612	imo-bench-algebra-005	imo-answerbench	0.791245	none	False	True			
+as embedded	numina_math	data/train-00002-of-00005.parquet:1737	6c83e98aa06e43b2b1a822856a447c0f	supergpqa	0.790479	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:27938	PB-Basic-008	imo-proofbench	0.790276	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:33823	imo-bench-number_theory-066	imo-answerbench	0.789668	none	False	True			
+as embedded	deepscaler	deepscaler.json:6157	PB-Advanced-011	imo-proofbench	0.789509	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:49408	imo-bench-combinatorics-038	imo-answerbench	0.789413	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:25406	PB-Advanced-013	imo-proofbench	0.789112	none	False	True			
+as embedded	deepscaler	deepscaler.json:5978	PB-Advanced-011	imo-proofbench	0.788896	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:35115	imo-bench-algebra-077	imo-answerbench	0.788834	none	False	True			
+as embedded	deepscaler	deepscaler.json:9142	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.788285	none	False	True			
+as embedded	deepscaler	deepscaler.json:6315	imo-bench-number_theory-066	imo-answerbench	0.788264	none	False	True			
+as embedded	numina_math	data/train-00000-of-00005.parquet:106739	imo-bench-algebra-064	imo-answerbench	0.788243	none	False	True			
+as embedded	numina_math	data/train-00002-of-00005.parquet:86879	PB-Advanced-011	imo-proofbench	0.787887	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:29428	imo-bench-number_theory-059	imo-answerbench	0.787721	none	False	True			
+as embedded	deepscaler	deepscaler.json:6041	PB-Advanced-011	imo-proofbench	0.787716	none	False	True			
+as embedded	deepscaler	deepscaler.json:6400	PB-Basic-007	imo-proofbench	0.787394	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:34785	imo-bench-number_theory-069	imo-answerbench	0.787326	none	False	True			
+as embedded	numina_math	data/train-00001-of-00005.parquet:2693	PB-Advanced-006	imo-proofbench	0.787278	none	False	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13998	c14387a7b0014a41af41f32be5e17a66	supergpqa	0.787108	real	False	True			
+as embedded	numina_math	data/train-00002-of-00005.parquet:89739	8050fed3a48c4035b0376bc9c1badb7a	supergpqa	0.787070	none	False	True			
+as embedded	numina_math	data/train-00003-of-00005.parquet:56490	ffd6249ae0ec46e4ad8ecbb8d89c72dd	supergpqa	0.786742	none	False	True			
+as embedded	deepscaler	deepscaler.json:7360	imo-bench-geometry-063	imo-answerbench	0.786266	real	True	True			
+as embedded	deepscaler	deepscaler.json:23199	imo-bench-geometry-054	imo-answerbench	0.786201	none	False	True			
+as embedded	deepscaler	deepscaler.json:7356	imo-bench-geometry-062	imo-answerbench	0.786002	real	True	True			
+as embedded	deepscaler	deepscaler.json:4086	imo-bench-algebra-077	imo-answerbench	0.784750	none	False	True			
+as embedded	numina_math	data/train-00000-of-00005.parquet:130999	imo-bench-algebra-064	imo-answerbench	0.784668	not real	False	True			
+as embedded	deepscaler	deepscaler.json:27128	imo-bench-algebra-039	imo-answerbench	0.784586	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:20963	d131798674604dc6aadbf980d7b1410c	supergpqa	0.784563	none	False	True			
+as embedded	deepscaler	deepscaler.json:10907	imo-bench-algebra-005	imo-answerbench	0.784335	none	False	True			
+as embedded	deepscaler	deepscaler.json:11789	imo-bench-geometry-025	imo-answerbench	0.784178	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:33025	imo-bench-algebra-051	imo-answerbench	0.783804	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:19600	imo-bench-combinatorics-018	imo-answerbench	0.783684	none	False	True			
+as embedded	deepscaler	deepscaler.json:19812	imo-bench-algebra-096	imo-answerbench	0.783291	none	False	True			
+as embedded	numina_math	data/train-00002-of-00005.parquet:85595	03c4880f78384a2e9e50845c10e7bcfa	supergpqa	0.783286	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:34021	imo-bench-number_theory-015	imo-answerbench	0.783072	none	False	True			
+as embedded	numina_math	data/train-00001-of-00005.parquet:102334	PB-Advanced-009	imo-proofbench	0.782832	none	False	True			
+as embedded	numina_math	data/train-00001-of-00005.parquet:2693	PB-Advanced-011	imo-proofbench	0.782819	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:47947	imo-bench-number_theory-066	imo-answerbench	0.782705	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:31680	4eee2c95638141cc9d215f37702ba8f1	supergpqa	0.782447	none	False	True			
+as embedded	numina_math	data/train-00003-of-00005.parquet:94328	imo-bench-combinatorics-079	imo-answerbench	0.782421	none	False	True			
+as embedded	deepscaler	deepscaler.json:20333	imo-bench-algebra-021	imo-answerbench	0.782381	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:40462	imo-bench-combinatorics-059	imo-answerbench	0.782102	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:34329	imo-bench-algebra-005	imo-answerbench	0.781790	none	False	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13503	imo-bench-combinatorics-050	imo-answerbench	0.781582	real	True	True			
+as embedded	polaris	polaris-data-53K.jsonl:28007	imo-bench-algebra-092	imo-answerbench	0.781523	none	False	True			
+as embedded	deepscaler	deepscaler.json:8843	imo-bench-algebra-092	imo-answerbench	0.781496	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:37649	imo-bench-algebra-092	imo-answerbench	0.781390	none	False	True			
+as embedded	dapo_math	data/dapo-math-17k.parquet:13786	320c2e8f42504a2484211e053b79b84d	supergpqa	0.781291	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:24571	imo-bench-number_theory-022	imo-answerbench	0.781276	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:39902	41a9a45deb5645f7ae3282c96193aaf3	supergpqa	0.781018	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:6615	imo-bench-number_theory-027	imo-answerbench	0.780945	none	False	True			
+as embedded	deepscaler	deepscaler.json:4074	imo-bench-combinatorics-061	imo-answerbench	0.780492	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:8269	PB-Basic-003	imo-proofbench	0.780431	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:19652	imo-bench-combinatorics-059	imo-answerbench	0.780392	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:37450	PB-Advanced-014	imo-proofbench	0.780328	none	False	True			
+as embedded	polaris	polaris-data-53K.jsonl:17875	imo-bench-combinatorics-059	imo-answerbench	0.780174	none	False	True			
+as embedded	deepscaler	deepscaler.json:4074	imo-bench-algebra-066	imo-answerbench	0.780137	none	False	True			
+renamed	deepscaler	deepscaler.json:2715	imo-bench-geometry-057	imo-answerbench	0.999998	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:39713	imo-bench-geometry-022	imo-answerbench	0.999312	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:9857	imo-bench-geometry-022	imo-answerbench	0.998533	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:4105	imo-bench-geometry-033	imo-answerbench	0.994317	real	True	True			
+renamed	deepscaler	deepscaler.json:7356	imo-bench-geometry-062	imo-answerbench	0.984629	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:43726	imo-bench-geometry-014	imo-answerbench	0.967837	real	True	False			
+renamed	deepscaler	deepscaler.json:7255	imo-bench-geometry-051	imo-answerbench	0.959148	real	True	True			
+renamed	deepscaler	deepscaler.json:3019	imo-bench-combinatorics-032	imo-answerbench	0.959097	real	True	True			
+renamed	deepscaler	deepscaler.json:7387	imo-bench-geometry-068	imo-answerbench	0.951683	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:22638	imo-bench-combinatorics-064	imo-answerbench	0.944781	real	True	True			
+renamed	deepscaler	deepscaler.json:7344	imo-bench-geometry-064	imo-answerbench	0.943487	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:13879	imo-bench-combinatorics-047	imo-answerbench	0.940694	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:43546	imo-bench-combinatorics-016	imo-answerbench	0.939884	real	True	True			
+renamed	numina_math	data/train-00004-of-00005.parquet:121867	imo-bench-combinatorics-021	imo-answerbench	0.929191	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:12976	imo-bench-combinatorics-018	imo-answerbench	0.928813	real	True	True			
+renamed	deepscaler	deepscaler.json:7341	imo-bench-geometry-060	imo-answerbench	0.924247	real	True	False			
+renamed	deepscaler	deepscaler.json:7368	imo-bench-geometry-066	imo-answerbench	0.923115	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:49600	imo-bench-geometry-060	imo-answerbench	0.922600	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:5107	imo-bench-geometry-009	imo-answerbench	0.913209	none	False	True	copy	same question, renamed and reworded	first reader
+renamed	deepscaler	deepscaler.json:38218	d5aeeab54d66402884025a6038acd942	supergpqa	0.907156	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:18825	imo-bench-geometry-017	imo-answerbench	0.904673	real	True	False			
+renamed	deepscaler	deepscaler.json:11643	imo-bench-combinatorics-086	imo-answerbench	0.902846	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:12726	ff08acf886a048119cc4651bd9185258	supergpqa	0.901330	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:3792	imo-bench-combinatorics-038	imo-answerbench	0.897612	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:13835	imo-bench-combinatorics-012	imo-answerbench	0.896380	none	False	True	changed	same problem; the task fixes the size parameter to its smallest case; the item adds a distractor sentence	first reader
+renamed	polaris	polaris-data-53K.jsonl:49463	imo-bench-geometry-020	imo-answerbench	0.896258	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:14918	f336f4f7863447c1afefde9e74281434	supergpqa	0.895512	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:11277	imo-bench-combinatorics-077	imo-answerbench	0.894925	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:6322	imo-bench-geometry-058	imo-answerbench	0.894522	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:5889	PB-Basic-008	imo-proofbench	0.892551	none	False	True	different	shared frame only: another inequality under the same constraint	first reader
+renamed	polaris	polaris-data-53K.jsonl:45097	imo-bench-geometry-020	imo-answerbench	0.892085	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:13390	1d107b258b384df5ab7c3017c1772ef6	supergpqa	0.886972	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:12726	imo-bench-combinatorics-025	imo-answerbench	0.885901	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:13517	imo-bench-combinatorics-080	imo-answerbench	0.884496	real	True	True			
+renamed	deepscaler	deepscaler.json:7360	imo-bench-geometry-063	imo-answerbench	0.881854	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:43517	imo-bench-number_theory-013	imo-answerbench	0.878732	none	False	True	copy	same question, renamed and reworded	first reader
+renamed	deepscaler	deepscaler.json:36891	imo-bench-algebra-073	imo-answerbench	0.875935	none	False	True	different	other constraint and other objective	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:6349	imo-bench-geometry-062	imo-answerbench	0.875540	real	True	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:6355	imo-bench-geometry-064	imo-answerbench	0.873394	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:45660	imo-bench-geometry-088	imo-answerbench	0.872425	real	True	True			
+renamed	numina_math	data/train-00001-of-00005.parquet:46700	imo-bench-algebra-077	imo-answerbench	0.871956	none	False	True	different	other constraint and other objective	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:6328	imo-bench-geometry-059	imo-answerbench	0.870418	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:11500	PB-Advanced-011	imo-proofbench	0.870406	none	False	True	different	other functional equation on another domain	first reader
+renamed	polaris	polaris-data-53K.jsonl:39722	imo-bench-geometry-023	imo-answerbench	0.870395	none	False	True	changed	same configuration; the task proves the identity whose value the item asks for	first reader
+renamed	polaris	polaris-data-53K.jsonl:24785	imo-bench-algebra-077	imo-answerbench	0.870048	none	False	True	different	other constraint and other objective	first reader
+renamed	numina_math	data/train-00004-of-00005.parquet:135992	imo-bench-algebra-073	imo-answerbench	0.866946	none	False	True	different	other constraint and other objective	first reader
+renamed	deepscaler	deepscaler.json:6058	PB-Advanced-011	imo-proofbench	0.866316	not real	False	True			
+renamed	deepscaler	deepscaler.json:27059	c038df43b31d466b9b002e81a315a952	supergpqa	0.863866	none	False	True	copy	same question; the allowed digits are stated by exclusion instead of listed	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:12070	8d4f9664b8bc4fdea191b6b99550974f	supergpqa	0.863216	real	True	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:57	imo-bench-combinatorics-064	imo-answerbench	0.862049	real	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:14287	imo-bench-combinatorics-079	imo-answerbench	0.859195	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:52270	PB-Basic-008	imo-proofbench	0.858323	none	False	True	different	shared frame only: another inequality	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:6274	imo-bench-geometry-051	imo-answerbench	0.857540	real	True	False			
+renamed	deepscaler	deepscaler.json:2895	imo-bench-combinatorics-019	imo-answerbench	0.855238	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:25447	imo-bench-geometry-018	imo-answerbench	0.855166	none	False	False	different	shared frame only (incentre, arc midpoint); different condition and ask	first reader and second reader
+renamed	numina_math	data/train-00001-of-00005.parquet:152859	imo-bench-algebra-073	imo-answerbench	0.853376	none	False	True	different	other constraint and other objective	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:13960	cf8c845c5b8641bcabf5f335c56e5b76	supergpqa	0.853065	real	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:8573	cf8c845c5b8641bcabf5f335c56e5b76	supergpqa	0.850989	real	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:6372	imo-bench-geometry-069	imo-answerbench	0.850199	real	True	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:10238	d5aeeab54d66402884025a6038acd942	supergpqa	0.848231	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:29080	PB-Advanced-011	imo-proofbench	0.848166	none	False	True	different	other functional equation	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:6297	imo-bench-geometry-054	imo-answerbench	0.846469	real	True	False			
+renamed	deepscaler	deepscaler.json:25290	imo-bench-algebra-073	imo-answerbench	0.845702	none	False	True	different	other constraint and other objective	first reader
+renamed	deepscaler	deepscaler.json:13430	imo-bench-geometry-095	imo-answerbench	0.845591	none	False	False	different	quadrilateral with given angles; other angles, another ask	second reader
+renamed	dapo_math	data/dapo-math-17k.parquet:2445	imo-bench-geometry-098	imo-answerbench	0.845385	real	False	False			
+renamed	deepscaler	deepscaler.json:7938	PB-Basic-009	imo-proofbench	0.843202	real	True	True			
+renamed	deepscaler	deepscaler.json:21970	imo-bench-geometry-052	imo-answerbench	0.843162	none	False	False	different	shared frame only (lengths in the same answer form); different construction	first reader and second reader
+renamed	polaris	polaris-data-53K.jsonl:10840	imo-bench-geometry-037	imo-answerbench	0.843101	none	False	False	different	convex pentagon with right angles and given sides; other angles and lengths	second reader
+renamed	numina_math	data/train-00003-of-00005.parquet:142976	imo-bench-geometry-100	imo-answerbench	0.842356	none	False	False	different	shared frame only (angles from equal-angle conditions); different ask	first reader and second reader
+renamed	dapo_math	data/dapo-math-17k.parquet:17311	imo-bench-geometry-036	imo-answerbench	0.840649	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:33025	imo-bench-algebra-081	imo-answerbench	0.840638	none	False	True	different	shared frame only: another polynomial identity	first reader
+renamed	numina_math	data/train-00001-of-00005.parquet:2693	PB-Basic-003	imo-proofbench	0.840592	not real	False	True			
+renamed	polaris	polaris-data-53K.jsonl:22193	imo-bench-geometry-036	imo-answerbench	0.839055	none	False	False	different	shared frame only (a length in a triangle); different data and ask	first reader and second reader
+renamed	dapo_math	data/dapo-math-17k.parquet:6301	imo-bench-geometry-055	imo-answerbench	0.838108	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:89	imo-bench-geometry-100	imo-answerbench	0.837007	none	False	False	different	triangle with given angles and points on two sides, an angle asked; other angles and conditions	second reader
+renamed	polaris	polaris-data-53K.jsonl:2208	e8958358575f4342b08487de6ce01e5b	supergpqa	0.836145	none	False	True	different	other mechanics setup and other ask	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:220	imo-bench-combinatorics-064	imo-answerbench	0.834469	real	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:1087	imo-bench-combinatorics-079	imo-answerbench	0.833278	none	False	True	different	shared frame only: another table condition and size	first reader
+renamed	polaris	polaris-data-53K.jsonl:40711	imo-bench-number_theory-038	imo-answerbench	0.832761	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:36632	PB-Advanced-006	imo-proofbench	0.831428	none	False	True	different	other functional equation	first reader
+renamed	deepscaler	deepscaler.json:6312	PB-Basic-001	imo-proofbench	0.831286	not real	False	True			
+renamed	deepscaler	deepscaler.json:27162	imo-bench-algebra-005	imo-answerbench	0.831116	none	False	True	different	other constraint and other objective	first reader
+renamed	polaris	polaris-data-53K.jsonl:4178	imo-bench-number_theory-019	imo-answerbench	0.831101	real	True	True			
+renamed	numina_math	data/train-00001-of-00005.parquet:102334	PB-Basic-027	imo-proofbench	0.831067	none	False	False	different	proof problem on the same figure type; different construction and claim	first reader and second reader
+renamed	polaris	polaris-data-53K.jsonl:44497	imo-bench-geometry-036	imo-answerbench	0.830948	none	False	False	different	shared frame only (a length in a triangle); different construction	first reader and second reader
+renamed	polaris	polaris-data-53K.jsonl:8269	PB-Advanced-011	imo-proofbench	0.830853	none	False	True	different	other functional equation	first reader
+renamed	numina_math	data/train-00002-of-00005.parquet:95099	imo-bench-number_theory-066	imo-answerbench	0.830588	unread	False	True			
+renamed	deepscaler	deepscaler.json:6374	imo-bench-algebra-016	imo-answerbench	0.830568	none	False	True	changed	same problem; the task asks for the reciprocal constant of the item's ask	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:13172	174290122c3d4c73a6443bbfc3fc3ee1	supergpqa	0.829938	real	False	True			
+renamed	polaris	polaris-data-53K.jsonl:19600	imo-bench-combinatorics-018	imo-answerbench	0.829841	none	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:6363	imo-bench-geometry-067	imo-answerbench	0.828077	real	True	False			
+renamed	deepscaler	deepscaler.json:36875	imo-bench-algebra-073	imo-answerbench	0.827983	none	False	True	different	other constraint and other objective	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:14266	174290122c3d4c73a6443bbfc3fc3ee1	supergpqa	0.827690	real	False	True			
+renamed	numina_math	data/train-00002-of-00005.parquet:92965	imo-bench-geometry-036	imo-answerbench	0.827130	none	False	False	different	same task as reading 10 from another source; shared frame only	first reader and second reader
+renamed	deepscaler	deepscaler.json:36608	imo-bench-algebra-073	imo-answerbench	0.827076	none	False	True	different	other constraint and other objective	first reader
+renamed	numina_math	data/train-00003-of-00005.parquet:21366	ffd6249ae0ec46e4ad8ecbb8d89c72dd	supergpqa	0.826284	none	False	True	different	other counting problem: which side is distinct is swapped and the ask differs	first reader
+renamed	numina_math	data/train-00000-of-00005.parquet:84314	PB-Basic-003	imo-proofbench	0.826054	not real	False	True			
+renamed	numina_math	data/train-00004-of-00005.parquet:105504	imo-bench-geometry-041	imo-answerbench	0.825821	none	False	False	different	multiple-choice question on similar triangles; unrelated to the item's construction	second reader
+renamed	polaris	polaris-data-53K.jsonl:43432	imo-bench-geometry-075	imo-answerbench	0.825403	none	False	False	different	triangle with an angle condition and a minimum asked; another problem	second reader
+renamed	polaris	polaris-data-53K.jsonl:14243	imo-bench-geometry-041	imo-answerbench	0.824117	none	False	False	different	triangle with a chain of equal segments; other points, a proof instead of the item's ask	second reader
+renamed	numina_math	data/train-00002-of-00005.parquet:110456	imo-bench-number_theory-091	imo-answerbench	0.824019	none	False	True			
+renamed	deepscaler	deepscaler.json:6041	PB-Basic-001	imo-proofbench	0.823774	none	False	True	different	other functional equation on another domain	first reader
+renamed	polaris	polaris-data-53K.jsonl:32903	PB-Advanced-013	imo-proofbench	0.823476	none	False	True	different	other inequality and other hypotheses	first reader
+renamed	numina_math	data/train-00003-of-00005.parquet:142976	imo-bench-geometry-013	imo-answerbench	0.823122	none	False	False	different	triangle with points on its sides and angle conditions; other conditions, another ask	second reader
+renamed	polaris	polaris-data-53K.jsonl:51966	imo-bench-combinatorics-023	imo-answerbench	0.822947	none	False	True	copy	same question, reworded	first reader
+renamed	deepscaler	deepscaler.json:12658	imo-bench-number_theory-047	imo-answerbench	0.822802	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:20689	imo-bench-number_theory-047	imo-answerbench	0.822802	none	False	True			
+renamed	deepscaler	deepscaler.json:6174	imo-bench-geometry-100	imo-answerbench	0.822717	none	False	False	different	isosceles triangle with points on a side, an angle asked; another construction	second reader
+renamed	polaris	polaris-data-53K.jsonl:33573	imo-bench-geometry-100	imo-answerbench	0.822717	none	False	False	different	the same task as the DeepScaleR row above from another source	second reader
+renamed	deepscaler	deepscaler.json:6400	imo-bench-number_theory-011	imo-answerbench	0.822269	none	False	True	different	other sequence and other condition	first reader
+renamed	deepscaler	deepscaler.json:24782	imo-bench-geometry-052	imo-answerbench	0.821286	none	False	False	different	the same task as the Polaris row above from another source	second reader
+renamed	polaris	polaris-data-53K.jsonl:30535	imo-bench-geometry-052	imo-answerbench	0.821286	none	False	False	different	triangle with given sides and an answer in a radical form; another construction	second reader
+renamed	polaris	polaris-data-53K.jsonl:22156	imo-bench-number_theory-079	imo-answerbench	0.820996	none	False	True	different	other sequences and other ask	first reader
+renamed	deepscaler	deepscaler.json:21521	4eee2c95638141cc9d215f37702ba8f1	supergpqa	0.820431	none	False	True	different	other probability question	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:8931	cecfd9e5f6ac4989b9aea5571e9c5a7a	supergpqa	0.819997	real	True	True			
+renamed	deepscaler	deepscaler.json:6139	imo-bench-number_theory-074	imo-answerbench	0.819170	none	False	True	different	other equation over the rationals	first reader
+renamed	numina_math	data/train-00002-of-00005.parquet:92022	imo-bench-geometry-036	imo-answerbench	0.818830	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:86879	PB-Basic-003	imo-proofbench	0.818810	none	False	True	different	other functional equation	first reader
+renamed	numina_math	data/train-00004-of-00005.parquet:87060	imo-bench-geometry-002	imo-answerbench	0.818804	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:4178	imo-bench-number_theory-004	imo-answerbench	0.818660	none	False	True	different	other Diophantine equation	first reader
+renamed	deepscaler	deepscaler.json:11789	imo-bench-geometry-041	imo-answerbench	0.818642	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:20738	imo-bench-geometry-100	imo-answerbench	0.818415	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:29012	PB-Advanced-011	imo-proofbench	0.818410	none	False	True	different	other functional equation	first reader
+renamed	polaris	polaris-data-53K.jsonl:36890	PB-Advanced-028	imo-proofbench	0.818206	none	False	False	different	proof problem on the same figure type; different construction and claim	first reader
+renamed	polaris	polaris-data-53K.jsonl:9019	PB-Advanced-011	imo-proofbench	0.817419	not real	False	True			
+renamed	polaris	polaris-data-53K.jsonl:40899	imo-bench-geometry-100	imo-answerbench	0.817222	none	False	False			
+renamed	deepscaler	deepscaler.json:26523	imo-bench-geometry-044	imo-answerbench	0.816851	none	False	False	different	shared frame only (parallelogram with an angle bisector); different data and ask	first reader
+renamed	deepscaler	deepscaler.json:15656	imo-bench-geometry-095	imo-answerbench	0.816675	none	False	False			
+renamed	deepscaler	deepscaler.json:11789	imo-bench-geometry-025	imo-answerbench	0.816572	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:9053	imo-bench-geometry-100	imo-answerbench	0.816491	none	False	False			
+renamed	deepscaler	deepscaler.json:1775	imo-bench-geometry-100	imo-answerbench	0.816458	none	False	False			
+renamed	deepscaler	deepscaler.json:25493	imo-bench-geometry-044	imo-answerbench	0.816355	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:27027	imo-bench-geometry-044	imo-answerbench	0.816355	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:6357	imo-bench-geometry-063	imo-answerbench	0.816301	real	True	False			
+renamed	polaris	polaris-data-53K.jsonl:11500	PB-Basic-003	imo-proofbench	0.815961	none	False	True	different	other functional equation	first reader
+renamed	deepscaler	deepscaler.json:14992	imo-bench-geometry-034	imo-answerbench	0.815481	none	False	False	different	shared frame only (area in a parallelogram); different construction and ask	first reader
+renamed	polaris	polaris-data-53K.jsonl:39902	imo-bench-geometry-051	imo-answerbench	0.815374	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:29080	PB-Basic-003	imo-proofbench	0.814891	not real	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:2891	imo-bench-geometry-052	imo-answerbench	0.814751	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:3950	imo-bench-geometry-100	imo-answerbench	0.814250	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:20658	imo-bench-geometry-100	imo-answerbench	0.814063	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:52887	imo-bench-geometry-013	imo-answerbench	0.813815	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3722	imo-bench-geometry-055	imo-answerbench	0.813779	none	False	False	different	shared frame only (orthocentre and an area); different construction	first reader
+renamed	polaris	polaris-data-53K.jsonl:5167	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.813354	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:5508	imo-bench-geometry-051	imo-answerbench	0.813254	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:17119	PB-Basic-001	imo-proofbench	0.813160	none	False	True	different	other functional equation on another domain	first reader
+renamed	polaris	polaris-data-53K.jsonl:21284	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.812376	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:5431	imo-bench-geometry-100	imo-answerbench	0.812225	none	False	False			
+renamed	deepscaler	deepscaler.json:24782	imo-bench-geometry-068	imo-answerbench	0.811888	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:30535	imo-bench-geometry-068	imo-answerbench	0.811888	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:22519	imo-bench-geometry-033	imo-answerbench	0.811870	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:107	imo-bench-geometry-083	imo-answerbench	0.811452	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:23102	imo-bench-geometry-032	imo-answerbench	0.811190	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:13523	imo-bench-combinatorics-058	imo-answerbench	0.811133	none	False	True			
+renamed	numina_math	data/train-00000-of-00005.parquet:86847	imo-bench-geometry-083	imo-answerbench	0.811011	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3858	imo-bench-geometry-014	imo-answerbench	0.810979	none	False	False	different	shared frame only (an angle from a concurrency condition); different condition	first reader
+renamed	polaris	polaris-data-53K.jsonl:35116	imo-bench-combinatorics-059	imo-answerbench	0.810788	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:49585	imo-bench-geometry-036	imo-answerbench	0.810780	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:14293	imo-bench-combinatorics-086	imo-answerbench	0.810301	real	True	True			
+renamed	numina_math	data/train-00003-of-00005.parquet:7927	imo-bench-geometry-036	imo-answerbench	0.810006	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:29468	PB-Advanced-013	imo-proofbench	0.809913	none	False	True			
+renamed	deepscaler	deepscaler.json:31855	imo-bench-geometry-096	imo-answerbench	0.809398	none	False	False			
+renamed	deepscaler	deepscaler.json:7387	imo-bench-geometry-052	imo-answerbench	0.809317	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3352	imo-bench-number_theory-012	imo-answerbench	0.809152	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:47362	imo-bench-geometry-052	imo-answerbench	0.809118	none	False	False			
+renamed	deepscaler	deepscaler.json:6088	imo-bench-number_theory-012	imo-answerbench	0.808956	none	False	True			
+renamed	deepscaler	deepscaler.json:21897	imo-bench-geometry-036	imo-answerbench	0.808739	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:31614	imo-bench-geometry-013	imo-answerbench	0.808280	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:29524	PB-Basic-027	imo-proofbench	0.808097	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:26198	imo-bench-algebra-063	imo-answerbench	0.808060	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:25447	imo-bench-geometry-036	imo-answerbench	0.807679	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3304	imo-bench-number_theory-040	imo-answerbench	0.807655	none	False	True			
+renamed	deepscaler	deepscaler.json:31779	imo-bench-geometry-100	imo-answerbench	0.807587	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:3666	imo-bench-geometry-052	imo-answerbench	0.807509	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:70462	imo-bench-geometry-022	imo-answerbench	0.806894	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:24404	imo-bench-geometry-041	imo-answerbench	0.806879	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:33823	PB-Advanced-011	imo-proofbench	0.806833	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:27112	imo-bench-geometry-046	imo-answerbench	0.806664	none	False	False	different	shared frame only (triangle centres and a reflection); different ask	first reader
+renamed	polaris	polaris-data-53K.jsonl:31001	imo-bench-geometry-054	imo-answerbench	0.806522	none	False	False	different	shared frame only (area ratio in a triangle, same answer form); different construction	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:3200	imo-bench-geometry-100	imo-answerbench	0.806394	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:143062	imo-bench-geometry-037	imo-answerbench	0.806043	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:2617	imo-bench-geometry-052	imo-answerbench	0.806029	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:70462	imo-bench-geometry-100	imo-answerbench	0.805908	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:12796	imo-bench-geometry-062	imo-answerbench	0.805795	none	False	False			
+renamed	deepscaler	deepscaler.json:6174	imo-bench-geometry-010	imo-answerbench	0.805609	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:33573	imo-bench-geometry-010	imo-answerbench	0.805609	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:52919	imo-bench-geometry-100	imo-answerbench	0.805498	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:84314	PB-Advanced-011	imo-proofbench	0.805270	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:21744	imo-bench-geometry-017	imo-answerbench	0.805092	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:105504	imo-bench-geometry-013	imo-answerbench	0.805042	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:50940	imo-bench-geometry-084	imo-answerbench	0.804846	none	False	False	different	shared frame only (an angle in a quadrilateral); different figure and condition	first reader
+renamed	polaris	polaris-data-53K.jsonl:35216	imo-bench-geometry-095	imo-answerbench	0.804435	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:1635	imo-bench-geometry-060	imo-answerbench	0.804357	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:45875	imo-bench-combinatorics-086	imo-answerbench	0.804189	real	True	True			
+renamed	polaris	polaris-data-53K.jsonl:6234	imo-bench-geometry-054	imo-answerbench	0.804066	none	False	False	different	shared frame only (triangle area in the same answer form); different construction	first reader
+renamed	deepscaler	deepscaler.json:5421	imo-bench-geometry-067	imo-answerbench	0.804037	none	False	False	different	shared frame only (right triangle area); different construction	first reader
+renamed	numina_math	data/train-00002-of-00005.parquet:13984	imo-bench-geometry-050	imo-answerbench	0.803908	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:2617	imo-bench-geometry-068	imo-answerbench	0.803707	none	False	False			
+renamed	deepscaler	deepscaler.json:27198	imo-bench-geometry-067	imo-answerbench	0.803671	none	False	False			
+renamed	deepscaler	deepscaler.json:28122	imo-bench-geometry-033	imo-answerbench	0.803648	none	False	False	different	shared frame only (equilateral triangles and an area); different construction	first reader
+renamed	polaris	polaris-data-53K.jsonl:49341	imo-bench-geometry-013	imo-answerbench	0.803587	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:51293	imo-bench-geometry-067	imo-answerbench	0.803406	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:20658	imo-bench-geometry-013	imo-answerbench	0.802800	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:43868	imo-bench-geometry-052	imo-answerbench	0.802723	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:22795	PB-Basic-003	imo-proofbench	0.802224	not real	False	True			
+renamed	numina_math	data/train-00001-of-00005.parquet:102334	PB-Advanced-028	imo-proofbench	0.802173	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:6234	imo-bench-geometry-052	imo-answerbench	0.801945	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:95006	imo-bench-geometry-067	imo-answerbench	0.801936	none	False	False	different	shared frame only (isosceles right triangle area); no inner point condition	first reader
+renamed	numina_math	data/train-00004-of-00005.parquet:91621	imo-bench-geometry-037	imo-answerbench	0.801844	none	False	True			
+renamed	numina_math	data/train-00001-of-00005.parquet:6170	imo-bench-geometry-013	imo-answerbench	0.801758	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:14268	imo-bench-combinatorics-062	imo-answerbench	0.801740	real	True	True			
+renamed	deepscaler	deepscaler.json:6315	PB-Advanced-011	imo-proofbench	0.801380	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:46479	imo-bench-geometry-036	imo-answerbench	0.801191	none	False	False			
+renamed	deepscaler	deepscaler.json:27652	imo-bench-geometry-067	imo-answerbench	0.801106	none	False	False			
+renamed	deepscaler	deepscaler.json:21970	imo-bench-geometry-068	imo-answerbench	0.801008	none	False	False			
+renamed	deepscaler	deepscaler.json:7256	imo-bench-geometry-054	imo-answerbench	0.800954	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:21607	imo-bench-number_theory-012	imo-answerbench	0.800947	none	False	True	different	other gcd condition and other ask	first reader
+renamed	polaris	polaris-data-53K.jsonl:31483	imo-bench-geometry-091	imo-answerbench	0.800922	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:34958	imo-bench-number_theory-035	imo-answerbench	0.800853	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:36371	imo-bench-geometry-057	imo-answerbench	0.800814	none	False	False			
+renamed	deepscaler	deepscaler.json:22260	imo-bench-algebra-073	imo-answerbench	0.800684	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:52357	imo-bench-combinatorics-052	imo-answerbench	0.800530	none	False	True			
+renamed	numina_math	data/train-00002-of-00005.parquet:4388	imo-bench-geometry-100	imo-answerbench	0.800512	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:46588	imo-bench-geometry-013	imo-answerbench	0.800364	none	False	False			
+renamed	deepscaler	deepscaler.json:7774	imo-bench-geometry-095	imo-answerbench	0.800303	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:96395	imo-bench-geometry-074	imo-answerbench	0.800233	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:33248	imo-bench-geometry-074	imo-answerbench	0.800233	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:4326	PB-Basic-001	imo-proofbench	0.800221	none	False	True			
+renamed	deepscaler	deepscaler.json:25290	imo-bench-algebra-100	imo-answerbench	0.800199	none	False	True			
+renamed	numina_math	data/train-00000-of-00005.parquet:87395	imo-bench-geometry-081	imo-answerbench	0.800199	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:8146	imo-bench-geometry-081	imo-answerbench	0.800199	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:23212	imo-bench-geometry-051	imo-answerbench	0.799923	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:17836	imo-bench-geometry-054	imo-answerbench	0.799841	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:32533	imo-bench-combinatorics-059	imo-answerbench	0.799832	none	False	True			
+renamed	numina_math	data/train-00002-of-00005.parquet:1737	6c83e98aa06e43b2b1a822856a447c0f	supergpqa	0.799618	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:31966	imo-bench-geometry-016	imo-answerbench	0.799430	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:120535	imo-bench-geometry-052	imo-answerbench	0.799296	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:6707	imo-bench-geometry-067	imo-answerbench	0.799291	none	False	False	different	shared frame only (triangle area from an inner point); different condition	first reader
+renamed	polaris	polaris-data-53K.jsonl:20658	imo-bench-geometry-041	imo-answerbench	0.799123	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:87060	imo-bench-geometry-100	imo-answerbench	0.799033	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:21128	imo-bench-geometry-052	imo-answerbench	0.798959	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:23829	imo-bench-number_theory-014	imo-answerbench	0.798840	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:36890	PB-Basic-027	imo-proofbench	0.798254	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:3876	imo-bench-geometry-052	imo-answerbench	0.798199	not real	False	False			
+renamed	deepscaler	deepscaler.json:6038	PB-Basic-001	imo-proofbench	0.798037	none	False	True			
+renamed	deepscaler	deepscaler.json:25944	imo-bench-algebra-077	imo-answerbench	0.797896	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:9378	8050fed3a48c4035b0376bc9c1badb7a	supergpqa	0.797833	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:45259	imo-bench-geometry-014	imo-answerbench	0.797750	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:102334	PB-Advanced-009	imo-proofbench	0.797678	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:49935	imo-bench-geometry-036	imo-answerbench	0.797572	none	False	False			
+renamed	deepscaler	deepscaler.json:31237	imo-bench-geometry-043	imo-answerbench	0.797503	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3949	imo-bench-geometry-043	imo-answerbench	0.797503	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:31078	imo-bench-geometry-084	imo-answerbench	0.797460	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:41846	imo-bench-number_theory-074	imo-answerbench	0.797434	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:39902	41a9a45deb5645f7ae3282c96193aaf3	supergpqa	0.797311	none	False	True			
+renamed	deepscaler	deepscaler.json:22893	imo-bench-geometry-036	imo-answerbench	0.797301	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:4934	imo-bench-geometry-068	imo-answerbench	0.797209	none	False	False			
+renamed	deepscaler	deepscaler.json:11397	imo-bench-geometry-036	imo-answerbench	0.796996	none	False	False			
+renamed	deepscaler	deepscaler.json:32874	imo-bench-geometry-046	imo-answerbench	0.796992	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:102461	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.796846	none	False	True			
+renamed	deepscaler	deepscaler.json:32270	imo-bench-geometry-057	imo-answerbench	0.796769	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:18300	imo-bench-geometry-057	imo-answerbench	0.796769	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:6170	imo-bench-geometry-100	imo-answerbench	0.796729	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:10419	PB-Advanced-022	imo-proofbench	0.796605	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:47546	PB-Basic-027	imo-proofbench	0.796588	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:31001	imo-bench-geometry-068	imo-answerbench	0.796326	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:22193	imo-bench-geometry-041	imo-answerbench	0.796069	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:36919	imo-bench-combinatorics-012	imo-answerbench	0.796058	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:1200	imo-bench-geometry-100	imo-answerbench	0.796010	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:4934	imo-bench-geometry-052	imo-answerbench	0.796010	none	False	False			
+renamed	deepscaler	deepscaler.json:11630	imo-bench-geometry-019	imo-answerbench	0.795955	none	False	False			
+renamed	deepscaler	deepscaler.json:815	imo-bench-geometry-100	imo-answerbench	0.795951	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:32110	PB-Basic-018	imo-proofbench	0.795938	none	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:2928	imo-bench-geometry-095	imo-answerbench	0.795921	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:169437	imo-bench-geometry-100	imo-answerbench	0.795818	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:131197	imo-bench-geometry-036	imo-answerbench	0.795783	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:52887	imo-bench-geometry-041	imo-answerbench	0.795566	none	False	False			
+renamed	deepscaler	deepscaler.json:6400	imo-bench-algebra-091	imo-answerbench	0.795547	none	False	True			
+renamed	deepscaler	deepscaler.json:4307	imo-bench-geometry-100	imo-answerbench	0.795218	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:95099	imo-bench-algebra-034	imo-answerbench	0.794802	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:10035	imo-bench-number_theory-027	imo-answerbench	0.794761	none	False	True			
+renamed	deepscaler	deepscaler.json:3445	imo-bench-combinatorics-059	imo-answerbench	0.794537	none	False	True			
+renamed	deepscaler	deepscaler.json:4984	imo-bench-number_theory-091	imo-answerbench	0.794417	none	False	False			
+renamed	deepscaler	deepscaler.json:36388	imo-bench-algebra-073	imo-answerbench	0.794344	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:52971	imo-bench-geometry-096	imo-answerbench	0.794254	none	False	False	different	shared frame only (maximum area of a quadrilateral); different condition	first reader
+renamed	polaris	polaris-data-53K.jsonl:23806	imo-bench-number_theory-001	imo-answerbench	0.794112	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:5508	41a9a45deb5645f7ae3282c96193aaf3	supergpqa	0.794103	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:14108	PB-Basic-027	imo-proofbench	0.794062	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:18415	imo-bench-geometry-100	imo-answerbench	0.793783	none	False	False			
+renamed	deepscaler	deepscaler.json:31223	imo-bench-algebra-063	imo-answerbench	0.793613	none	False	True			
+renamed	deepscaler	deepscaler.json:4377	PB-Advanced-011	imo-proofbench	0.793479	none	False	True			
+renamed	deepscaler	deepscaler.json:6153	PB-Advanced-011	imo-proofbench	0.793158	none	False	True	different	other functional equation	first reader
+renamed	numina_math	data/train-00004-of-00005.parquet:126114	imo-bench-geometry-036	imo-answerbench	0.793091	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:119153	b42ad302b1224bbd9a04f22647a903ac	supergpqa	0.793088	none	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:6302	4db7c5996aac4609a38237841dcc21c8	supergpqa	0.793072	none	False	False			
+renamed	deepscaler	deepscaler.json:6157	imo-bench-number_theory-066	imo-answerbench	0.792893	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:8491	PB-Basic-027	imo-proofbench	0.792892	none	False	False			
+renamed	deepscaler	deepscaler.json:21476	imo-bench-geometry-036	imo-answerbench	0.792869	none	False	False			
+renamed	deepscaler	deepscaler.json:2256	imo-bench-geometry-100	imo-answerbench	0.792763	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:14243	imo-bench-geometry-036	imo-answerbench	0.792682	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:7611	imo-bench-combinatorics-034	imo-answerbench	0.792475	none	False	True	changed	same problem; the item specialises the three general parameters to fixed values	first reader
+renamed	polaris	polaris-data-53K.jsonl:43625	imo-bench-geometry-041	imo-answerbench	0.792473	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:30240	PB-Advanced-022	imo-proofbench	0.792310	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:152859	imo-bench-algebra-053	imo-answerbench	0.792307	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:20312	imo-bench-number_theory-035	imo-answerbench	0.792264	none	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:8559	imo-bench-geometry-095	imo-answerbench	0.792195	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:89	imo-bench-geometry-013	imo-answerbench	0.792095	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:11500	PB-Basic-001	imo-proofbench	0.792018	not real	False	True			
+renamed	deepscaler	deepscaler.json:22017	imo-bench-geometry-054	imo-answerbench	0.791929	none	False	False			
+renamed	deepscaler	deepscaler.json:2256	imo-bench-geometry-036	imo-answerbench	0.791611	none	False	False			
+renamed	deepscaler	deepscaler.json:31779	imo-bench-geometry-036	imo-answerbench	0.791569	none	False	False			
+renamed	deepscaler	deepscaler.json:7387	imo-bench-geometry-053	imo-answerbench	0.791564	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:1875	imo-bench-geometry-052	imo-answerbench	0.791350	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:14612	imo-bench-algebra-005	imo-answerbench	0.791245	none	False	True			
+renamed	numina_math	data/train-00001-of-00005.parquet:6170	imo-bench-geometry-081	imo-answerbench	0.790948	none	False	False			
+renamed	deepscaler	deepscaler.json:32874	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.790874	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:10273	imo-bench-geometry-034	imo-answerbench	0.790839	none	False	False	different	shared frame only (areas in a parallelogram); different construction and ask	first reader
+renamed	deepscaler	deepscaler.json:7214	imo-bench-geometry-068	imo-answerbench	0.790835	none	False	False			
+renamed	deepscaler	deepscaler.json:17701	imo-bench-geometry-087	imo-answerbench	0.790752	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:6027	imo-bench-geometry-087	imo-answerbench	0.790752	none	False	False			
+renamed	deepscaler	deepscaler.json:26116	imo-bench-geometry-096	imo-answerbench	0.790505	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:106030	imo-bench-geometry-043	imo-answerbench	0.790461	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:27938	PB-Basic-008	imo-proofbench	0.790276	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:26246	imo-bench-geometry-100	imo-answerbench	0.790273	none	False	False			
+renamed	deepscaler	deepscaler.json:6400	imo-bench-algebra-068	imo-answerbench	0.790155	none	False	False			
+renamed	deepscaler	deepscaler.json:6775	imo-bench-geometry-068	imo-answerbench	0.789970	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:3016	imo-bench-geometry-036	imo-answerbench	0.789804	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:33823	imo-bench-number_theory-066	imo-answerbench	0.789668	none	False	True			
+renamed	numina_math	data/train-00003-of-00005.parquet:11188	imo-bench-geometry-095	imo-answerbench	0.789581	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:20317	imo-bench-geometry-095	imo-answerbench	0.789581	none	False	False			
+renamed	deepscaler	deepscaler.json:6157	PB-Advanced-011	imo-proofbench	0.789509	none	False	True			
+renamed	deepscaler	deepscaler.json:32389	imo-bench-geometry-036	imo-answerbench	0.789275	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:25406	PB-Advanced-013	imo-proofbench	0.789112	none	False	True			
+renamed	deepscaler	deepscaler.json:14839	imo-bench-geometry-067	imo-answerbench	0.788950	none	False	False			
+renamed	deepscaler	deepscaler.json:5978	PB-Advanced-011	imo-proofbench	0.788896	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:35115	imo-bench-algebra-077	imo-answerbench	0.788834	none	False	True			
+renamed	numina_math	data/train-00002-of-00005.parquet:165493	imo-bench-geometry-010	imo-answerbench	0.788833	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:23265	imo-bench-geometry-071	imo-answerbench	0.788807	none	False	False			
+renamed	deepscaler	deepscaler.json:7214	imo-bench-geometry-053	imo-answerbench	0.788728	none	False	False			
+renamed	deepscaler	deepscaler.json:36078	imo-bench-geometry-059	imo-answerbench	0.788713	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:23212	imo-bench-geometry-052	imo-answerbench	0.788609	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3611	imo-bench-geometry-036	imo-answerbench	0.788567	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:106030	imo-bench-geometry-022	imo-answerbench	0.788535	none	False	False			
+renamed	numina_math	data/train-00003-of-00005.parquet:138064	37403c03f97d448eab5fd617df82ddfe	supergpqa	0.788414	none	False	False			
+renamed	deepscaler	deepscaler.json:29536	imo-bench-geometry-053	imo-answerbench	0.788414	none	False	False			
+renamed	deepscaler	deepscaler.json:6315	imo-bench-number_theory-066	imo-answerbench	0.788264	none	False	True			
+renamed	numina_math	data/train-00000-of-00005.parquet:106739	imo-bench-algebra-064	imo-answerbench	0.788243	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:16745	imo-bench-geometry-081	imo-answerbench	0.788234	none	False	False			
+renamed	deepscaler	deepscaler.json:17439	4db7c5996aac4609a38237841dcc21c8	supergpqa	0.788061	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3722	imo-bench-geometry-059	imo-answerbench	0.787919	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:86879	PB-Advanced-011	imo-proofbench	0.787887	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:36220	imo-bench-geometry-036	imo-answerbench	0.787836	none	False	False			
+renamed	deepscaler	deepscaler.json:2991	imo-bench-geometry-064	imo-answerbench	0.787753	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:28593	imo-bench-geometry-067	imo-answerbench	0.787753	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:46452	imo-bench-geometry-068	imo-answerbench	0.787745	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:29428	imo-bench-number_theory-059	imo-answerbench	0.787721	none	False	True			
+renamed	deepscaler	deepscaler.json:6041	PB-Advanced-011	imo-proofbench	0.787716	none	False	True			
+renamed	deepscaler	deepscaler.json:31781	imo-bench-geometry-100	imo-answerbench	0.787691	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:48583	imo-bench-geometry-052	imo-answerbench	0.787447	none	False	False			
+renamed	deepscaler	deepscaler.json:10913	imo-bench-geometry-068	imo-answerbench	0.787430	none	False	False			
+renamed	numina_math	data/train-00003-of-00005.parquet:2617	imo-bench-algebra-069	imo-answerbench	0.787411	none	False	False			
+renamed	deepscaler	deepscaler.json:6400	PB-Basic-007	imo-proofbench	0.787394	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:34785	imo-bench-number_theory-069	imo-answerbench	0.787326	none	False	True			
+renamed	deepscaler	deepscaler.json:13206	imo-bench-geometry-010	imo-answerbench	0.787311	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:17676	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.787305	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:2693	PB-Advanced-006	imo-proofbench	0.787278	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:52822	imo-bench-geometry-095	imo-answerbench	0.787263	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:24404	imo-bench-geometry-036	imo-answerbench	0.787191	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:89739	8050fed3a48c4035b0376bc9c1badb7a	supergpqa	0.787070	none	False	True			
+renamed	deepscaler	deepscaler.json:10245	imo-bench-geometry-036	imo-answerbench	0.787066	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:35583	imo-bench-geometry-055	imo-answerbench	0.787047	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:133731	imo-bench-geometry-057	imo-answerbench	0.787013	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:17144	imo-bench-geometry-057	imo-answerbench	0.787013	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:36501	imo-bench-geometry-059	imo-answerbench	0.786983	none	False	False			
+renamed	numina_math	data/train-00003-of-00005.parquet:56490	ffd6249ae0ec46e4ad8ecbb8d89c72dd	supergpqa	0.786742	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:12707	imo-bench-geometry-036	imo-answerbench	0.786723	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:51270	imo-bench-geometry-052	imo-answerbench	0.786674	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:165770	imo-bench-geometry-035	imo-answerbench	0.786652	none	False	False			
+renamed	deepscaler	deepscaler.json:32023	imo-bench-geometry-050	imo-answerbench	0.786639	none	False	False			
+renamed	deepscaler	deepscaler.json:7072	imo-bench-geometry-052	imo-answerbench	0.786593	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:17377	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.786536	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:33508	imo-bench-algebra-069	imo-answerbench	0.786517	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:14879	imo-bench-geometry-100	imo-answerbench	0.786428	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:17342	imo-bench-geometry-078	imo-answerbench	0.786396	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:28676	imo-bench-geometry-068	imo-answerbench	0.786385	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:36890	imo-bench-geometry-046	imo-answerbench	0.786300	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:6301	imo-bench-geometry-054	imo-answerbench	0.786264	none	False	False			
+renamed	deepscaler	deepscaler.json:4307	imo-bench-geometry-013	imo-answerbench	0.786182	none	False	False			
+renamed	deepscaler	deepscaler.json:1658	imo-bench-geometry-036	imo-answerbench	0.786110	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:92965	imo-bench-geometry-041	imo-answerbench	0.785946	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:43625	imo-bench-geometry-081	imo-answerbench	0.785752	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:5825	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.785716	none	False	False			
+renamed	deepscaler	deepscaler.json:32874	imo-bench-geometry-010	imo-answerbench	0.785679	none	False	False			
+renamed	deepscaler	deepscaler.json:27918	imo-bench-geometry-052	imo-answerbench	0.785642	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:36890	imo-bench-geometry-019	imo-answerbench	0.785608	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:34446	imo-bench-geometry-100	imo-answerbench	0.785424	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:8409	imo-bench-geometry-017	imo-answerbench	0.785388	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:6046	imo-bench-geometry-100	imo-answerbench	0.785271	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:156346	imo-bench-geometry-084	imo-answerbench	0.785169	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:32180	PB-Basic-027	imo-proofbench	0.785047	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:39174	imo-bench-geometry-100	imo-answerbench	0.785039	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:34704	imo-bench-geometry-077	imo-answerbench	0.785029	none	False	False			
+renamed	deepscaler	deepscaler.json:24759	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.785018	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:51293	imo-bench-geometry-013	imo-answerbench	0.784981	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:49408	imo-bench-combinatorics-038	imo-answerbench	0.784820	none	False	True			
+renamed	deepscaler	deepscaler.json:7387	imo-bench-geometry-054	imo-answerbench	0.784812	none	False	False			
+renamed	deepscaler	deepscaler.json:4086	imo-bench-algebra-077	imo-answerbench	0.784750	none	False	True			
+renamed	numina_math	data/train-00000-of-00005.parquet:130999	imo-bench-algebra-064	imo-answerbench	0.784668	not real	False	True			
+renamed	numina_math	data/train-00003-of-00005.parquet:11188	imo-bench-geometry-016	imo-answerbench	0.784654	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:20317	imo-bench-geometry-016	imo-answerbench	0.784654	none	False	False			
+renamed	deepscaler	deepscaler.json:31420	imo-bench-geometry-010	imo-answerbench	0.784630	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3437	imo-bench-geometry-100	imo-answerbench	0.784624	none	False	False			
+renamed	deepscaler	deepscaler.json:3989	4db7c5996aac4609a38237841dcc21c8	supergpqa	0.784610	none	False	False			
+renamed	deepscaler	deepscaler.json:27128	imo-bench-algebra-039	imo-answerbench	0.784586	none	False	True			
+renamed	deepscaler	deepscaler.json:6775	imo-bench-geometry-053	imo-answerbench	0.784585	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:27002	imo-bench-geometry-052	imo-answerbench	0.784571	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:20963	d131798674604dc6aadbf980d7b1410c	supergpqa	0.784563	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:23017	imo-bench-geometry-013	imo-answerbench	0.784407	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:167244	37403c03f97d448eab5fd617df82ddfe	supergpqa	0.784335	none	False	False			
+renamed	deepscaler	deepscaler.json:10907	imo-bench-algebra-005	imo-answerbench	0.784335	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:25447	PB-Advanced-022	imo-proofbench	0.784228	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:18415	imo-bench-geometry-013	imo-answerbench	0.784202	none	False	False			
+renamed	deepscaler	deepscaler.json:3989	imo-bench-geometry-099	imo-answerbench	0.784176	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:4717	imo-bench-geometry-050	imo-answerbench	0.784128	none	False	False			
+renamed	deepscaler	deepscaler.json:1658	imo-bench-geometry-068	imo-answerbench	0.784024	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:11454	imo-bench-geometry-014	imo-answerbench	0.783980	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:12707	imo-bench-geometry-100	imo-answerbench	0.783974	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:46643	imo-bench-number_theory-091	imo-answerbench	0.783880	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:15945	PB-Advanced-028	imo-proofbench	0.783869	none	False	False	different	proof problem on the same figure type; different construction and claim	first reader
+renamed	numina_math	data/train-00002-of-00005.parquet:169437	imo-bench-geometry-081	imo-answerbench	0.783856	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:46888	imo-bench-geometry-067	imo-answerbench	0.783821	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:46452	imo-bench-geometry-052	imo-answerbench	0.783786	none	False	False			
+renamed	deepscaler	deepscaler.json:4307	imo-bench-geometry-041	imo-answerbench	0.783659	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:43625	imo-bench-geometry-100	imo-answerbench	0.783646	none	False	False			
+renamed	numina_math	data/train-00000-of-00005.parquet:100094	imo-bench-geometry-062	imo-answerbench	0.783629	none	False	False	different	shared frame only (area of a quadrilateral); different figure and data	first reader
+renamed	dapo_math	data/dapo-math-17k.parquet:2891	imo-bench-geometry-068	imo-answerbench	0.783586	none	False	False			
+renamed	deepscaler	deepscaler.json:28096	imo-bench-geometry-050	imo-answerbench	0.783509	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:114504	imo-bench-geometry-067	imo-answerbench	0.783460	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:45088	imo-bench-geometry-033	imo-answerbench	0.783426	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:34120	imo-bench-geometry-041	imo-answerbench	0.783379	none	False	False			
+renamed	deepscaler	deepscaler.json:19812	imo-bench-algebra-096	imo-answerbench	0.783291	none	False	True			
+renamed	numina_math	data/train-00001-of-00005.parquet:55238	imo-bench-geometry-100	imo-answerbench	0.783280	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:70462	imo-bench-geometry-013	imo-answerbench	0.783236	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:15628	imo-bench-geometry-098	imo-answerbench	0.783208	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:1708	imo-bench-geometry-057	imo-answerbench	0.783197	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:46921	imo-bench-geometry-068	imo-answerbench	0.783142	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:34021	imo-bench-number_theory-015	imo-answerbench	0.783072	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:23874	imo-bench-geometry-036	imo-answerbench	0.783004	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:21612	imo-bench-geometry-095	imo-answerbench	0.782878	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:5221	imo-bench-geometry-054	imo-answerbench	0.782852	none	False	False			
+renamed	numina_math	data/train-00001-of-00005.parquet:2693	PB-Advanced-011	imo-proofbench	0.782819	none	False	True			
+renamed	deepscaler	deepscaler.json:31237	imo-bench-geometry-035	imo-answerbench	0.782795	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3949	imo-bench-geometry-035	imo-answerbench	0.782795	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:39737	34bf50596c814730b392712f22554f21	supergpqa	0.782791	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:47947	imo-bench-number_theory-066	imo-answerbench	0.782705	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:5142	imo-bench-geometry-062	imo-answerbench	0.782695	none	False	False			
+renamed	deepscaler	deepscaler.json:28890	imo-bench-geometry-069	imo-answerbench	0.782689	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:15155	imo-bench-geometry-068	imo-answerbench	0.782627	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:32180	imo-bench-geometry-016	imo-answerbench	0.782554	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:31680	4eee2c95638141cc9d215f37702ba8f1	supergpqa	0.782447	none	False	True			
+renamed	deepscaler	deepscaler.json:20333	imo-bench-algebra-021	imo-answerbench	0.782381	none	False	True			
+renamed	deepscaler	deepscaler.json:21970	imo-bench-geometry-054	imo-answerbench	0.782318	none	False	False			
+renamed	deepscaler	deepscaler.json:2991	imo-bench-geometry-010	imo-answerbench	0.782242	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:24404	imo-bench-geometry-100	imo-answerbench	0.782209	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:6234	imo-bench-geometry-053	imo-answerbench	0.782207	none	False	False			
+renamed	deepscaler	deepscaler.json:22826	imo-bench-geometry-036	imo-answerbench	0.782158	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:40462	imo-bench-combinatorics-059	imo-answerbench	0.782102	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:32923	imo-bench-geometry-052	imo-answerbench	0.781937	none	False	False			
+renamed	deepscaler	deepscaler.json:32116	imo-bench-geometry-052	imo-answerbench	0.781906	none	False	False			
+renamed	numina_math	data/train-00004-of-00005.parquet:165770	imo-bench-geometry-043	imo-answerbench	0.781871	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:8007	imo-bench-geometry-046	imo-answerbench	0.781840	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:3858	PB-Advanced-022	imo-proofbench	0.781829	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:23874	imo-bench-geometry-052	imo-answerbench	0.781801	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:34329	imo-bench-algebra-005	imo-answerbench	0.781790	none	False	True			
+renamed	numina_math	data/train-00001-of-00005.parquet:106030	imo-bench-geometry-035	imo-answerbench	0.781550	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:28007	imo-bench-algebra-092	imo-answerbench	0.781523	none	False	True			
+renamed	deepscaler	deepscaler.json:8843	imo-bench-algebra-092	imo-answerbench	0.781496	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:18410	imo-bench-geometry-052	imo-answerbench	0.781491	none	False	False			
+renamed	numina_math	data/train-00002-of-00005.parquet:75802	imo-bench-geometry-022	imo-answerbench	0.781469	none	False	False			
+renamed	numina_math	data/train-00003-of-00005.parquet:142976	imo-bench-geometry-052	imo-answerbench	0.781461	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:46921	imo-bench-geometry-052	imo-answerbench	0.781408	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:37649	imo-bench-algebra-092	imo-answerbench	0.781390	none	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:13786	320c2e8f42504a2484211e053b79b84d	supergpqa	0.781291	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:24571	imo-bench-number_theory-022	imo-answerbench	0.781276	none	False	True			
+renamed	dapo_math	data/dapo-math-17k.parquet:429	imo-bench-geometry-052	imo-answerbench	0.781254	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:29248	4db7c5996aac4609a38237841dcc21c8	supergpqa	0.781152	none	False	False			
+renamed	deepscaler	deepscaler.json:23199	imo-bench-geometry-068	imo-answerbench	0.781107	none	False	False			
+renamed	numina_math	data/train-00003-of-00005.parquet:19899	imo-bench-geometry-052	imo-answerbench	0.781101	none	False	False			
+renamed	deepscaler	deepscaler.json:25846	imo-bench-geometry-017	imo-answerbench	0.781061	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:16206	imo-bench-geometry-017	imo-answerbench	0.781061	none	False	False			
+renamed	deepscaler	deepscaler.json:12757	imo-bench-geometry-068	imo-answerbench	0.781028	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:30193	40a8e32a077f403fb147c293df0ce8eb	supergpqa	0.780922	none	False	False			
+renamed	dapo_math	data/dapo-math-17k.parquet:429	imo-bench-geometry-068	imo-answerbench	0.780912	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:11454	imo-bench-geometry-083	imo-answerbench	0.780887	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:19975	imo-bench-geometry-068	imo-answerbench	0.780809	none	False	False			
+renamed	deepscaler	deepscaler.json:10913	imo-bench-geometry-036	imo-answerbench	0.780600	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:16745	imo-bench-geometry-010	imo-answerbench	0.780583	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:25736	imo-bench-geometry-014	imo-answerbench	0.780537	none	False	False			
+renamed	deepscaler	deepscaler.json:4074	imo-bench-combinatorics-061	imo-answerbench	0.780492	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:8269	PB-Basic-003	imo-proofbench	0.780431	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:19652	imo-bench-combinatorics-059	imo-answerbench	0.780392	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:31483	imo-bench-geometry-052	imo-answerbench	0.780367	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:37450	PB-Advanced-014	imo-proofbench	0.780328	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:7634	imo-bench-geometry-013	imo-answerbench	0.780308	none	False	False			
+renamed	deepscaler	deepscaler.json:25846	PB-Basic-027	imo-proofbench	0.780177	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:16206	PB-Basic-027	imo-proofbench	0.780177	none	False	False			
+renamed	polaris	polaris-data-53K.jsonl:17875	imo-bench-combinatorics-059	imo-answerbench	0.780174	none	False	True			
+renamed	polaris	polaris-data-53K.jsonl:7734	PB-Advanced-003	imo-proofbench	0.780167	none	False	False			
+renamed	deepscaler	deepscaler.json:28567	imo-bench-number_theory-091	imo-answerbench	0.780163	none	False	False			
+renamed	deepscaler	deepscaler.json:4074	imo-bench-algebra-066	imo-answerbench	0.780137	none	False	True			
+renamed	numina_math	data/train-00003-of-00005.parquet:2006	PB-Advanced-022	imo-proofbench	0.780098	none	False	False			
+renamed	deepscaler	deepscaler.json:15846	imo-bench-geometry-100	imo-answerbench	0.780065	none	False	False			
+renamed	deepscaler	deepscaler.json:29271	imo-bench-geometry-087	imo-answerbench	0.780023	none	False	False			
