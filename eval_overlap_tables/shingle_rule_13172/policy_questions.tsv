@@ -1,0 +1,477 @@
+benchmark	item	category	review_dapo_math	review_deepscaler	review_numina_math	review_polaris	new_dapo_math	new_deepscaler	new_numina_math	new_polaris	review_rows_rejected_by_converter	review_rows_in_conflicting_groups	found_as_written	found_k5_none_0.5	found_k5_M_0.5	found_k5_M_0.4	found_k5_LM_0.5	found_k5_LM_0.4	found_k5_A_0.5	found_k5_A_0.4	found_k5_AL_0.5	found_k5_AL_0.4	best_k5_LM_overlap_if_no_real_row
+imo-answerbench	imo-bench-algebra-001	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-002	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-003	Algebra	0	0	0	0	0	0	0	0	0	0											0.417
+imo-answerbench	imo-bench-algebra-004	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-005	Algebra	0	1	0	1	0	0	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-algebra-006	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-007	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-008	Algebra	0	0	0	0	1	0	3	2	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-algebra-009	Algebra	0	0	0	0	0	0	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-algebra-010	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-011	Algebra	0	0	0	0	0	0	1	1	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-algebra-012	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-013	Algebra	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-algebra-014	Algebra	0	0	0	0	0	1	2	2	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-algebra-015	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-016	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-017	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-018	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-019	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-020	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-021	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-022	Algebra	1	0	1	0	0	0	0	0	0	0	False	False	False	True	False	True	False	True	False	False	
+imo-answerbench	imo-bench-algebra-023	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-024	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-025	Algebra	0	0	0	0	0	0	0	0	0	0											0.353
+imo-answerbench	imo-bench-algebra-026	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-027	Algebra	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-algebra-028	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-029	Algebra	0	0	0	0	0	0	0	0	0	0											0.429
+imo-answerbench	imo-bench-algebra-030	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-031	Algebra	0	0	0	0	0	0	0	0	0	0											0.400
+imo-answerbench	imo-bench-algebra-032	Algebra	0	0	0	0	0	0	0	0	0	0											0.400
+imo-answerbench	imo-bench-algebra-033	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-034	Algebra	0	0	0	0	0	0	0	0	0	0											0.429
+imo-answerbench	imo-bench-algebra-035	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-037	Algebra	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-algebra-038	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-039	Algebra	0	0	0	0	0	0	0	0	0	0											0.364
+imo-answerbench	imo-bench-algebra-040	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-041	Algebra	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	True	
+imo-answerbench	imo-bench-algebra-042	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-043	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-044	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-045	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-046	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-047	Algebra	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-algebra-048	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-049	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-050	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-051	Algebra	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-algebra-052	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-053	Algebra	0	0	1	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-algebra-054	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-055	Algebra	0	0	0	0	0	0	0	0	0	0											0.417
+imo-answerbench	imo-bench-algebra-056	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-057	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-058	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-059	Algebra	0	0	1	1	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-algebra-060	Algebra	0	0	0	0	0	0	0	0	0	0											0.500
+imo-answerbench	imo-bench-algebra-061	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-062	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-063	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-064	Algebra	0	0	0	0	0	0	0	0	0	0											0.440
+imo-answerbench	imo-bench-algebra-065	Algebra	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-algebra-066	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-067	Algebra	0	0	0	0	0	0	0	0	0	0											0.364
+imo-answerbench	imo-bench-algebra-068	Algebra	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-algebra-069	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-070	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-071	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-072	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-073	Algebra	0	0	0	0	0	0	0	0	0	0											0.625
+imo-answerbench	imo-bench-algebra-074	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-075	Algebra	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-algebra-076	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-077	Algebra	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-algebra-078	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-079	Algebra	0	0	0	0	0	0	0	0	0	0											0.308
+imo-answerbench	imo-bench-algebra-080	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-081	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-082	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-083	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-084	Algebra	0	0	0	0	0	0	0	0	0	0											0.308
+imo-answerbench	imo-bench-algebra-085	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-086	Algebra	0	0	0	0	0	0	1	1	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-algebra-087	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-088	Algebra	0	0	0	0	0	0	0	0	0	0											0.308
+imo-answerbench	imo-bench-algebra-089	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-090	Algebra	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-algebra-091	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-092	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-093	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-094	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-095	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-096	Algebra	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-algebra-097	Algebra	0	0	0	0	0	0	1	0	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-algebra-098	Algebra	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-algebra-099	Algebra	0	0	0	0	0	0	0	0	0	0											0.524
+imo-answerbench	imo-bench-algebra-100	Algebra	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-combinatorics-001	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-002	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-003	Combinatorics	0	0	0	0	0	0	0	0	1	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-004	Combinatorics	0	0	0	0	0	0	1	1	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-combinatorics-005	Combinatorics	0	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-006	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-007	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-008	Combinatorics	0	1	1	1	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-009	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-010	Combinatorics	0	0	2	2	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-011	Combinatorics	0	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-012	Combinatorics	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-013	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-014	Combinatorics	0	0	0	0	0	0	1	0	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-combinatorics-015	Combinatorics	0	0	0	0	1	1	1	2	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-016	Combinatorics	0	0	1	2	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-017	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-018	Combinatorics	0	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-019	Combinatorics	0	1	0	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-020	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-021	Combinatorics	0	0	1	0	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-022	Combinatorics	0	0	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-023	Combinatorics	0	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-024	Combinatorics	0	0	1	0	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-025	Combinatorics	1	1	0	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-026	Combinatorics	0	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-027	Combinatorics	0	0	1	0	0	0	0	0	2	0	False	False	False	True	False	True	False	True	True	True	
+imo-answerbench	imo-bench-combinatorics-028	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-029	Combinatorics	0	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-030	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-031	Combinatorics	0	0	2	0	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-032	Combinatorics	0	1	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-033	Combinatorics	0	0	1	0	0	0	0	0	1	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-034	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-035	Combinatorics	0	0	1	1	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-036	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-037	Combinatorics	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-038	Combinatorics	0	0	2	2	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-039	Combinatorics	0	0	2	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-040	Combinatorics	0	1	2	3	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-041	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-042	Combinatorics	0	1	2	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-043	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-044	Combinatorics	0	0	2	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-045	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-046	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-047	Combinatorics	0	1	2	3	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-048	Combinatorics	0	1	2	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-049	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-050	Combinatorics	1	0	2	2	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-051	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-052	Combinatorics	0	0	0	0	0	1	0	0	1	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-053	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-054	Combinatorics	0	0	2	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-055	Combinatorics	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-combinatorics-056	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-057	Combinatorics	1	0	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-058	Combinatorics	0	1	1	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-059	Combinatorics	1	0	0	1	0	0	0	0	1	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-060	Combinatorics	0	1	1	2	0	0	4	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-061	Combinatorics	2	0	2	1	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-062	Combinatorics	1	0	1	0	0	0	0	0	1	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-063	Combinatorics	1	0	1	0	0	0	0	0	1	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-064	Combinatorics	2	0	2	1	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-065	Combinatorics	0	0	0	0	0	0	0	0	1	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-066	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-067	Combinatorics	0	0	2	3	0	0	0	0	0	0	False	True	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-combinatorics-068	Combinatorics	1	1	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-069	Combinatorics	1	0	1	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-070	Combinatorics	0	0	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-071	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-072	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-073	Combinatorics	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-combinatorics-074	Combinatorics	0	1	2	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-075	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-076	Combinatorics	0	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-077	Combinatorics	1	0	2	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-078	Combinatorics	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-combinatorics-079	Combinatorics	1	0	2	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-080	Combinatorics	1	1	2	3	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-081	Combinatorics	0	0	0	0	0	0	0	0	1	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-082	Combinatorics	1	0	2	2	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-083	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-084	Combinatorics	0	1	1	0	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-085	Combinatorics	0	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-086	Combinatorics	1	1	1	3	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-087	Combinatorics	0	0	0	0	0	1	1	2	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-088	Combinatorics	0	0	1	0	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-089	Combinatorics	0	1	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-090	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-091	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-092	Combinatorics	0	1	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-093	Combinatorics	0	1	0	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-combinatorics-094	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-095	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-096	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-097	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-098	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-099	Combinatorics	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-combinatorics-100	Combinatorics	0	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-001	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-002	Geometry	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	True	
+imo-answerbench	imo-bench-geometry-003	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-004	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-005	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-006	Geometry	0	0	0	0	0	0	0	0	1	0											below 0.3
+imo-answerbench	imo-bench-geometry-007	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-008	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-009	Geometry	0	0	1	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-geometry-010	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-011	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-012	Geometry	0	0	0	0	0	0	1	1	0	0	False	False	False	False	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-013	Geometry	0	0	0	0	0	0	0	1	0	0	False	False	False	True	False	True	False	True	True	True	
+imo-answerbench	imo-bench-geometry-014	Geometry	0	0	0	0	0	0	1	2	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-015	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-016	Geometry	0	0	0	0	0	0	1	1	0	0	False	False	True	True	True	True	True	True	False	True	
+imo-answerbench	imo-bench-geometry-017	Geometry	0	0	0	0	0	0	1	2	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-018	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-019	Geometry	0	0	0	0	0	0	1	2	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-020	Geometry	0	0	1	2	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-021	Geometry	0	1	2	1	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-022	Geometry	0	0	1	2	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-023	Geometry	0	0	0	0	0	0	1	0	1	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-geometry-024	Geometry	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-geometry-025	Geometry	0	0	1	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-026	Geometry	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-geometry-027	Geometry	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-geometry-028	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-029	Geometry	0	0	0	0	0	0	2	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-030	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-031	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-032	Geometry	0	0	0	0	0	1	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-033	Geometry	0	0	0	0	0	1	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-034	Geometry	0	0	0	0	0	0	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-035	Geometry	0	0	1	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-036	Geometry	0	0	0	0	1	0	1	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-037	Geometry	0	0	0	0	1	0	1	3	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-038	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-039	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-040	Geometry	0	0	1	0	0	0	0	0	0	0	False	False	False	False	False	True	False	True	False	True	
+imo-answerbench	imo-bench-geometry-041	Geometry	0	0	0	0	0	0	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-042	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-043	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-044	Geometry	0	0	0	0	0	1	1	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-045	Geometry	0	0	1	1	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-046	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-047	Geometry	0	0	0	0	0	0	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-048	Geometry	0	0	0	0	0	0	1	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-049	Geometry	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-geometry-050	Geometry	0	0	0	0	1	2	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-051	Geometry	1	1	0	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-052	Geometry	1	1	3	0	0	0	4	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-053	Geometry	0	0	0	0	1	1	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-054	Geometry	1	1	0	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-055	Geometry	1	1	0	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-056	Geometry	0	0	0	0	0	0	1	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-geometry-057	Geometry	0	0	0	0	1	2	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-058	Geometry	0	0	0	0	1	1	1	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-059	Geometry	1	1	1	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-060	Geometry	0	0	0	0	1	1	0	3	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-061	Geometry	0	0	0	0	0	1	0	0	0	0	False	False	False	False	False	False	False	False	False	True	
+imo-answerbench	imo-bench-geometry-062	Geometry	1	1	0	1	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-063	Geometry	1	1	0	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-064	Geometry	1	1	0	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-065	Geometry	0	0	0	0	0	1	0	0	0	0	False	False	False	False	False	False	False	False	False	True	
+imo-answerbench	imo-bench-geometry-066	Geometry	1	1	0	1	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-067	Geometry	0	0	0	0	1	1	0	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-068	Geometry	0	0	0	0	1	1	0	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-069	Geometry	1	1	0	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-070	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-071	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-072	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-073	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-074	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-075	Geometry	0	0	1	0	0	0	3	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-076	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-077	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-078	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-079	Geometry	0	0	0	0	0	0	1	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-080	Geometry	0	0	0	0	0	0	0	0	0	0											0.353
+imo-answerbench	imo-bench-geometry-081	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-082	Geometry	0	0	1	0	0	0	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-083	Geometry	0	0	0	0	0	1	2	0	0	0	False	False	False	True	False	True	False	True	True	True	
+imo-answerbench	imo-bench-geometry-084	Geometry	0	0	0	0	0	1	2	2	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-085	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-086	Geometry	0	0	2	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-087	Geometry	0	0	0	0	0	0	1	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-088	Geometry	1	0	1	2	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-089	Geometry	0	0	1	0	0	0	0	0	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-geometry-090	Geometry	1	1	1	1	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-091	Geometry	0	0	2	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-092	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-093	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-094	Geometry	0	0	0	0	0	0	1	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-095	Geometry	0	0	0	0	0	0	0	0	0	0											0.316
+imo-answerbench	imo-bench-geometry-096	Geometry	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-geometry-097	Geometry	0	0	1	2	0	0	0	0	0	0	False	True	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-geometry-098	Geometry	1	0	1	2	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-geometry-099	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-geometry-100	Geometry	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-001	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-002	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-003	Number theory	0	0	0	0	0	0	0	0	0	0											0.346
+imo-answerbench	imo-bench-number_theory-004	Number theory	0	0	0	0	0	0	0	0	0	0											0.444
+imo-answerbench	imo-bench-number_theory-005	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-006	Number theory	0	0	0	0	0	0	0	0	0	0											0.350
+imo-answerbench	imo-bench-number_theory-007	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-008	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-009	Number theory	0	0	0	0	0	0	0	0	0	0											0.400
+imo-answerbench	imo-bench-number_theory-010	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-011	Number theory	0	1	1	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-number_theory-012	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-013	Number theory	0	0	0	0	0	0	0	0	0	0											0.320
+imo-answerbench	imo-bench-number_theory-014	Number theory	0	0	0	0	0	0	0	0	0	0											0.412
+imo-answerbench	imo-bench-number_theory-015	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-016	Number theory	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-number_theory-017	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-018	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-019	Number theory	0	0	0	0	1	0	2	3	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-number_theory-020	Number theory	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-number_theory-021	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-022	Number theory	0	0	0	0	0	0	1	0	0	0	False	False	False	True	False	False	False	True	False	True	
+imo-answerbench	imo-bench-number_theory-023	Number theory	0	0	0	0	0	0	1	0	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-number_theory-024	Number theory	0	0	0	0	0	1	5	1	0	0	False	False	True	True	True	True	True	True	True	True	
+imo-answerbench	imo-bench-number_theory-025	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-026	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-027	Number theory	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-number_theory-028	Number theory	0	0	0	0	0	0	0	0	0	0											0.364
+imo-answerbench	imo-bench-number_theory-029	Number theory	0	0	0	0	0	0	0	0	0	0											0.429
+imo-answerbench	imo-bench-number_theory-030	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-031	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-032	Number theory	0	0	0	0	0	0	0	0	0	0											0.556
+imo-answerbench	imo-bench-number_theory-033	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-034	Number theory	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-number_theory-035	Number theory	0	0	0	0	0	0	0	0	0	0											0.375
+imo-answerbench	imo-bench-number_theory-036	Number theory	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-number_theory-037	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-038	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-039	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-040	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-041	Number theory	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-number_theory-042	Number theory	0	0	0	0	0	0	1	1	0	0	False	False	False	True	False	True	False	True	False	True	
+imo-answerbench	imo-bench-number_theory-043	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-044	Number theory	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-number_theory-045	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-046	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-047	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-048	Number theory	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-number_theory-049	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-050	Number theory	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-number_theory-051	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-052	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-053	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-054	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-055	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-056	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-057	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-058	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-059	Number theory	0	0	0	0	0	0	0	0	0	0											0.300
+imo-answerbench	imo-bench-number_theory-060	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-061	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-062	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-063	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-064	Number theory	0	0	0	0	0	0	0	0	0	0											0.357
+imo-answerbench	imo-bench-number_theory-065	Number theory	0	0	0	0	0	0	0	0	0	0											0.333
+imo-answerbench	imo-bench-number_theory-066	Number theory	0	0	0	0	0	0	0	0	0	0											0.455
+imo-answerbench	imo-bench-number_theory-067	Number theory	0	0	0	0	0	1	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-answerbench	imo-bench-number_theory-068	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-069	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-070	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-071	Number theory	0	0	0	0	0	0	0	0	0	0											0.692
+imo-answerbench	imo-bench-number_theory-072	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-073	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-074	Number theory	0	0	0	0	0	0	0	0	0	0											0.412
+imo-answerbench	imo-bench-number_theory-075	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-076	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-077	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-078	Number theory	0	0	0	0	0	0	0	0	0	0											0.556
+imo-answerbench	imo-bench-number_theory-079	Number theory	0	0	0	0	0	0	0	0	0	0											0.500
+imo-answerbench	imo-bench-number_theory-080	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-081	Number theory	0	0	0	0	0	0	0	0	0	0											0.312
+imo-answerbench	imo-bench-number_theory-082	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-083	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-084	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-085	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-086	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-087	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-088	Number theory	0	0	0	0	0	0	0	0	0	0											0.357
+imo-answerbench	imo-bench-number_theory-089	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-090	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-091	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-092	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-093	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-094	Number theory	0	0	0	0	0	0	0	0	0	0											0.556
+imo-answerbench	imo-bench-number_theory-095	Number theory	0	0	0	0	0	0	0	0	0	0											0.389
+imo-answerbench	imo-bench-number_theory-096	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-097	Number theory	0	0	0	0	0	0	0	0	0	0											0.643
+imo-answerbench	imo-bench-number_theory-098	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-answerbench	imo-bench-number_theory-099	Number theory	0	0	0	0	0	0	0	0	0	0											0.500
+imo-answerbench	imo-bench-number_theory-100	Number theory	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-001	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	1	0											0.750
+imo-proofbench	PB-Basic-002	Algebra (pre-IMO)	0	0	0	0	0	0	0	0	0	0											0.375
+imo-proofbench	PB-Basic-003	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.667
+imo-proofbench	PB-Basic-004	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.500
+imo-proofbench	PB-Basic-005	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-006	Algebra (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-007	Algebra (IMO-medium)	0	0	0	0	0	0	0	0	0	0											0.473
+imo-proofbench	PB-Basic-008	Algebra (pre-IMO)	0	0	0	0	0	0	0	0	0	0											0.360
+imo-proofbench	PB-Basic-009	Combinatorics (IMO-easy)	0	1	2	2	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-proofbench	PB-Basic-010	Combinatorics (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-011	Combinatorics (IMO-easy)	0	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+imo-proofbench	PB-Basic-012	Combinatorics (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-013	Combinatorics (pre-IMO)	0	0	2	0	0	0	0	0	0	0	False	False	False	False	False	False	False	False	False	False	
+imo-proofbench	PB-Basic-014	Combinatorics (pre-IMO)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-015	Combinatorics (pre-IMO)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-016	Combinatorics (pre-IMO)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-017	Number theory (pre-IMO)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-018	Number theory (pre-IMO)	0	0	0	0	0	0	0	0	0	0											0.385
+imo-proofbench	PB-Basic-019	Number theory (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-020	Number theory (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.417
+imo-proofbench	PB-Basic-021	Number theory (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-022	Number theory (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.400
+imo-proofbench	PB-Basic-023	Number theory (IMO-medium)	0	0	0	0	0	0	0	0	0	0											0.308
+imo-proofbench	PB-Basic-024	Number theory (IMO-medium)	0	0	0	0	0	0	0	0	0	0											0.389
+imo-proofbench	PB-Basic-025	Geometry (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-026	Geometry (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-027	Geometry (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.382
+imo-proofbench	PB-Basic-028	Geometry (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Basic-029	Geometry (IMO-medium)	0	0	1	0	0	0	0	0	1	0	False	True	True	True	True	True	True	True	True	True	
+imo-proofbench	PB-Basic-030	Geometry (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-001	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-002	Combinatorics (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-003	Geometry (IMO-hard)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-004	Combinatorics (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-005	Geometry (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-006	Algebra (IMO-hard)	0	0	0	0	0	0	0	0	0	0											0.600
+imo-proofbench	PB-Advanced-007	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-008	Number theory (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-009	Geometry (IMO-hard)	0	0	0	0	0	0	0	0	0	0											0.308
+imo-proofbench	PB-Advanced-010	Geometry (IMO-medium)	0	0	0	0	0	0	0	0	0	0											0.308
+imo-proofbench	PB-Advanced-011	Algebra (IMO-medium)	0	0	0	0	0	0	0	0	0	0											0.536
+imo-proofbench	PB-Advanced-012	Number theory (IMO-hard)	0	0	0	0	0	0	0	0	0	0											0.500
+imo-proofbench	PB-Advanced-013	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.435
+imo-proofbench	PB-Advanced-014	Combinatorics (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-015	Geometry (IMO-hard)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-016	Geometry (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-017	Number theory (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-018	Combinatorics (IMO-hard)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-019	Algebra (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.333
+imo-proofbench	PB-Advanced-020	Number theory (IMO-medium)	0	0	0	0	0	0	0	0	0	0											0.500
+imo-proofbench	PB-Advanced-021	Combinatorics (IMO-hard)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-022	Geometry (IMO-easy)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-023	Combinatorics (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-024	Algebra (IMO-hard)	0	0	0	0	0	0	0	0	0	0											0.350
+imo-proofbench	PB-Advanced-025	Number theory (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.579
+imo-proofbench	PB-Advanced-026	Algebra (IMO-medium)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-027	Combinatorics (IMO-hard)	0	0	0	0	0	0	0	0	0	0											below 0.3
+imo-proofbench	PB-Advanced-028	Geometry (IMO-easy)	0	0	0	0	0	0	0	0	0	0											0.432
+imo-proofbench	PB-Advanced-029	Number theory (IMO-medium)	0	0	0	0	0	0	0	0	0	0											0.375
+imo-proofbench	PB-Advanced-030	Combinatorics (IMO-hard)	0	0	0	0	0	0	0	0	0	0											below 0.3
+supergpqa	c14387a7b0014a41af41f32be5e17a66		2	1	0	0	0	0	1	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	174290122c3d4c73a6443bbfc3fc3ee1		0	1	0	1	2	0	0	2	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	29ed67e88a34484da6788e38de2d990b		0	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	f336f4f7863447c1afefde9e74281434		0	0	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	8d4f9664b8bc4fdea191b6b99550974f		2	0	1	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	320c2e8f42504a2484211e053b79b84d		0	0	0	0	0	0	1	0	0	0	False	True	True	True	True	True	True	True	True	True	
+supergpqa	ff08acf886a048119cc4651bd9185258		1	1	0	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	e916c49eebc644e5a3301e4105a1d56c		0	0	0	0	0	0	0	0	1	0											0.364
+supergpqa	1d107b258b384df5ab7c3017c1772ef6		1	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	5df436f6a89b4d9985317e5c7b202b65		0	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	ee8c9f77a37e408984ed31bc44362452		0	0	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	cecfd9e5f6ac4989b9aea5571e9c5a7a		1	0	0	0	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	d5aeeab54d66402884025a6038acd942		1	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	e3b356f035b5449d8e6a7e5a531812ea		0	0	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	cf8c845c5b8641bcabf5f335c56e5b76		2	1	1	0	0	0	0	0	0	0	False	False	True	True	True	True	True	True	True	True	
+supergpqa	5443945af26e46cb8a54df05c0232866		0	1	1	1	0	0	0	0	0	0	True	True	True	True	True	True	True	True	True	True	
+supergpqa	be137ad8c3994ff1944122aea2cae5c5		1	0	0	0	0	0	0	0	0	0	False	True	False	True	True	True	True	True	True	True	

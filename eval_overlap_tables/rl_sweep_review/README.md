@@ -7,6 +7,13 @@ SuperGPQA, and whether the sweep's stage 1 gate (at least 2 of 6 spread 20-chara
 stripped stream) holds them. The files hold IDs, digests, labels and window counts, and no problem text. This folder
 is a hand-over and is not meant to be merged.
 
+Update of 2026-12-11: `../shingle_rule_13172/` lists 272 real pairs that this review did not find, in its
+`new_pairs.tsv` with the same join keys and gate columns. 153 of them are IMO-AnswerBench pairs on 62 questions,
+mostly restatements with renamed points or variables, which hold few of the masked windows this review searched
+with. The counts under "Counts" below are therefore lower bounds and the gate's pass rates there are upper bounds;
+the figures over both tables are in that folder's README ("The sweep's stage 1 gate on these pairs" and "Columns of
+`policy_questions.tsv`").
+
 | File | Rows | Content |
 | --- | ---: | --- |
 | `pairs.tsv` | 825 | One line per pair of a training row and an eval item that we labelled `copy` or `changed`. |
