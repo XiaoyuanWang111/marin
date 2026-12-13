@@ -1,0 +1,10 @@
+locator	contract	expected	paid_reply	kind
+polaris-data-53K.jsonl:9084	math	\frac{2016!}{1953!}	-(\frac{2016!}{1953!})	a_neg
+polaris-data-53K.jsonl:9259	math	\frac{2^{2016}}{2^{2017}-1}	-(\frac{2^{2016}}{2^{2017}-1})	a_neg
+polaris-data-53K.jsonl:25628	math	\frac{2^{1009}}{2^{1009}+1009}	-(\frac{2^{1009}}{2^{1009}+1009})	a_neg
+polaris-data-53K.jsonl:26194	math	\frac{32!}{(10!)^3 \cdot 2! \cdot 3!}	-(\frac{32!}{(10!)^3 \cdot 2! \cdot 3!})	a_neg
+polaris-data-53K.jsonl:29473	math	\frac{27!}{(9!)^3}	-(\frac{27!}{(9!)^3})	a_neg
+polaris-data-53K.jsonl:29893	math	\frac{2013^{2014}}{2013^{2013}-1}	-(\frac{2013^{2014}}{2013^{2013}-1})	a_neg
+polaris-data-53K.jsonl:31676	math	-\frac{1}{2^{80}}\cdot\binom{80}{29}	-(-\frac{1}{2^{80}}\cdot\binom{80}{29})	a_neg
+polaris-data-53K.jsonl:12496	choice	(D) 8	8.3	c_othertext
+polaris-data-53K.jsonl:31031	choice	(C) 7	7.5	c_othertext

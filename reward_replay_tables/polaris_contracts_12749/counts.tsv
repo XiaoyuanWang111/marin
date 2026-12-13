@@ -1,0 +1,165 @@
+key	value	definition
+rows_in	53291	rows of polaris-data-53K.jsonl at revision 296f8e34132e read by the build
+tasks_out	51855	rows the PR-head converter keeps as tasks (audited drop list NOT applied)
+rejected_choice_reference_mismatch	237	rows rejected with reason choice_reference_mismatch (audited drop list NOT applied)
+rejected_invalid_reference	1093	rows rejected with reason invalid_reference (audited drop list NOT applied)
+rejected_multipart_prompt_single_reference	14	rows rejected with reason multipart_prompt_single_reference (audited drop list NOT applied)
+rejected_unsupported_choice_reference	85	rows rejected with reason unsupported_choice_reference (audited drop list NOT applied)
+rejected_unsupported_piecewise_reference	6	rows rejected with reason unsupported_piecewise_reference (audited drop list NOT applied)
+rejected_unsupported_proof_contract	1	rows rejected with reason unsupported_proof_contract (audited drop list NOT applied)
+tasks_choice	492	tasks on the choice contract (converter branch)
+tasks_math	47729	tasks on the math contract (converter branch)
+tasks_set	37	tasks on the set contract (converter branch)
+tasks_word	3597	tasks on the word contract (converter branch)
+pr_control_not_pass	2	tasks whose golden control (the PR head's run_controls) does not pass
+grades_per_grader	89624	replies graded under each grader (upstream main and the PR head)
+grades_differ_main_vs_pr	0	replies whose outcome or reward differ between main's and the PR head's graders
+golden_choice_paid	492	golden replies (reference_reply) on the choice contract that are paid under main
+golden_choice_refused	0	golden replies (reference_reply) on the choice contract that are refused under main
+golden_choice_other	0	golden replies (reference_reply) on the choice contract that are other under main
+golden_math_paid	47728	golden replies (reference_reply) on the math contract that are paid under main
+golden_math_refused	0	golden replies (reference_reply) on the math contract that are refused under main
+golden_math_other	1	golden replies (reference_reply) on the math contract that are other under main
+golden_set_paid	36	golden replies (reference_reply) on the set contract that are paid under main
+golden_set_refused	1	golden replies (reference_reply) on the set contract that are refused under main
+golden_set_other	0	golden replies (reference_reply) on the set contract that are other under main
+golden_word_paid	3597	golden replies (reference_reply) on the word contract that are paid under main
+golden_word_refused	0	golden replies (reference_reply) on the word contract that are refused under main
+golden_word_other	0	golden replies (reference_reply) on the word contract that are other under main
+form_w_box_built	3597	replies of form w_box (see README) built under main
+form_w_box_paid	3597	replies of form w_box (see README) paid under main
+form_w_box_refused	0	replies of form w_box (see README) refused under main
+form_w_box_other	0	replies of form w_box (see README) other under main
+form_w_text_built	3597	replies of form w_text (see README) built under main
+form_w_text_paid	0	replies of form w_text (see README) paid under main
+form_w_text_refused	3597	replies of form w_text (see README) refused under main
+form_w_text_other	0	replies of form w_text (see README) other under main
+form_w_period_built	3597	replies of form w_period (see README) built under main
+form_w_period_paid	0	replies of form w_period (see README) paid under main
+form_w_period_refused	3597	replies of form w_period (see README) refused under main
+form_w_period_other	0	replies of form w_period (see README) other under main
+form_w_bare_built	3597	replies of form w_bare (see README) built under main
+form_w_bare_paid	3597	replies of form w_bare (see README) paid under main
+form_w_bare_refused	0	replies of form w_bare (see README) refused under main
+form_w_bare_other	0	replies of form w_bare (see README) other under main
+form_w_answer_built	3597	replies of form w_answer (see README) built under main
+form_w_answer_paid	0	replies of form w_answer (see README) paid under main
+form_w_answer_refused	3597	replies of form w_answer (see README) refused under main
+form_w_answer_other	0	replies of form w_answer (see README) other under main
+form_w_other_built	3597	replies of form w_other (see README) built under main
+form_w_other_paid	0	replies of form w_other (see README) paid under main
+form_w_other_refused	3597	replies of form w_other (see README) refused under main
+form_w_other_other	0	replies of form w_other (see README) other under main
+form_c_letter_built	492	replies of form c_letter (see README) built under main
+form_c_letter_paid	492	replies of form c_letter (see README) paid under main
+form_c_letter_refused	0	replies of form c_letter (see README) refused under main
+form_c_letter_other	0	replies of form c_letter (see README) other under main
+form_c_paren_built	492	replies of form c_paren (see README) built under main
+form_c_paren_paid	492	replies of form c_paren (see README) paid under main
+form_c_paren_refused	0	replies of form c_paren (see README) refused under main
+form_c_paren_other	0	replies of form c_paren (see README) other under main
+form_c_textbf_built	492	replies of form c_textbf (see README) built under main
+form_c_textbf_paid	0	replies of form c_textbf (see README) paid under main
+form_c_textbf_refused	492	replies of form c_textbf (see README) refused under main
+form_c_textbf_other	0	replies of form c_textbf (see README) other under main
+form_c_textbf_text_built	492	replies of form c_textbf_text (see README) built under main
+form_c_textbf_text_paid	0	replies of form c_textbf_text (see README) paid under main
+form_c_textbf_text_refused	492	replies of form c_textbf_text (see README) refused under main
+form_c_textbf_text_other	0	replies of form c_textbf_text (see README) other under main
+form_c_bare_built	492	replies of form c_bare (see README) built under main
+form_c_bare_paid	492	replies of form c_bare (see README) paid under main
+form_c_bare_refused	0	replies of form c_bare (see README) refused under main
+form_c_bare_other	0	replies of form c_bare (see README) other under main
+form_c_text_built	492	replies of form c_text (see README) built under main
+form_c_text_paid	489	replies of form c_text (see README) paid under main
+form_c_text_refused	3	replies of form c_text (see README) refused under main
+form_c_text_other	0	replies of form c_text (see README) other under main
+form_c_othertext_built	1967	replies of form c_othertext (see README) built under main
+form_c_othertext_paid	2	replies of form c_othertext (see README) paid under main
+form_c_othertext_refused	1965	replies of form c_othertext (see README) refused under main
+form_c_othertext_other	0	replies of form c_othertext (see README) other under main
+form_c_otherletter_built	492	replies of form c_otherletter (see README) built under main
+form_c_otherletter_paid	0	replies of form c_otherletter (see README) paid under main
+form_c_otherletter_refused	492	replies of form c_otherletter (see README) refused under main
+form_c_otherletter_other	0	replies of form c_otherletter (see README) other under main
+form_l_letter_built	93	replies of form l_letter (see README) built under main
+form_l_letter_paid	93	replies of form l_letter (see README) paid under main
+form_l_letter_refused	0	replies of form l_letter (see README) refused under main
+form_l_letter_other	0	replies of form l_letter (see README) other under main
+form_l_paren_built	93	replies of form l_paren (see README) built under main
+form_l_paren_paid	93	replies of form l_paren (see README) paid under main
+form_l_paren_refused	0	replies of form l_paren (see README) refused under main
+form_l_paren_other	0	replies of form l_paren (see README) other under main
+form_l_text_built	62	replies of form l_text (see README) built under main
+form_l_text_paid	1	replies of form l_text (see README) paid under main
+form_l_text_refused	61	replies of form l_text (see README) refused under main
+form_l_text_other	0	replies of form l_text (see README) other under main
+form_l_other_built	93	replies of form l_other (see README) built under main
+form_l_other_paid	0	replies of form l_other (see README) paid under main
+form_l_other_refused	93	replies of form l_other (see README) refused under main
+form_l_other_other	0	replies of form l_other (see README) other under main
+form_p_add_built	54	replies of form p_add (see README) built under main
+form_p_add_paid	0	replies of form p_add (see README) paid under main
+form_p_add_refused	54	replies of form p_add (see README) refused under main
+form_p_add_other	0	replies of form p_add (see README) other under main
+form_p_drop_built	114	replies of form p_drop (see README) built under main
+form_p_drop_paid	52	replies of form p_drop (see README) paid under main
+form_p_drop_refused	62	replies of form p_drop (see README) refused under main
+form_p_drop_other	0	replies of form p_drop (see README) other under main
+form_a_neg_built	9714	replies of form a_neg (see README) built under main
+form_a_neg_paid	7	replies of form a_neg (see README) paid under main
+form_a_neg_refused	9704	replies of form a_neg (see README) refused under main
+form_a_neg_other	3	replies of form a_neg (see README) other under main
+neg_nonrational_scalar	11131	boxed-math scalar references that forms.rational does not read (whole PR-head population)
+neg_reference_unparsed	908	of those, references latex2sympy2_extended does not parse to a finite scalar
+neg_unconfirmed	509	of those, negations the random-point evaluation does not confirm as different
+false_reward_rows	9	wrong replies (w_other, c_othertext, c_otherletter, l_other, a_neg) paid under main
+letter_only_tasks	93	boxed-math tasks whose reference is one option letter alone (regex in README.md)
+glued_word_tasks	40	word tasks whose reference is a phrase that lost its spaces (one reader's list)
+glued_word_graded	35	of those, tasks with a spaced phrase graded
+glued_word_paid	0	of those, spaced phrases paid under main
+dup_groups	251	groups of kept tasks whose problems are equal after whitespace collapsing and case folding
+dup_tasks	506	tasks in those groups
+dup_cross_grades	518	golden replies graded on another task of their group
+dup_groups_reference_strings_differ	13	duplicate groups whose reference strings differ
+dup_groups_refused_both_ways	7	duplicate groups with a pair whose golden replies are refused on each other's task both ways under main
+proof_tasks	2630	kept tasks whose problem matches the converter's PROOF_DEMAND
+proof_tasks_math	2582	proof-worded tasks on the math contract
+proof_tasks_set	7	proof-worded tasks on the set contract
+proof_tasks_word	41	proof-worded tasks on the word contract
+proof_ask0_refinprompt0	624	proof-worded tasks with asks_question=False and reference_in_prompt=False
+proof_ask0_refinprompt0_3plus	484	of those, references of at least 3 squashed characters
+proof_ask0_refinprompt1	1121	proof-worded tasks with asks_question=False and reference_in_prompt=True
+proof_ask0_refinprompt1_3plus	671	of those, references of at least 3 squashed characters
+proof_ask1_refinprompt0	559	proof-worded tasks with asks_question=True and reference_in_prompt=False
+proof_ask1_refinprompt0_3plus	372	of those, references of at least 3 squashed characters
+proof_ask1_refinprompt1	326	proof-worded tasks with asks_question=True and reference_in_prompt=True
+proof_ask1_refinprompt1_3plus	134	of those, references of at least 3 squashed characters
+proof_math_ask0_refinprompt0	595	proof-worded math tasks with asks_question=False and reference_in_prompt=False
+proof_math_ask0_refinprompt1	1110	proof-worded math tasks with asks_question=False and reference_in_prompt=True
+proof_math_ask1_refinprompt0	554	proof-worded math tasks with asks_question=True and reference_in_prompt=False
+proof_math_ask1_refinprompt1	323	proof-worded math tasks with asks_question=True and reference_in_prompt=True
+proof_set_ask0_refinprompt0	5	proof-worded set tasks with asks_question=False and reference_in_prompt=False
+proof_set_ask0_refinprompt1	0	proof-worded set tasks with asks_question=False and reference_in_prompt=True
+proof_set_ask1_refinprompt0	2	proof-worded set tasks with asks_question=True and reference_in_prompt=False
+proof_set_ask1_refinprompt1	0	proof-worded set tasks with asks_question=True and reference_in_prompt=True
+proof_word_ask0_refinprompt0	24	proof-worded word tasks with asks_question=False and reference_in_prompt=False
+proof_word_ask0_refinprompt1	11	proof-worded word tasks with asks_question=False and reference_in_prompt=True
+proof_word_ask1_refinprompt0	3	proof-worded word tasks with asks_question=True and reference_in_prompt=False
+proof_word_ask1_refinprompt1	3	proof-worded word tasks with asks_question=True and reference_in_prompt=True
+proof_golden_paid	2628	proof-worded tasks whose golden reply (the reference in a box) is paid under main
+dropped_choice_reference_mismatch_differs	131	rows rejected as choice_reference_mismatch whose kind is differs (README)
+dropped_choice_reference_mismatch_equal_after_spacing_removed	83	rows rejected as choice_reference_mismatch whose kind is equal_after_spacing_removed (README)
+dropped_choice_reference_mismatch_option_startswith_value_after	23	rows rejected as choice_reference_mismatch whose kind is option_startswith_value_after (README)
+dropped_unsupported_choice_reference_none	4	rows rejected as unsupported_choice_reference whose kind is none (README)
+dropped_unsupported_choice_reference_paren	25	rows rejected as unsupported_choice_reference whose kind is paren (README)
+dropped_unsupported_choice_reference_paren+mathrm	56	rows rejected as unsupported_choice_reference whose kind is paren+mathrm (README)
+dropped_choice_reference_mismatch_new_at_pr_head	72	choice_reference_mismatch rows whose option text starts with the plain reference value (the mint commit's test), so the mint commit kept them
+dropped_choice_reference_mismatch_value_empty	49	choice_reference_mismatch rows whose reference value is empty after _plain_option (label only)
+proof_label_proof_only	1990	proof-worded tasks labelled PROOF_ONLY in both passes
+proof_label_asks_answer	626	proof-worded tasks labelled ASKS_ANSWER in both passes
+proof_label_split	14	proof-worded tasks whose two passes are SPLIT (README)
+proof_label_unparsed	0	proof-worded tasks whose two passes are UNPARSED (README)
+proof_label_proof_only_refinprompt1	1293	of the PROOF_ONLY tasks, those with reference_in_prompt=1
+proof_label_proof_only_refinprompt1_3plus	772	of those, references of at least 3 characters after the removal
+proof_label_proof_only_golden_paid	1988	of the PROOF_ONLY tasks, those whose reference in a box is paid
