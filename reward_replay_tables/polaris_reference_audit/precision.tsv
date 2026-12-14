@@ -1,11 +1,20 @@
-class	rows	read	defects	wilson95_low	wilson95_high
-several_values	334	25	25	0.87	1.00
-other_answer_3_solutions	230	25	21	0.65	0.94
-other_answer_2_solutions	102	25	23	0.75	0.98
-other_answer_1_solution	33	25	23	0.75	0.98
-several_final_answers	1012	25	24	0.80	0.99
-several_final_answers_1_solution	47	25	23	0.75	0.98
-image_link (figure_dependent.tsv; rows that need the figure)	322	25	12		
-figure_words_no_drawing_code (figure_dependent.tsv; rows that need the figure)	1105	25	10		
-option_label_in_key	44	25	24	0.80	0.99
-key_is_prefix	230	22	22	0.85	1.00
+class	population	rows	read	defects	wilson95_low	wilson95_high	note
+several_values	earlier rows	311	61	59	0.89	0.99	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 54 read in the first reading only, 7 read again or first read later (rows the added solutions no longer flag)
+other_answer_3_solutions	earlier rows	209	55	39	0.58	0.81	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 27 read in the first reading only, 28 read again or first read later (rows the added solutions no longer flag)
+other_answer_2_solutions	earlier rows	23	40	36	0.77	0.96	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 21 read in the first reading only, 19 read again or first read later (rows the added solutions no longer flag)
+other_answer_1_solution	earlier rows	18	24	20	0.64	0.93	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 9 read in the first reading only, 15 read again or first read later (rows the added solutions no longer flag)
+several_final_answers	earlier rows	1012	69	69	0.95	1.00	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 69 read in the first reading only, 0 read again or first read later (rows the added solutions no longer flag)
+several_final_answers_1_solution	earlier rows	23	27	26	0.82	0.99	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 27 read in the first reading only, 0 read again or first read later (rows the added solutions no longer flag)
+option_label_in_key	earlier rows	43	26	25	0.81	0.99	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 26 read in the first reading only, 0 read again or first read later (rows the added solutions no longer flag)
+key_is_prefix	earlier rows	207	72	49	0.57	0.78	every row of the class in the earlier list that was read, rows a reading has since removed included (they were drawn before the removal), counted by the latest reading: 38 read in the first reading only, 34 read again or first read later (rows the added solutions no longer flag; for this class also every row that no other class flags)
+key_is_prefix (rows that no other class flags)	earlier rows	11	34	11	0.19	0.49	every such row of the earlier list was read; rows is how many remain in candidates.tsv
+other_answer_1_solution	added rows	0	7	0	0.00	0.35	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); not included: defect share of the sample below 0.8
+other_answer_2_solutions	added rows	0	7	4	0.25	0.84	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); not included: defect share of the sample below 0.8
+other_answer_3_solutions	added rows	99	17	15	0.66	0.97	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); included
+several_final_answers	added rows	624	25	23	0.75	0.98	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); included
+several_values	added rows	0	12	8	0.39	0.86	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); not included: defect share of the sample below 0.8
+other_answer_2_solutions_qwq	added rows, QwQ-32B evidence only	0	1	0	0.00	0.79	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); not included: defect share of the sample below 0.8
+other_answer_3_solutions_qwq	added rows, QwQ-32B evidence only	0	25	15	0.41	0.77	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); not included: defect share of the sample below 0.8
+several_final_answers_1_solution_qwq	added rows, QwQ-32B evidence only	2	1	1	0.21	1.00	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); included
+several_final_answers_qwq	added rows, QwQ-32B evidence only	258	25	25	0.87	1.00	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); included
+several_values_qwq	added rows, QwQ-32B evidence only	64	25	23	0.75	0.98	the reading samples of rows that entered the class (every such row when fewer than 25 entered), rows a reading has since removed included (they were drawn before the removal); included
