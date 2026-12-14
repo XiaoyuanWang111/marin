@@ -1,0 +1,116 @@
+locator	classes	polaris_reference	evidence	read_label	read_note
+polaris-data-53K.jsonl:290	several_final_answers	1	closing boxed answers n | p | 1		
+polaris-data-53K.jsonl:655	several_final_answers	x-\frac{1}{4}	closing boxed answers -\dfrac{1}{2} | y = x - \dfrac{1}{4}		
+polaris-data-53K.jsonl:2656	other_answer_1_solution	\cos\alpha+b\sin\beta\le1+\sin(\beta-\alpha)	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:3374	other_answer_3_solutions	(n-1)\leS\le\frac{n^2}{4}	solutions' majority answer (n-1)d \le S \le \frac{n^2}{4}d (0/5 paid)		
+polaris-data-53K.jsonl:5778	several_final_answers	80	closing boxed answers 10 + 12 | 10 + 15 | 15 | 80		
+polaris-data-53K.jsonl:5980	several_final_answers	\sum_{k=1}^{n}a_k^2<\frac{7}{6}	closing boxed answers \dfrac{1}{3n - 2} | \sum_{k=1}^{n} a_k^2 < \dfrac{7}{6}		
+polaris-data-53K.jsonl:7883	several_final_answers	NP=PQ=QG	closing boxed answers 9 | NP = PQ = QG		
+polaris-data-53K.jsonl:8060	other_answer_3_solutions	+n\len^2	solutions' majority answer m + n \le n^2 (0/3 paid)		
+polaris-data-53K.jsonl:8461	other_answer_1_solution	(f(x))^2+((x))^2=1	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:9262	several_final_answers	\frac{1}{4}	closing boxed answers f_n(x) \le f_{n-1}(x) | \frac{1}{4}		
+polaris-data-53K.jsonl:9704	several_final_answers	(\frac{2}{7},0)	closing boxed answers \dfrac{x^2}{4} + \dfrac{y^2}{3} = 1 | \left( \dfrac{2}{7}, 0 \right)		
+polaris-data-53K.jsonl:10009	other_answer_3_solutions	n\le(G)\len!	solutions' majority answer n \leq m(G) \leq n! (0/5 paid)		
+polaris-data-53K.jsonl:10065	other_answer_1_solution	+M=n	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:11212	several_final_answers	3	closing boxed answers f(n+4a)=f(n) | 3		
+polaris-data-53K.jsonl:11609	other_answer_3_solutions	\frac{b}{4}	solutions' majority answer \frac{a+b}{4} (0/3 paid)		
+polaris-data-53K.jsonl:11905	other_answer_3_solutions	\frac{5^{+1}-1}{4}	solutions' majority answer \dfrac{5^{m+1} - 1}{4} (0/3 paid)		
+polaris-data-53K.jsonl:12393	several_final_answers	1	closing boxed answers AB \geqslant 2BC | 1		
+polaris-data-53K.jsonl:12522	several_final_answers	36	closing boxed answers \frac{n+1}{2} \ge f(n)\ge \sqrt{n} | 36		
+polaris-data-53K.jsonl:12821	several_final_answers	10101030	closing boxed answers \text{No existen números super sextalternados.} | 10101030		
+polaris-data-53K.jsonl:13027	other_answer_3_solutions	x_1-x_2=\pi	solutions' majority answer x_1 - x_2 = m\pi (0/3 paid)		
+polaris-data-53K.jsonl:13191	several_final_answers	MP=RS-QW	closing boxed answers R, Q, W, S \text{ are collinear} | MP = RS - QW	defect	(a) and (b) are both 'Show that'; key is the statement MP=RS-QW (matches PROOF_DEMAND)
+polaris-data-53K.jsonl:13651	several_final_answers	4\sqrt{2}	closing boxed answers (3, 2) | 4\sqrt{2}		
+polaris-data-53K.jsonl:13736	several_final_answers	0	closing boxed answers \text{Such an arrangement exists as shown by the binary reflected Gray code.} | 0		
+polaris-data-53K.jsonl:13967	other_answer_3_solutions	(+n)!	solutions' majority answer (m + n)! (0/3 paid)		
+polaris-data-53K.jsonl:14381	several_final_answers	\frac{\pi}{2}	closing boxed answers x_n = \dfrac{n - 1}{n} x_{n - 2} | \dfrac{\pi}{2}		
+polaris-data-53K.jsonl:14508	several_final_answers	\frac{16}{3}	closing boxed answers \dfrac{x^2}{8} + \dfrac{y^2}{4} = 1 | -4 | \dfrac{16}{3}		
+polaris-data-53K.jsonl:15244	other_answer_1_solution	k(+k-1)-1	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:15327	other_answer_1_solution	1=0	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:15464	several_final_answers	1255	closing boxed answers s(n) \text{ is an integer for all integers } n | 1255		
+polaris-data-53K.jsonl:16001	several_final_answers	4	closing boxed answers \dfrac{n^2}{(n+1)^2} | 4		
+polaris-data-53K.jsonl:16842	several_final_answers	\frac{7}{5}<\frac{S_n-2n}{T_n}<\frac{3}{2}	closing boxed answers a_n > a_{n+1} > 2 | \frac{7}{5} < \frac{S_{n} - 2n}{T_{n}} < \frac{3}{2}		
+polaris-data-53K.jsonl:17592	several_final_answers	\ln2	closing boxed answers \dfrac{1}{(n+1)(n+2)} | \dfrac{1}{(n+2)(n+3)} | \dfrac{1}{(n+k-1)(n+k)} | \ln 2		
+polaris-data-53K.jsonl:18006	several_final_answers	\frac{9}{2}	closing boxed answers \text{Points } A, F, B \text{ are collinear.} | \dfrac{9}{2}		
+polaris-data-53K.jsonl:18201	several_final_answers	No	closing boxed answers a^5 + b^5 = c^5 + d^5 | \text{No}		
+polaris-data-53K.jsonl:18408	other_answer_2_solutions	\sqrt{3}b	solutions' majority answer a < \sqrt{3} b (0/2 paid)		
+polaris-data-53K.jsonl:18776	several_final_answers	4	closing boxed answers n \geq a(n) | 4		
+polaris-data-53K.jsonl:18819	several_final_answers	\ln2	closing boxed answers \int_1^{\infty} \frac{f(x)}{x} \, dx | \ln 2		
+polaris-data-53K.jsonl:20198	several_final_answers	(3,+\infty)	closing boxed answers a_n = \dfrac{4 \cdot 3^{n-1} + 2}{3^{n-1} + 1} | (3, +\infty)		
+polaris-data-53K.jsonl:20377	several_final_answers	19	closing boxed answers \text{Such a natural number } n \text{ exists for any } b \text{ and } c. | 19		
+polaris-data-53K.jsonl:20682	several_final_answers_1_solution	2^{n-3}n(n+1)	closing boxed answers 2^{n-1} | n(n+1)2^{n-3}	not_defect	parts 1 and 2 are proofs (R1 boxed a count in part 1); key answers part 3, the only computational ask
+polaris-data-53K.jsonl:20683	other_answer_3_solutions	\tan{\alpha}=\frac{4nh}{(n^2-1)}	solutions' majority answer \tan{\alpha}=\dfrac{4nh}{(n^2-1)a} (0/3 paid)		
+polaris-data-53K.jsonl:21325	several_final_answers	669	closing boxed answers 1003 | 669		
+polaris-data-53K.jsonl:21425	several_final_answers	\frac{2}{n}	closing boxed answers \dfrac{2}{3} | \dfrac{1}{n} | \dfrac{2}{n}		
+polaris-data-53K.jsonl:21562	other_answer_1_solution,key_is_prefix	PQYX	solutions' majority answer  (0/1 paid) ; independent reference PQYX \text{ is cyclic} (refused)	defect	proof problem; word reference PQYX
+polaris-data-53K.jsonl:21726	other_answer_1_solution	b\ge\sqrt{4n-3}	solutions' majority answer  (0/1 paid)	defect	"proof problem; reference b\ge\sqrt{4n-3} lost ""a -"""
+polaris-data-53K.jsonl:22404	other_answer_1_solution	(x)=cx	solutions' majority answer  (0/1 paid)	defect	proof problem; reference (x)=cx lost h
+polaris-data-53K.jsonl:22715	several_final_answers	12	closing boxed answers 2x | 4x^2 - 2 | 8x^3 - 12x | 2x H_n(x) - H_{n+1}(x) | -a e^{-a^2} H_{n-1}(a) + e^{-a^2} H_{n-2}(a) + H_{n-2}(0) | 12		
+polaris-data-53K.jsonl:24580	several_final_answers	\frac{7}{5}<\frac{S_n-2n}{T_n}<\frac{3}{2}	closing boxed answers a_n > a_{n+1} > 2 | \frac{7}{5} < \frac{S_{n} - 2n}{T_{n}} < \frac{3}{2}		
+polaris-data-53K.jsonl:24660	several_final_answers	4+\sqrt{2}	closing boxed answers 2 | 4 + \sqrt{2}		
+polaris-data-53K.jsonl:24774	several_final_answers	1	closing boxed answers AB \geq 2BC | 1		
+polaris-data-53K.jsonl:25497	several_final_answers	\sum_{k=1}^n\binom{n}{k}k^{n-k}	closing boxed answers f \circ f \neq f | \sum_{k=1}^{n} \binom{n}{k} k^{n - k}		
+polaris-data-53K.jsonl:25553	several_final_answers	\frac{\sqrt{3}}{3}	closing boxed answers x \geq 0 | \dfrac{\sqrt{3}}{3}		
+polaris-data-53K.jsonl:26206	other_answer_1_solution	10<100	solutions' majority answer  (0/1 paid)	defect	proof problem; reference 10<100 lost c
+polaris-data-53K.jsonl:27358	several_final_answers	1008	closing boxed answers -\dfrac{3}{2} | 1008		
+polaris-data-53K.jsonl:27532	other_answer_1_solution	2	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:27807	other_answer_3_solutions	2^1	solutions' majority answer 2^d + 1 (0/5 paid)	defect	reference 2^1: (b) is 2^d+1 with d and + stripped
+polaris-data-53K.jsonl:28056	several_final_answers	5	closing boxed answers 11 | 13 | 17 | 19 | 5		
+polaris-data-53K.jsonl:28334	several_final_answers	3	closing boxed answers N | 3	not_defect	first part is a proof; R1 boxed the letter N in it; key 3 answers the only computational part (prompt has a proof demand)
+polaris-data-53K.jsonl:28514	other_answer_3_solutions	\frac{XY}{YZ}isindependentofthepositionofX	solutions' majority answer \dfrac{XY}{YZ} \text{ is independent of the position of } X (0/4 paid)		
+polaris-data-53K.jsonl:29079	several_final_answers	8	closing boxed answers 4 | 8		
+polaris-data-53K.jsonl:29457	other_answer_3_solutions	b\tan{\frac{w}{2}}\leb	solutions' majority answer b \tan{\dfrac{w}{2}} \leq c < b (0/5 paid)	defect	"reference b\tan{\frac{w}{2}}\leb lost ""\leq c <""; problem is a proof"
+polaris-data-53K.jsonl:31004	several_final_answers	\frac{2^{200}-1}{3}	closing boxed answers m = \frac{2^{200} - 1}{3} | n = \frac{2^{200} + 2}{3}		
+polaris-data-53K.jsonl:31134	several_final_answers	n	closing boxed answers \text{Finite} | n		
+polaris-data-53K.jsonl:31201	several_final_answers	\frac{\int_{0}^{1}xf(x)\,dx}{\int_{0}^{1}f(x)\,dx}	closing boxed answers \text{Such a unique division exists as shown in the proof.} | \dfrac{\int_{0}^{1} x f(x) \, dx}{\int_{0}^{1} f(x) \, dx}		
+polaris-data-53K.jsonl:31292	other_answer_3_solutions	|(n)-k(n)|\le\frac{1}{(n-1)!n!}	solutions' majority answer \left| {g(n) - k(n)} \right| \le \frac{1}{(n - 1)!n!} (0/3 paid)		
+polaris-data-53K.jsonl:31293	several_final_answers	\frac{1}{3}	closing boxed answers xt < \dfrac{1}{3} | \dfrac{1}{3}		
+polaris-data-53K.jsonl:31299	several_final_answers	45	closing boxed answers p(n) \leq n | 45		
+polaris-data-53K.jsonl:31560	several_final_answers	\frac{49}{64}	closing boxed answers \text{ABT is an equilateral triangle} | \dfrac{49}{64}		
+polaris-data-53K.jsonl:31946	several_final_answers	1	closing boxed answers AB \geqslant 2BC | 1		
+polaris-data-53K.jsonl:32176	other_answer_1_solution	q\ge\frac{-2}{2}	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:32230	several_final_answers	p	closing boxed answers a^p \equiv b^p \pmod{p^2} | p		
+polaris-data-53K.jsonl:32239	several_final_answers	\ln2021	closing boxed answers \text{The sequence }(x_n)\text{ converges} | \ln(2021)		
+polaris-data-53K.jsonl:32397	other_answer_1_solution	b	solutions' majority answer  (0/1 paid)	defect	proof problem; reference b
+polaris-data-53K.jsonl:32469	several_final_answers	4	closing boxed answers \dfrac{n-1}{2} | 4		
+polaris-data-53K.jsonl:32513	other_answer_3_solutions	f(x)=\sinx+b\cosx	solutions' majority answer f(x) = a\sin x + b\cos x (0/3 paid)		
+polaris-data-53K.jsonl:34313	several_final_answers	\frac{1}{4}	closing boxed answers \dfrac{1}{3} | \dfrac{1}{4}		
+polaris-data-53K.jsonl:34328	several_final_answers	5	closing boxed answers 80^\circ | 5^\circ		
+polaris-data-53K.jsonl:34815	other_answer_1_solution	n^3 - n^2	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:34859	other_answer_3_solutions	50	solutions' majority answer 30 (0/3 paid)		
+polaris-data-53K.jsonl:34959	several_final_answers	1349380	closing boxed answers 0 | 1349380		
+polaris-data-53K.jsonl:35014	other_answer_3_solutions,several_final_answers	2	solutions' majority answer 4 + \sqrt{2} (0/5 paid) ; closing boxed answers 2 | 4 + \sqrt{2}		
+polaris-data-53K.jsonl:35652	other_answer_3_solutions,several_final_answers	1	solutions' majority answer (0, -\dfrac{5}{3}) (0/4 paid) ; closing boxed answers 1 | (0, -\dfrac{5}{3})		
+polaris-data-53K.jsonl:36278	several_final_answers	1	closing boxed answers 1 | \left(0, -\dfrac{5}{3}\right)		
+polaris-data-53K.jsonl:36890	several_final_answers	1	closing boxed answers V' | 1		
+polaris-data-53K.jsonl:37406	several_final_answers	18	closing boxed answers y^2 = 3x | 18		
+polaris-data-53K.jsonl:37842	other_answer_3_solutions,key_is_prefix	\frac{XY}{YZ}	solutions' majority answer \dfrac{XY}{YZ} \text{ is independent of the position of } X (0/4 paid) ; independent reference \frac{XY}{YZ} \text{ is independent of the position of } X (refused)	defect	'Show that the ratio is independent'; key is the ratio's name
+polaris-data-53K.jsonl:37860	other_answer_3_solutions,key_is_prefix	1	solutions' majority answer 1008^2 (0/4 paid) ; independent reference 1008^2 (refused)		
+polaris-data-53K.jsonl:38431	other_answer_3_solutions	5	solutions' majority answer 6 (0/3 paid)		
+polaris-data-53K.jsonl:38529	other_answer_1_solution	\dfrac{x^2}{4} - y^2 = 1	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:38710	other_answer_3_solutions,several_final_answers	\dfrac{x^2}{8} + \dfrac{y^2}{4} = 1	solutions' majority answer \dfrac{16}{3} (0/5 paid) ; closing boxed answers \dfrac{x^2}{8} + \dfrac{y^2}{4} = 1 | -4 | \dfrac{16}{3}	defect	(1)-(3); reference is (1)'s ellipse, (3) asks the minimum area
+polaris-data-53K.jsonl:39509	several_final_answers	\frac{\sqrt{3}}{3}	closing boxed answers CD \perp \text{plane } A_1OC | \dfrac{\sqrt{3}}{3}		
+polaris-data-53K.jsonl:40073	other_answer_3_solutions,several_final_answers	91	solutions' majority answer k^2 - k + 1 (0/4 paid) ; closing boxed answers 91 | k^2 - k + 1		
+polaris-data-53K.jsonl:40111	several_final_answers	k + 1	closing boxed answers k + 1 | 2(k + 1)	defect	(1) asks p(2,2^k)=k+1 and p(2,2^k+1)=2(k+1), (2) is a proof; key k+1 only
+polaris-data-53K.jsonl:40376	other_answer_3_solutions	9	solutions' majority answer 74\% (0/4 paid)		
+polaris-data-53K.jsonl:40613	several_final_answers	21	closing boxed answers \text{Proven} | 21		
+polaris-data-53K.jsonl:40879	other_answer_3_solutions	(-\infty, -\dfrac{7}{16})	solutions' majority answer \left( -\dfrac{3}{8}, \dfrac{1}{8} \right) (0/3 paid)		
+polaris-data-53K.jsonl:43352	several_final_answers	4	closing boxed answers 4 | 8		
+polaris-data-53K.jsonl:43509	other_answer_2_solutions	3	solutions' majority answer 89 (0/2 paid)		
+polaris-data-53K.jsonl:43654	other_answer_3_solutions,several_final_answers	\arccos \frac{1}{3}	solutions' majority answer \dfrac{1}{2} (0/4 paid) ; closing boxed answers \arccos \frac{1}{3} | \dfrac{1}{2}		
+polaris-data-53K.jsonl:44399	several_values,several_final_answers	4	solutions' majority answer 12 (0/3 paid) ; closing boxed answers 4 | 12		
+polaris-data-53K.jsonl:45196	several_values,several_final_answers,key_is_prefix	2	solutions' majority answer 30 (0/5 paid) ; closing boxed answers 2 | 3 | 5 | 6 | 10 | 15 ; independent reference 2,3,5,6,10,15,30 (refused)		
+polaris-data-53K.jsonl:45282	several_values,several_final_answers_1_solution,key_is_prefix	9	solutions' majority answer 19 (0/2 paid) ; closing boxed answers 9 | 18 | 19 ; independent reference 9,18,19 (refused)		
+polaris-data-53K.jsonl:45375	other_answer_3_solutions,several_final_answers	\dfrac{1}{2}	solutions' majority answer \left(-\dfrac{1}{4}\right)^n (0/4 paid) ; closing boxed answers \dfrac{1}{2} | \left( -\dfrac{1}{4} \right)^n		
+polaris-data-53K.jsonl:46113	several_final_answers	\frac{3}{2}	closing boxed answers \text{Every pentagon with integral coordinates has two vertices with the same parity.} | \dfrac{3}{2}		
+polaris-data-53K.jsonl:46645	several_final_answers	(p-2)!	closing boxed answers a_{n,k} \cdot b_{n,k-1} \le n! | (p-2)!		
+polaris-data-53K.jsonl:47112	other_answer_1_solution	k	solutions' majority answer  (0/1 paid)		
+polaris-data-53K.jsonl:48245	several_final_answers	2^{n-3}n(n+1)	closing boxed answers 2^{n-1} | 0 | 2^{n-3}n(n+1)		
+polaris-data-53K.jsonl:48525	several_values,several_final_answers_1_solution	(2 + \sqrt{3}, 2 - \sqrt{3})	solutions' majority answer (2 - \sqrt{3}, 2 + \sqrt{3}) (0/3 paid) ; closing boxed answers \text{All three vertices cannot lie on the same branch.} | (2 + \sqrt{3}, 2 - \sqrt{3})	defect	(1) proof, (2) coordinates of Q and R; key is one point only (the other is (2-\sqrt{3},2+\sqrt{3}))
+polaris-data-53K.jsonl:48577	several_final_answers	1	closing boxed answers M | 1		
+polaris-data-53K.jsonl:49366	several_final_answers	1:1	closing boxed answers V' | 1		
+polaris-data-53K.jsonl:49371	several_final_answers	19	closing boxed answers A_k | 19		
+polaris-data-53K.jsonl:49904	other_answer_3_solutions,several_final_answers,key_is_prefix	28	solutions' majority answer 28 + 36\sqrt{2} (0/4 paid) ; closing boxed answers 28 | 64\sqrt{2} | 28 + 36\sqrt{2} ; independent reference 28+36\sqrt{2} (refused)	defect	a) example, b) proof, c) least and greatest length (64 and 28+36\sqrt{2}); key 28 is a)'s count
+polaris-data-53K.jsonl:50243	several_final_answers	0	closing boxed answers -2^{n-1} | 0		
+polaris-data-53K.jsonl:50415	other_answer_3_solutions,several_final_answers	\dfrac{2}{3}	solutions' majority answer \dfrac{2}{n} (0/3 paid) ; closing boxed answers \dfrac{2}{3} | \dfrac{1}{n} | \dfrac{2}{n}	defect	(a)-(d); key 2/3 is (a) only, (d) asks P_2(n)=2/n
+polaris-data-53K.jsonl:51549	several_final_answers	(38, 34)	closing boxed answers (n - m) | (38, 34)		

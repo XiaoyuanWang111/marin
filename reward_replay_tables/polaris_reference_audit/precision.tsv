@@ -1,0 +1,11 @@
+class	rows	read	defects	wilson95_low	wilson95_high
+several_values	334	25	25	0.87	1.00
+other_answer_3_solutions	230	25	21	0.65	0.94
+other_answer_2_solutions	102	25	23	0.75	0.98
+other_answer_1_solution	33	25	23	0.75	0.98
+several_final_answers	1012	25	24	0.80	0.99
+several_final_answers_1_solution	47	25	23	0.75	0.98
+image_link (figure_dependent.tsv; rows that need the figure)	322	25	12		
+figure_words_no_drawing_code (figure_dependent.tsv; rows that need the figure)	1105	25	10		
+option_label_in_key	44	25	24	0.80	0.99
+key_is_prefix	230	22	22	0.85	1.00
