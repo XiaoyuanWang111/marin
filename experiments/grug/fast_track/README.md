@@ -49,6 +49,7 @@ active params exclude embeddings and the LM head.
 | [`adamh.py`](adamh.py) | AdamH scale transform (the `adamh` LR group) |
 | [`heuristic.py`](heuristic.py) | compute-scaling LR / beta2 / epsilon fit |
 | [`router_metrics.py`](router_metrics.py) | routing-stats telemetry (logging-only) |
+| [`long_range_copy.py`](long_range_copy.py) | long-range copy slice of an eval batch: next tokens that only a copy from beyond `distance` predicts |
 | [`../moe/kda.py`](../moe/kda.py) | chunked Kimi Delta Attention kernels (XLA + fused Pallas) used by the KMA local layers |
 
 ## Results
