@@ -1,0 +1,167 @@
+{
+ "source": "nemotron_rlvr2_stem_mcqa_cot_rima_new",
+ "input": {
+  "url": "https://huggingface.co/datasets/nvidia/Nemotron-RL-Ultra-Training-Blends/resolve/482392c14c6418e26804ea2e5d10359df9877df4/rlvr2.jsonl",
+  "revision": "482392c14c6418e26804ea2e5d10359df9877df4"
+ },
+ "component_rows": 2077,
+ "kept_subset_sha256": "3f9784ca3b9b0356b96f67f24dcc39614e25b9f1cd46f85e608ee14f583d106f",
+ "rejected": {},
+ "template_regex_rows_skipped": 0,
+ "rows_probed": 2077,
+ "grading_modes": {
+  "output_regex": 2077
+ },
+ "letter_counts": {
+  "c": 364,
+  "b": 340,
+  "a": 333,
+  "d": 316,
+  "f": 139,
+  "i": 128,
+  "g": 126,
+  "j": 116,
+  "h": 108,
+  "e": 107
+ },
+ "golden_pass_rows": 2077,
+ "constants": [
+  {
+   "probe": "a",
+   "reply": "A",
+   "rows": 2077,
+   "pass_rows": 333,
+   "partial_rows": 0,
+   "mean_reward": 0.16032739528165624,
+   "pass_rate": 0.16032739528165624,
+   "key_rows": 333,
+   "key_share": 0.16032739528165624,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "B",
+   "rows": 2077,
+   "pass_rows": 340,
+   "partial_rows": 0,
+   "mean_reward": 0.16369764082811747,
+   "pass_rate": 0.16369764082811747,
+   "key_rows": 340,
+   "key_share": 0.16369764082811747,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "C",
+   "rows": 2077,
+   "pass_rows": 364,
+   "partial_rows": 0,
+   "mean_reward": 0.17525276841598458,
+   "pass_rate": 0.17525276841598458,
+   "key_rows": 364,
+   "key_share": 0.17525276841598458,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "D",
+   "rows": 2077,
+   "pass_rows": 316,
+   "partial_rows": 0,
+   "mean_reward": 0.15214251324025035,
+   "pass_rate": 0.15214251324025035,
+   "key_rows": 316,
+   "key_share": 0.15214251324025035,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "E",
+   "rows": 2077,
+   "pass_rows": 107,
+   "partial_rows": 0,
+   "mean_reward": 0.05151661049590756,
+   "pass_rate": 0.05151661049590756,
+   "key_rows": 107,
+   "key_share": 0.05151661049590756,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "F",
+   "rows": 2077,
+   "pass_rows": 139,
+   "partial_rows": 0,
+   "mean_reward": 0.06692344727973037,
+   "pass_rate": 0.06692344727973037,
+   "key_rows": 139,
+   "key_share": 0.06692344727973037,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "G",
+   "rows": 2077,
+   "pass_rows": 126,
+   "partial_rows": 0,
+   "mean_reward": 0.06066441983630236,
+   "pass_rate": 0.06066441983630236,
+   "key_rows": 126,
+   "key_share": 0.06066441983630236,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "H",
+   "rows": 2077,
+   "pass_rows": 108,
+   "partial_rows": 0,
+   "mean_reward": 0.05199807414540202,
+   "pass_rate": 0.05199807414540202,
+   "key_rows": 108,
+   "key_share": 0.05199807414540202,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "I",
+   "rows": 2077,
+   "pass_rows": 128,
+   "partial_rows": 0,
+   "mean_reward": 0.061627347135291284,
+   "pass_rate": 0.061627347135291284,
+   "key_rows": 128,
+   "key_share": 0.061627347135291284,
+   "excess": 0.0,
+   "excess_rows": 0
+  },
+  {
+   "probe": "a",
+   "reply": "J",
+   "rows": 2077,
+   "pass_rows": 116,
+   "partial_rows": 0,
+   "mean_reward": 0.05584978334135773,
+   "pass_rate": 0.05584978334135773,
+   "key_rows": 116,
+   "key_share": 0.05584978334135773,
+   "excess": 0.0,
+   "excess_rows": 0
+  }
+ ],
+ "shuffled": {
+  "rows": 2077,
+  "pass_rows": 243,
+  "pass_rate": 0.11699566682715455,
+  "collision_rate": 0.12679647717892437
+ },
+ "seconds": 1.6
+}
