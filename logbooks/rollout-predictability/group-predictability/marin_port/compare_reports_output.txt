@@ -1,0 +1,11 @@
+counts: only in old: rows not in phase train or without a policy step = 0
+counts: only in new: attempts with a stored reward = 135174
+counts: 24 shared lines, 0 differ
+class_shares: 35 rows, 245 numeric cells, 245 exactly equal, 0 rows with differing labels
+variance: 24 rows, 384 numeric cells, 384 exactly equal, 0 rows with differing labels
+curve: 31 rows, 217 numeric cells, 217 exactly equal, 0 rows with differing labels
+screen: 54 rows, 972 numeric cells, 972 exactly equal, 0 rows with differing labels
+screen_classes: 54 rows, 594 numeric cells, 594 exactly equal, 0 rows with differing labels
+persistence: 41 rows, 328 numeric cells, 328 exactly equal, 0 rows with differing labels
+persistence_auc: 15 rows, 90 numeric cells, 90 exactly equal, 0 rows with differing labels
+inputs: 42 files, paths and sha256 equal: True

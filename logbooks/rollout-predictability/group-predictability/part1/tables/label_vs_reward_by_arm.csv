@@ -1,0 +1,7 @@
+arm,label,0,1,other
+control,fail,22501,0,0
+control,partial,0,0,691
+control,pass,0,43706,0
+treatment,fail,21487,0,0
+treatment,partial,0,0,612
+treatment,pass,0,41336,0

@@ -1,0 +1,72 @@
+scope,family,quantity,value
+all,,records,125870
+all,,goedel records,1445
+all,,partial records,1262
+all,,pass or fail rollouts,123163
+all,,tasks,6259
+all,,groups,17778
+all,,mixed groups,5087
+all,,tasks of mixed groups,2517
+domain,agentic,pass or fail rollouts,78015
+domain,single,pass or fail rollouts,45148
+all,,pairs,49073
+all,,pairs completed,29637
+all,,pairs not_completed,19436
+domain,agentic,pairs,39232
+domain,agentic,tasks with pairs,1737
+domain,single,pairs,9841
+domain,single,tasks with pairs,780
+family,contrastive_solver,pairs completed,6465
+family,contrastive_solver,pairs not_completed,5709
+family,math_tir,pairs completed,274
+family,math_tir,pairs not_completed,58
+family,multi_solver,pairs completed,965
+family,multi_solver,pairs not_completed,2471
+family,nemotron-terminal-pivot,pairs completed,5398
+family,nemotron-terminal-pivot,pairs not_completed,91
+family,polaris-53k,pairs completed,3969
+family,polaris-53k,pairs not_completed,84
+family,reasoning_gym,pairs completed,5448
+family,reasoning_gym,pairs not_completed,8
+family,swe-rebench-v2-1-repaired,pairs completed,2684
+family,swe-rebench-v2-1-repaired,pairs not_completed,9747
+family,tasktrove-curriculum_easy,pairs completed,2050
+family,tasktrove-curriculum_easy,pairs not_completed,796
+family,tasktrove-dcagent-curriculum-easy,pairs completed,2384
+family,tasktrove-dcagent-curriculum-easy,pairs not_completed,472
+family,contrastive_solver,fail rollouts,15984
+family,contrastive_solver,fail rollouts not stopping normally,4347
+family,contrastive_solver,pass rollouts,4789
+family,contrastive_solver,pass rollouts not stopping normally,678
+family,math_tir,fail rollouts,260
+family,math_tir,fail rollouts not stopping normally,124
+family,math_tir,pass rollouts,380
+family,math_tir,pass rollouts not stopping normally,2
+family,multi_solver,fail rollouts,4032
+family,multi_solver,fail rollouts not stopping normally,1128
+family,multi_solver,pass rollouts,2628
+family,multi_solver,pass rollouts not stopping normally,314
+family,nemotron-terminal-pivot,fail rollouts,1487
+family,nemotron-terminal-pivot,fail rollouts not stopping normally,20
+family,nemotron-terminal-pivot,pass rollouts,8893
+family,nemotron-terminal-pivot,pass rollouts not stopping normally,299
+family,polaris-53k,fail rollouts,4154
+family,polaris-53k,fail rollouts not stopping normally,30
+family,polaris-53k,pass rollouts,17979
+family,polaris-53k,pass rollouts not stopping normally,0
+family,reasoning_gym,fail rollouts,2171
+family,reasoning_gym,fail rollouts not stopping normally,3
+family,reasoning_gym,pass rollouts,20204
+family,reasoning_gym,pass rollouts not stopping normally,0
+family,swe-rebench-v2-1-repaired,fail rollouts,7730
+family,swe-rebench-v2-1-repaired,fail rollouts not stopping normally,5980
+family,swe-rebench-v2-1-repaired,pass rollouts,9296
+family,swe-rebench-v2-1-repaired,pass rollouts not stopping normally,1916
+family,tasktrove-curriculum_easy,fail rollouts,2602
+family,tasktrove-curriculum_easy,fail rollouts not stopping normally,502
+family,tasktrove-curriculum_easy,pass rollouts,8151
+family,tasktrove-curriculum_easy,pass rollouts not stopping normally,462
+family,tasktrove-dcagent-curriculum-easy,fail rollouts,2791
+family,tasktrove-dcagent-curriculum-easy,fail rollouts not stopping normally,352
+family,tasktrove-dcagent-curriculum-easy,pass rollouts,9632
+family,tasktrove-dcagent-curriculum-easy,pass rollouts not stopping normally,353

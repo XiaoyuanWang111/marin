@@ -1,0 +1,66 @@
+set,family,pairs,tasks,agreement,pearson_pairs_stable_share,binomial_model_stable_share
+all pairs,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1365,52,"0.832 [0.771, 0.888]","0.965 [0.927, 0.983]",0.962
+all pairs,contrastive_solver,3506,141,"0.758 [0.695, 0.827]","0.661 [0.550, 0.777]",0.857
+all pairs,goedel-iter1,4,2,"1.000 [1.000, 1.000]",n/a,n/a
+all pairs,goedel-iter2,11,7,"1.000 [1.000, 1.000]",n/a,n/a
+all pairs,multi_solver,892,47,"0.881 [0.792, 0.956]","0.887 [0.799, 0.938]",0.904
+all pairs,nemotron-terminal-pivot,765,96,"0.776 [0.725, 0.828]","0.835 [0.733, 0.888]",0.824
+all pairs,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,17,7,"0.471 [0.294, 0.733]","0.792 [-0.203, 0.966]",0.878
+all pairs,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2436,141,"0.875 [0.837, 0.913]","0.911 [0.782, 0.952]",0.878
+all pairs,polaris-53k,3610,109,"0.879 [0.831, 0.919]","0.981 [0.961, 0.990]",0.975
+all pairs,swe-rebench-v2-1-repaired,1904,171,"0.678 [0.632, 0.727]","0.896 [0.855, 0.920]",0.893
+all pairs,tasktrove-curriculum_easy,547,99,"0.888 [0.842, 0.933]","0.957 [0.912, 0.984]",0.968
+all pairs,pooled,15057,872,"0.815 [0.791, 0.840]","0.869 [0.830, 0.894] (family-weighted)",
+control-control,TaskTrove:DCAgent__exp_rpt_curriculum-easy,334,44,"0.856 [0.782, 0.926]","0.963 [0.920, 0.984]",0.963
+control-control,contrastive_solver,735,126,"0.729 [0.653, 0.811]","0.635 [0.519, 0.755]",0.845
+control-control,goedel-iter1,1,1,"1.000 [1.000, 1.000]",n/a,n/a
+control-control,goedel-iter2,2,2,"1.000 [1.000, 1.000]",n/a,n/a
+control-control,multi_solver,199,41,"0.854 [0.742, 0.953]","0.880 [0.747, 0.947]",0.899
+control-control,nemotron-terminal-pivot,95,95,"0.747 [0.653, 0.821]","0.823 [0.691, 0.891]",0.833
+control-control,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,545,129,"0.881 [0.830, 0.929]","0.906 [0.761, 0.964]",0.872
+control-control,polaris-53k,893,69,"0.862 [0.805, 0.916]","0.978 [0.946, 0.990]",0.973
+control-control,swe-rebench-v2-1-repaired,365,91,"0.674 [0.605, 0.749]","0.907 [0.857, 0.936]",0.904
+control-control,tasktrove-curriculum_easy,70,54,"0.886 [0.789, 0.970]","0.959 [0.910, 0.991]",0.971
+control-control,pooled,3239,652,"0.810 [0.780, 0.841]","0.867 [0.826, 0.896] (family-weighted)",
+treatment-treatment,TaskTrove:DCAgent__exp_rpt_curriculum-easy,261,44,"0.797 [0.720, 0.874]","0.968 [0.939, 0.985]",0.964
+treatment-treatment,contrastive_solver,808,129,"0.757 [0.689, 0.835]","0.623 [0.496, 0.760]",0.866
+treatment-treatment,goedel-iter1,1,1,"1.000 [1.000, 1.000]",n/a,n/a
+treatment-treatment,multi_solver,184,40,"0.880 [0.782, 0.964]","0.884 [0.788, 0.944]",0.900
+treatment-treatment,nemotron-terminal-pivot,192,96,"0.786 [0.712, 0.855]","0.813 [0.674, 0.888]",0.820
+treatment-treatment,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,5,5,"0.200 [0.000, 0.600]","0.639 [-0.676, 0.950]",0.889
+treatment-treatment,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,490,133,"0.867 [0.820, 0.912]","0.916 [0.742, 0.957]",0.887
+treatment-treatment,polaris-53k,741,101,"0.892 [0.837, 0.937]","0.985 [0.969, 0.992]",0.979
+treatment-treatment,swe-rebench-v2-1-repaired,436,100,"0.667 [0.604, 0.735]","0.898 [0.843, 0.930]",0.896
+treatment-treatment,tasktrove-curriculum_easy,129,89,"0.922 [0.862, 0.970]","0.958 [0.906, 0.988]",0.965
+treatment-treatment,pooled,3247,738,"0.810 [0.781, 0.838]","0.854 [0.810, 0.886] (family-weighted)",
+control-treatment,TaskTrove:DCAgent__exp_rpt_curriculum-easy,770,52,"0.832 [0.774, 0.889]","0.964 [0.925, 0.983]",0.962
+control-treatment,contrastive_solver,1963,140,"0.769 [0.705, 0.835]","0.686 [0.579, 0.792]",0.857
+control-treatment,goedel-iter1,2,1,"1.000 [1.000, 1.000]",n/a,n/a
+control-treatment,goedel-iter2,9,7,"1.000 [1.000, 1.000]",n/a,n/a
+control-treatment,multi_solver,509,47,"0.892 [0.814, 0.960]","0.891 [0.806, 0.941]",0.904
+control-treatment,nemotron-terminal-pivot,478,96,"0.778 [0.725, 0.831]","0.845 [0.750, 0.894]",0.824
+control-treatment,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,12,7,"0.583 [0.400, 0.769]","0.865 [0.125, 0.972]",0.878
+control-treatment,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,1401,138,"0.875 [0.836, 0.910]","0.911 [0.804, 0.952]",0.879
+control-treatment,polaris-53k,1976,107,"0.881 [0.836, 0.918]","0.981 [0.962, 0.990]",0.976
+control-treatment,swe-rebench-v2-1-repaired,1103,169,"0.683 [0.631, 0.738]","0.891 [0.854, 0.917]",0.893
+control-treatment,tasktrove-curriculum_easy,348,96,"0.876 [0.819, 0.926]","0.956 [0.911, 0.985]",0.968
+control-treatment,pooled,8571,860,"0.819 [0.795, 0.842]","0.875 [0.841, 0.899] (family-weighted)",
+same cap,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1365,52,"0.832 [0.771, 0.888]","0.965 [0.927, 0.983]",0.962
+same cap,contrastive_solver,2919,141,"0.827 [0.768, 0.885]","0.792 [0.697, 0.860]",0.857
+same cap,goedel-iter1,4,2,"1.000 [1.000, 1.000]",n/a,n/a
+same cap,goedel-iter2,11,7,"1.000 [1.000, 1.000]",n/a,n/a
+same cap,multi_solver,805,47,"0.883 [0.791, 0.961]","0.893 [0.807, 0.940]",0.904
+same cap,nemotron-terminal-pivot,765,96,"0.776 [0.725, 0.828]","0.835 [0.733, 0.888]",0.824
+same cap,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,7,7,"0.571 [0.143, 0.857]","0.956 [-0.178, 0.988]",0.878
+same cap,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2278,140,"0.876 [0.837, 0.912]","0.913 [0.798, 0.954]",0.879
+same cap,polaris-53k,3505,109,"0.878 [0.830, 0.920]","0.982 [0.963, 0.990]",0.975
+same cap,swe-rebench-v2-1-repaired,1770,163,"0.677 [0.627, 0.732]","0.894 [0.847, 0.922]",0.894
+same cap,tasktrove-curriculum_easy,547,99,"0.888 [0.842, 0.933]","0.957 [0.912, 0.984]",0.968
+same cap,pooled,13976,863,"0.832 [0.811, 0.855]","0.904 [0.873, 0.919] (family-weighted)",
+different caps,contrastive_solver,587,43,"0.416 [0.306, 0.575]","0.146 [-0.227, 0.604]",0.851
+different caps,multi_solver,87,13,"0.862 [0.723, 0.967]","0.591 [0.114, 0.819]",0.649
+different caps,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,10,5,"0.400 [0.100, 0.700]","0.680 [-0.419, 0.955]",0.866
+different caps,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,158,24,"0.854 [0.771, 0.924]","0.882 [0.175, 0.942]",0.866
+different caps,polaris-53k,105,15,"0.886 [0.800, 0.952]","0.763 [-0.034, 0.928]",0.562
+different caps,swe-rebench-v2-1-repaired,134,64,"0.687 [0.597, 0.780]","0.900 [0.856, 0.929]",0.874
+different caps,pooled,1081,164,"0.595 [0.503, 0.700]","0.448 [0.179, 0.666] (family-weighted)",

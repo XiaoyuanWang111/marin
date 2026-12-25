@@ -1,0 +1,12 @@
+family,fit_groups,fit_tasks,fit_mixed,groups_steps_21plus,test_groups,test_tasks,test_mixed,test_runs,too_few_to_say
+contrastive_solver,1498,345,633,834,634,354,292,4.0,False
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,1405,391,296,893,848,553,190,4.0,False
+polaris-53k,1350,356,199,940,940,597,172,4.0,False
+swe-rebench-v2-1-repaired,1258,414,724,736,698,359,361,2.0,False
+nemotron-terminal-pivot,754,203,305,311,311,299,121,2.0,False
+tasktrove-curriculum_easy,750,217,159,329,200,146,41,2.0,False
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,616,169,136,776,517,191,90,2.0,False
+multi_solver,454,110,212,274,222,118,66,4.0,False
+nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,37,30,0,0,0,0,,True
+goedel-iter2,33,21,0,0,0,0,0,,True
+goedel-iter1,14,10,0,0,0,0,0,,True

@@ -1,0 +1,27 @@
+level,bin,groups,tasks,pass_rate,curve_at_bin_rate,mixed_share,curve_over_tasks,mean_n
+pooled,all,15629,5760,0.666,0.956,0.311,0.299,7.78
+family,contrastive_solver [all steps],2689,788,0.241,0.877,0.419,0.43,7.67
+family,multi_solver [all steps],864,254,0.411,0.981,0.377,0.388,7.67
+family,nemotron-terminal-pivot [all steps],1303,621,0.857,0.706,0.4,0.369,7.95
+family,polaris-53k [all steps],2724,1176,0.814,0.796,0.167,0.149,7.77
+family,reasoning_gym [all steps],2709,1146,0.914,0.499,0.218,0.196,7.7
+family,swe-rebench-v2-1-repaired [all steps],2248,891,0.55,0.988,0.546,0.525,7.82
+family,tasktrove-curriculum_easy [all steps],1339,423,0.759,0.886,0.201,0.19,7.9
+family,tasktrove-dcagent-curriculum-easy [all steps],1654,393,0.778,0.863,0.193,0.188,7.93
+family,contrastive_solver [step 1],1029,145,0.245,0.88,0.453,0.472,7.61
+family,multi_solver [step 1],311,47,0.416,0.981,0.492,0.498,7.64
+family,nemotron-terminal-pivot [step 1],431,96,0.861,0.697,0.387,0.377,7.96
+family,polaris-53k [step 1],845,118,0.846,0.725,0.135,0.127,7.75
+family,reasoning_gym [step 1],896,155,0.924,0.454,0.194,0.179,7.72
+family,swe-rebench-v2-1-repaired [step 1],903,193,0.464,0.987,0.569,0.563,7.64
+family,tasktrove-curriculum_easy [step 1],405,140,0.774,0.867,0.193,0.181,7.9
+family,tasktrove-dcagent-curriculum-easy [step 1],382,52,0.759,0.886,0.233,0.227,7.87
+subtype,contrastive_solver / data-processing,278,63,0.305,0.936,0.629,0.63,7.66
+subtype,contrastive_solver / data-science,148,35,0.282,0.918,0.527,0.549,7.65
+subtype,contrastive_solver / debugging,173,65,0.268,0.91,0.376,0.363,7.75
+subtype,contrastive_solver / file-operations,176,51,0.166,0.746,0.415,0.435,7.59
+subtype,contrastive_solver / scientific-computing,240,71,0.23,0.86,0.433,0.422,7.6
+subtype,contrastive_solver / security,116,31,0.234,0.874,0.466,0.485,7.8
+subtype,contrastive_solver / software-engineering,978,305,0.262,0.9,0.429,0.425,7.66
+subtype,contrastive_solver / system-administration,273,67,0.124,0.64,0.158,0.26,7.73
+subtype,multi_solver / software-engineering,320,99,0.436,0.985,0.309,0.314,7.68

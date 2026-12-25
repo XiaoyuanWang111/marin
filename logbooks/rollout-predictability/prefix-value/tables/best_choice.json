@@ -1,0 +1,24 @@
+{
+ "chosen": {
+  "outer": {
+   "single|o0": "K2",
+   "single|o1": "K2",
+   "single|o2": "K2",
+   "single|o3": "K2",
+   "single|o4": "K2",
+   "agentic|o0": "K2",
+   "agentic|o1": "K2",
+   "agentic|o2": "K2",
+   "agentic|o3": "K2",
+   "agentic|o4": "K2"
+  },
+  "time": {
+   "single|time": "K2",
+   "agentic|time": "K2"
+  }
+ },
+ "k3_full": {
+  "single": true,
+  "agentic": false
+ }
+}

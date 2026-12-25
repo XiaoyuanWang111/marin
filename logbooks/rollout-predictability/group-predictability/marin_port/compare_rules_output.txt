@@ -1,0 +1,48 @@
+groups read under either rule: 18577
+reward        all-fail  all-pass  informative  not eligible    All
+task-grade                                                        
+all-fail          3250         0            2             0   3252
+all-pass             0      7191          321             0   7512
+informative          0         0         4865             0   4865
+not eligible       257         9          488          1983   2737
+not read           174         0            0            37    211
+All               3681      7200         5676          2020  18577
+groups whose state differs: 1288
+by source: {'nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym': 697, 'polaris-53k': 360, 'contrastive_solver': 129, 'nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir': 34, 'multi_solver': 31, 'goedel-iter2': 19, 'goedel-iter1': 12, 'swe-rebench-v2-1-repaired': 3, 'TaskTrove:DCAgent__exp_rpt_curriculum-easy': 3}
+
+table | row | column | task-grade | reward | reward - task-grade
+class_shares | all steps, pooled | groups | 15629.0000 | 16557.0000 | +928.0000
+class_shares | all steps, pooled | informative | 0.3113 | 0.3428 | +0.0315
+class_shares | all steps, pooled | all-pass | 0.4806 | 0.4349 | -0.0458
+class_shares | all steps, pooled | all-fail | 0.2081 | 0.2223 | +0.0142
+class_shares | step 1, pooled | groups | 5275.0000 | 5543.0000 | +268.0000
+class_shares | step 1, pooled | informative | 0.3359 | 0.3592 | +0.0233
+class_shares | step 1, pooled | all-pass | 0.4436 | 0.4090 | -0.0346
+class_shares | step 1, pooled | all-fail | 0.2205 | 0.2318 | +0.0113
+screen | task, pooled, R_8 | pairs | 27952.0000 | 29032.0000 | +1080.0000
+screen | task, pooled, R_8 | kept_share | 0.3289 | 0.3590 | +0.0301
+screen | task, pooled, R_8 | informative_share | 0.3289 | 0.3590 | +0.0301
+screen | task, pooled, R_8 | informative_share_if_kept | 0.7463 | 0.7525 | +0.0062
+screen | task, pooled, R_8 | share_of_informative_kept | 0.7463 | 0.7525 | +0.0062
+screen | task, pooled, R_8 | informative_share_if_dropped | 0.1243 | 0.1386 | +0.0143
+screen | task, pooled, R_2 | informative_share_if_kept | 0.7905 | 0.7995 | +0.0090
+variance | informative, pooled | groups | 4944.0000 | 5206.0000 | +262.0000
+variance | informative, pooled | source_share | 0.1161 | 0.0830 | -0.0332
+variance | informative, pooled | task_share | 0.5051 | 0.5366 | +0.0315
+variance | informative, pooled | draw_share | 0.3787 | 0.3804 | +0.0017
+variance | pass_rate, pooled | source_share | 0.4033 | 0.3596 | -0.0437
+variance | pass_rate, pooled | task_share | 0.5431 | 0.5867 | +0.0436
+variance | pass_rate, pooled | draw_share | 0.0535 | 0.0537 | +0.0001
+curve | all steps, pooled | groups | 15629.0000 | 16557.0000 | +928.0000
+curve | all steps, pooled | informative_share | 0.3113 | 0.3428 | +0.0315
+curve | all steps, pooled | curve_at_bin_rate | 0.9562 | 0.9671 | +0.0110
+curve | all steps, pooled | curve_over_tasks | 0.2993 | 0.3124 | +0.0132
+persistence | 5+, informative, pooled | pairs | 156.0000 | 156.0000 | +0.0000
+persistence | 5+, informative, pooled | informative_share_s2 | 0.5962 | 0.6026 | +0.0064
+persistence | 5+, informative, pooled | ratio | 3.4428 | 3.4654 | +0.0226
+persistence | 5+, all-pass, pooled | pairs | 511.0000 | 511.0000 | +0.0000
+persistence | 5+, all-pass, pooled | ratio | 0.3988 | 0.3958 | -0.0030
+persistence | 5+, all-fail, pooled | pairs | 127.0000 | 128.0000 | +1.0000
+persistence | 5+, all-fail, pooled | ratio | 0.3810 | 0.3768 | -0.0042
+persistence_auc | 5+, pooled | pairs | 794.0000 | 795.0000 | +1.0000
+persistence_auc | 5+, pooled | auc | 0.7902 | 0.7926 | +0.0024

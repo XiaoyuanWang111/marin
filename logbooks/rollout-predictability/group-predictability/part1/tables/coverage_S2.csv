@@ -1,0 +1,9 @@
+family,test_units,coverage
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,191,1.0
+contrastive_solver,403,1.0
+multi_solver,142,1.0
+nemotron-terminal-pivot,299,1.0
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,553,0.9168173598553345
+polaris-53k,597,0.948073701842546
+swe-rebench-v2-1-repaired,359,0.9832869080779945
+tasktrove-curriculum_easy,146,1.0

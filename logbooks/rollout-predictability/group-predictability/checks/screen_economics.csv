@@ -1,0 +1,55 @@
+family,tasks,rule,rollouts_per_informative_group,share_of_tasks_given_a_full_group,share_of_mixed_groups_reached,breakeven_visits,against_uniform
+pooled,863,uniform,24.323,1.0,1.0,,1.0
+pooled,863,logged group of 8,10.719,0.329,0.746,,0.441
+pooled,863,fresh screen of 2,28.712,0.136,0.327,1.309,1.18
+pooled,863,early stop after 2,20.697,0.136,0.414,,0.851
+pooled,863,fresh screen of 4,30.589,0.25,0.597,1.444,1.258
+pooled,863,early stop after 4,19.982,0.25,0.761,,0.822
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,52,uniform,33.768,1.0,1.0,,1.0
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,52,logged group of 8,12.562,0.237,0.637,,0.372
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,52,fresh screen of 2,51.667,0.078,0.214,1.833,1.53
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,52,early stop after 2,31.659,0.078,0.329,,0.938
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,52,fresh screen of 4,52.582,0.148,0.416,1.864,1.557
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,52,early stop after 4,31.093,0.148,0.623,,0.921
+contrastive_solver,141,uniform,23.523,1.0,1.0,,1.0
+contrastive_solver,141,logged group of 8,9.442,0.34,0.847,,0.401
+contrastive_solver,141,fresh screen of 2,21.875,0.17,0.451,0.888,0.93
+contrastive_solver,141,early stop after 2,17.783,0.17,0.499,,0.756
+contrastive_solver,141,fresh screen of 4,25.532,0.281,0.72,1.14,1.085
+contrastive_solver,141,early stop after 4,18.225,0.281,0.827,,0.775
+multi_solver,47,uniform,23.497,1.0,1.0,,1.0
+multi_solver,47,logged group of 8,8.946,0.34,0.894,,0.381
+multi_solver,47,fresh screen of 2,21.14,0.173,0.47,0.841,0.9
+multi_solver,47,early stop after 2,17.565,0.173,0.508,,0.748
+multi_solver,47,fresh screen of 4,24.226,0.282,0.758,1.049,1.031
+multi_solver,47,early stop after 4,18.2,0.282,0.827,,0.775
+nemotron-terminal-pivot,96,uniform,20.291,1.0,1.0,,1.0
+nemotron-terminal-pivot,96,logged group of 8,11.27,0.394,0.71,,0.555
+nemotron-terminal-pivot,96,fresh screen of 2,29.495,0.151,0.276,2.001,1.454
+nemotron-terminal-pivot,96,early stop after 2,19.272,0.151,0.382,,0.95
+nemotron-terminal-pivot,96,fresh screen of 4,30.163,0.278,0.524,2.039,1.487
+nemotron-terminal-pivot,96,early stop after 4,18.373,0.278,0.706,,0.905
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,140,uniform,36.689,1.0,1.0,,1.0
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,140,logged group of 8,11.672,0.218,0.685,,0.318
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,140,fresh screen of 2,38.375,0.094,0.329,1.064,1.046
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,140,early stop after 2,27.176,0.094,0.433,,0.741
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,140,fresh screen of 4,44.696,0.161,0.543,1.31,1.218
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,140,early stop after 4,28.856,0.161,0.738,,0.787
+polaris-53k,109,uniform,46.78,1.0,1.0,,1.0
+polaris-53k,109,logged group of 8,17.075,0.171,0.469,,0.365
+polaris-53k,109,fresh screen of 2,68.99,0.072,0.218,1.709,1.475
+polaris-53k,109,early stop after 2,33.744,0.072,0.422,,0.721
+polaris-53k,109,fresh screen of 4,91.41,0.113,0.314,2.492,1.954
+polaris-53k,109,early stop after 4,39.337,0.113,0.662,,0.841
+swe-rebench-v2-1-repaired,163,uniform,13.118,1.0,1.0,,1.0
+swe-rebench-v2-1-repaired,163,logged group of 8,10.09,0.61,0.793,,0.769
+swe-rebench-v2-1-repaired,163,fresh screen of 2,20.398,0.245,0.318,3.411,1.555
+swe-rebench-v2-1-repaired,163,early stop after 2,14.162,0.245,0.402,,1.08
+swe-rebench-v2-1-repaired,163,fresh screen of 4,19.961,0.492,0.652,3.126,1.522
+swe-rebench-v2-1-repaired,163,early stop after 4,12.132,0.492,0.807,,0.925
+tasktrove-curriculum_easy,99,uniform,44.897,1.0,1.0,,1.0
+tasktrove-curriculum_easy,99,logged group of 8,12.047,0.178,0.664,,0.268
+tasktrove-curriculum_easy,99,fresh screen of 2,61.864,0.049,0.217,1.488,1.378
+tasktrove-curriculum_easy,99,early stop after 2,46.925,0.049,0.274,,1.045
+tasktrove-curriculum_easy,99,fresh screen of 4,54.539,0.123,0.513,1.282,1.215
+tasktrove-curriculum_easy,99,early stop after 4,36.554,0.123,0.69,,0.814

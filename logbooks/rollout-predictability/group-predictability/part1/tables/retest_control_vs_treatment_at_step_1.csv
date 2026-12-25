@@ -1,0 +1,13 @@
+family,ordered_pairs,auc
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,276,"0.773 [0.656, 0.862]"
+contrastive_solver,728,"0.901 [0.860, 0.938]"
+goedel-iter1,2,n/a
+goedel-iter2,8,n/a
+multi_solver,210,"0.933 [0.872, 0.979]"
+nemotron-terminal-pivot,382,"0.762 [0.696, 0.824]"
+nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,14,"0.571 [0.125, 0.857]"
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,626,"0.781 [0.718, 0.838]"
+polaris-53k,574,"0.647 [0.553, 0.725]"
+swe-rebench-v2-1-repaired,540,"0.730 [0.670, 0.786]"
+tasktrove-curriculum_easy,210,"0.781 [0.666, 0.865]"
+pooled,3570,"0.802 [0.776, 0.825]"

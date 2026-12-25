@@ -1,0 +1,13 @@
+family,tasks,tasks_with_more_than_one_prompt,tasks_in_two_or_more_task_sets,of_these_with_more_than_one_prompt,prompt_tables_used
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,393,0,0,0,595
+contrastive_solver,803,285,342,285,595
+goedel-iter1,42,0,27,0,595
+goedel-iter2,72,0,47,0,595
+multi_solver,258,104,124,104,595
+nemotron-terminal-pivot,623,0,49,0,595
+nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,94,0,34,0,595
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,1416,0,124,0,595
+polaris-53k,1375,0,35,0,595
+swe-rebench-v2-1-repaired,894,0,100,0,595
+tasktrove-curriculum_easy,423,0,131,0,595
+all,6393,389,1013,389,595

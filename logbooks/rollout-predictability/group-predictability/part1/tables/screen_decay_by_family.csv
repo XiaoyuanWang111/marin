@@ -1,0 +1,170 @@
+caps,prompt,step_bin,family,pairs,tasks,agreement,pair_pearson,task_level_pearson,mean_screen,mean_later,readable
+different caps,all,11-20,contrastive_solver,163,14,"0.429 [0.193, 0.627]","0.056 [-0.342, 0.444]","0.417 [-0.562, 0.824]",0.28449997423211704,0.13839285714285715,False
+different caps,all,11-20,multi_solver,48,5,"0.021 [0.000, 0.125]","-0.461 [-0.937, 0.660]","-0.152 [-1.000, 1.000]",0.35440630797773653,0.525,False
+different caps,all,11-20,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,1,1,"1.000 [1.000, 1.000]",n/a,n/a,1.0,1.0,False
+different caps,all,11-20,pooled,212,20,,"-0.061 [-0.411, 0.328] (family-weighted)","0.267 [-0.609, 0.712] (family-weighted)",0.3377515589569161,0.278125,False
+different caps,all,2-5,contrastive_solver,146,15,"0.445 [0.157, 0.642]","-0.110 [-0.388, 0.347]","0.140 [-0.575, 0.716]",0.13788800705467372,0.20416666666666666,False
+different caps,all,2-5,goedel-iter2,3,2,"1.000 [1.000, 1.000]",n/a,n/a,0.0,0.0,False
+different caps,all,2-5,multi_solver,2,1,"1.000 [1.000, 1.000]",n/a,n/a,0.75,0.5625,False
+different caps,all,2-5,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,5,3,"0.800 [0.500, 1.000]","0.612 [0.408, 0.632]","1.000 [1.000, 1.000]",0.9791666666666666,0.9166666666666666,False
+different caps,all,2-5,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,8,2,"0.750 [0.333, 1.000]","0.858 [0.858, 0.858]","1.000 [1.000, 1.000]",0.6982142857142857,0.7232142857142857,False
+different caps,all,2-5,polaris-53k,27,7,"0.741 [0.455, 1.000]","0.094 [-0.089, 0.371]","0.320 [0.000, 1.000]",0.9910714285714287,0.9821428571428571,False
+different caps,all,2-5,swe-rebench-v2-1-repaired,16,9,"0.562 [0.250, 0.812]","0.845 [0.466, 0.952]","0.923 [0.716, 0.984]",0.5909391534391535,0.6805555555555556,False
+different caps,all,2-5,pooled,207,39,,"0.049 [-0.201, 0.386] (family-weighted)","0.490 [0.089, 0.810] (family-weighted)",0.4976461809795143,0.5338827838827839,True
+different caps,all,21-30,contrastive_solver,121,18,"0.331 [0.162, 0.523]","-0.194 [-0.451, 0.164]","-0.071 [-0.540, 0.473]",0.17153512639623753,0.2361111111111111,False
+different caps,all,21-30,multi_solver,62,9,"0.242 [0.015, 0.542]","-0.414 [-0.710, -0.209]","-0.469 [-0.808, -0.250]",0.13084608843537415,0.2361111111111111,False
+different caps,all,21-30,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,6,3,"0.833 [0.500, 1.000]",n/a,n/a,1.0,0.9791666666666666,False
+different caps,all,21-30,swe-rebench-v2-1-repaired,8,4,"0.375 [0.125, 0.500]","0.959 [0.577, 0.987]","0.992 [0.985, 1.000]",0.375,0.53125,False
+different caps,all,21-30,pooled,197,34,,"-0.217 [-0.417, 0.006] (family-weighted)","-0.050 [-0.394, 0.282] (family-weighted)",0.2578013844426659,0.33639705882352944,True
+different caps,all,31-40,contrastive_solver,157,25,"0.210 [0.090, 0.366]","-0.290 [-0.503, 0.060]","-0.128 [-0.564, 0.380]",0.1753857881536453,0.29178571428571426,False
+different caps,all,31-40,multi_solver,29,4,"0.000 [0.000, 0.000]","-0.668 [-0.987, 0.795]","-0.665 [-1.000, 1.000]",0.3699776785714286,0.5572916666666666,False
+different caps,all,31-40,swe-rebench-v2-1-repaired,2,1,"0.500 [0.500, 0.500]",n/a,n/a,1.0,0.9375,False
+different caps,all,31-40,pooled,188,30,,"-0.349 [-0.537, -0.012] (family-weighted)","-0.202 [-0.595, 0.266] (family-weighted)",0.22881851393756156,0.34871031746031744,True
+different caps,all,41-50,contrastive_solver,59,10,"0.220 [0.071, 0.423]","-0.626 [-0.914, -0.148]","-0.702 [-0.962, -0.218]",0.2961309523809524,0.36875,False
+different caps,all,41-50,multi_solver,45,6,"0.222 [0.000, 0.625]","-0.585 [-0.972, -0.229]","-0.685 [-0.999, -0.316]",0.36394557823129253,0.3020833333333333,False
+different caps,all,41-50,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,8,4,"0.625 [0.250, 1.000]","0.160 [-0.577, 0.655]","0.245 [-1.000, 1.000]",0.9017857142857143,0.9642857142857143,False
+different caps,all,41-50,pooled,112,20,,"-0.553 [-0.864, -0.269] (family-weighted)","-0.507 [-0.897, -0.172] (family-weighted)",0.4376062925170068,0.46785714285714286,False
+different caps,all,6-10,contrastive_solver,143,11,"0.490 [0.160, 0.758]","-0.023 [-0.479, 0.685]","0.272 [-0.488, 0.867]",0.2379457843743558,0.19886363636363635,False
+different caps,all,6-10,multi_solver,16,2,"0.125 [0.000, 1.000]","-0.942 [-0.942, -0.942]","-1.000 [-1.000, -1.000]",0.5625,0.09375,False
+different caps,all,6-10,swe-rebench-v2-1-repaired,26,7,"0.808 [0.643, 0.944]","0.824 [0.047, 0.954]","0.755 [0.071, 0.996]",0.4312770562770563,0.6398809523809523,False
+different caps,all,6-10,pooled,185,20,,"0.017 [-0.330, 0.597] (family-weighted)","0.314 [-0.122, 0.763] (family-weighted)",0.3380671511028654,0.3427083333333333,False
+different caps,different prompt,11-20,contrastive_solver,151,12,"0.437 [0.163, 0.662]","-0.228 [-0.460, -0.107]","-0.373 [-0.638, -0.196]",0.19265218082182364,0.078125,False
+different caps,different prompt,11-20,multi_solver,46,4,"0.000 [0.000, 0.000]","-0.786 [-0.945, -0.577]","-0.946 [-1.000, -0.897]",0.2242578849721707,0.421875,False
+different caps,different prompt,11-20,pooled,197,16,,"-0.359 [-0.656, -0.163] (family-weighted)","-0.516 [-0.897, -0.287] (family-weighted)",0.20055360685941043,0.1640625,False
+different caps,different prompt,2-5,contrastive_solver,119,8,"0.412 [0.070, 0.622]","-0.302 [-0.582, -0.158]","-0.479 [-0.874, -0.252]",0.04055059523809523,0.2109375,False
+different caps,different prompt,2-5,pooled,119,8,,"-0.302 [-0.582, -0.158] (family-weighted)","-0.479 [-0.874, -0.252] (family-weighted)",0.04055059523809523,0.2109375,False
+different caps,different prompt,21-30,contrastive_solver,115,15,"0.330 [0.155, 0.537]","-0.338 [-0.492, -0.189]","-0.405 [-0.684, -0.256]",0.07250881834215167,0.2375,False
+different caps,different prompt,21-30,multi_solver,62,9,"0.242 [0.015, 0.542]","-0.414 [-0.710, -0.209]","-0.469 [-0.808, -0.250]",0.13084608843537415,0.2361111111111111,False
+different caps,different prompt,21-30,pooled,177,24,,"-0.364 [-0.507, -0.246] (family-weighted)","-0.429 [-0.646, -0.313] (family-weighted)",0.0943852946271101,0.23697916666666666,False
+different caps,different prompt,31-40,contrastive_solver,151,22,"0.205 [0.075, 0.372]","-0.392 [-0.554, -0.268]","-0.431 [-0.665, -0.321]",0.13112021381096056,0.2577110389610389,False
+different caps,different prompt,31-40,multi_solver,25,3,"0.000 [0.000, 0.000]","-0.914 [-0.989, -0.914]","-0.945 [-1.000, -0.945]",0.23639455782312926,0.5208333333333334,False
+different caps,different prompt,31-40,pooled,176,25,,"-0.466 [-0.602, -0.309] (family-weighted)","-0.493 [-0.694, -0.356] (family-weighted)",0.1437531350924208,0.28928571428571426,False
+different caps,different prompt,41-50,contrastive_solver,51,7,"0.098 [0.000, 0.273]","-0.675 [-0.934, -0.393]","-0.755 [-0.978, -0.497]",0.3039965986394558,0.3392857142857143,False
+different caps,different prompt,41-50,multi_solver,43,5,"0.233 [0.000, 0.652]","-0.564 [-0.973, -0.327]","-0.641 [-1.000, -0.393]",0.286734693877551,0.3625,False
+different caps,different prompt,41-50,pooled,94,12,,"-0.624 [-0.922, -0.398] (family-weighted)","-0.707 [-0.974, -0.496] (family-weighted)",0.2968041383219954,0.3489583333333333,False
+different caps,different prompt,6-10,contrastive_solver,128,7,"0.445 [0.102, 0.719]","-0.266 [-0.632, -0.135]","-0.380 [-0.847, -0.224]",0.11172659540006478,0.13392857142857142,False
+different caps,different prompt,6-10,multi_solver,14,1,"0.000 [0.000, 0.000]",n/a,n/a,1.0,0.0,False
+different caps,different prompt,6-10,pooled,142,8,,"-0.266 [-0.632, -0.135] (family-weighted)","-0.380 [-0.847, -0.224] (family-weighted)",0.2227607709750567,0.1171875,False
+different caps,same prompt,11-20,contrastive_solver,12,6,"0.333 [0.000, 0.667]","0.187 [-0.921, 0.876]","0.187 [-0.921, 0.876]",0.6726190476190476,0.25,False
+different caps,same prompt,11-20,multi_solver,2,1,"0.500 [0.500, 0.500]",n/a,n/a,0.875,0.9375,False
+different caps,same prompt,11-20,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,1,1,"1.000 [1.000, 1.000]",n/a,n/a,1.0,1.0,False
+different caps,same prompt,11-20,pooled,15,8,,"0.187 [-0.921, 0.876] (family-weighted)","0.187 [-0.921, 0.876] (family-weighted)",0.7388392857142857,0.4296875,False
+different caps,same prompt,2-5,contrastive_solver,27,7,"0.593 [0.280, 0.905]","0.563 [-0.479, 0.851]","0.687 [-0.540, 0.981]",0.24913076341647766,0.19642857142857142,False
+different caps,same prompt,2-5,goedel-iter2,3,2,"1.000 [1.000, 1.000]",n/a,n/a,0.0,0.0,False
+different caps,same prompt,2-5,multi_solver,2,1,"1.000 [1.000, 1.000]",n/a,n/a,0.75,0.5625,False
+different caps,same prompt,2-5,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,5,3,"0.800 [0.500, 1.000]","0.612 [0.408, 0.632]","1.000 [1.000, 1.000]",0.9791666666666666,0.9166666666666666,False
+different caps,same prompt,2-5,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,8,2,"0.750 [0.333, 1.000]","0.858 [0.858, 0.858]","1.000 [1.000, 1.000]",0.6982142857142857,0.7232142857142857,False
+different caps,same prompt,2-5,polaris-53k,27,7,"0.741 [0.455, 1.000]","0.094 [-0.089, 0.371]","0.320 [0.000, 1.000]",0.9910714285714287,0.9821428571428571,False
+different caps,same prompt,2-5,swe-rebench-v2-1-repaired,16,9,"0.562 [0.250, 0.812]","0.845 [0.466, 0.952]","0.923 [0.716, 0.984]",0.5909391534391535,0.6805555555555556,False
+different caps,same prompt,2-5,pooled,88,31,,"0.497 [0.109, 0.801] (family-weighted)","0.727 [0.349, 0.969] (family-weighted)",0.6156063321385902,0.6172235023041474,True
+different caps,same prompt,21-30,contrastive_solver,6,3,"0.333 [0.000, 1.000]","0.379 [-0.994, 0.994]","0.381 [-1.000, 1.000]",0.6666666666666666,0.22916666666666666,False
+different caps,same prompt,21-30,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,6,3,"0.833 [0.500, 1.000]",n/a,n/a,1.0,0.9791666666666666,False
+different caps,same prompt,21-30,swe-rebench-v2-1-repaired,8,4,"0.375 [0.125, 0.500]","0.959 [0.577, 0.987]","0.992 [0.985, 1.000]",0.375,0.53125,False
+different caps,same prompt,21-30,pooled,20,10,,"0.711 [-0.096, 0.987] (family-weighted)","0.730 [0.134, 1.000] (family-weighted)",0.65,0.575,False
+different caps,same prompt,31-40,contrastive_solver,6,3,"0.333 [0.000, 1.000]","0.786 [0.786, 1.000]","0.786 [0.786, 1.000]",0.5,0.5416666666666666,False
+different caps,same prompt,31-40,multi_solver,4,2,"0.000 [0.000, 0.000]","1.000 [1.000, 1.000]","1.000 [1.000, 1.000]",0.8125,0.5,False
+different caps,same prompt,31-40,swe-rebench-v2-1-repaired,2,1,"0.500 [0.500, 0.500]",n/a,n/a,1.0,0.9375,False
+different caps,same prompt,31-40,pooled,12,6,,"0.871 [0.786, 1.000] (family-weighted)","0.871 [0.786, 1.000] (family-weighted)",0.6875,0.59375,False
+different caps,same prompt,41-50,contrastive_solver,8,4,"1.000 [1.000, 1.000]","0.337 [-0.655, 0.905]","0.465 [-1.000, 1.000]",0.3125,0.453125,False
+different caps,same prompt,41-50,multi_solver,2,1,"0.000 [0.000, 0.000]",n/a,n/a,0.75,0.0,False
+different caps,same prompt,41-50,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,8,4,"0.625 [0.250, 1.000]","0.160 [-0.577, 0.655]","0.245 [-1.000, 1.000]",0.9017857142857143,0.9642857142857143,False
+different caps,same prompt,41-50,pooled,18,9,,"0.248 [-0.577, 0.794] (family-weighted)","0.355 [-1.000, 1.000] (family-weighted)",0.623015873015873,0.6299603174603176,False
+different caps,same prompt,6-10,contrastive_solver,15,4,"0.867 [0.250, 1.000]","0.870 [0.447, 0.933]","0.990 [0.972, 1.000]",0.4588293650793651,0.3125,False
+different caps,same prompt,6-10,multi_solver,2,1,"1.000 [1.000, 1.000]",n/a,n/a,0.125,0.1875,False
+different caps,same prompt,6-10,swe-rebench-v2-1-repaired,26,7,"0.808 [0.643, 0.944]","0.824 [0.047, 0.954]","0.755 [0.071, 0.996]",0.4312770562770563,0.6398809523809523,False
+different caps,same prompt,6-10,pooled,43,12,,"0.840 [0.259, 0.924] (family-weighted)","0.840 [0.393, 0.994] (family-weighted)",0.4149380711880712,0.4930555555555555,False
+same cap,all,11-20,contrastive_solver,114,13,"0.518 [0.234, 0.815]","0.542 [0.002, 0.904]","0.500 [0.050, 0.843]",0.3856510552939124,0.11538461538461539,False
+same cap,all,11-20,multi_solver,30,4,"0.733 [0.429, 1.000]","0.917 [0.769, 0.994]","0.716 [0.559, 1.000]",0.43154761904761907,0.234375,False
+same cap,all,11-20,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,38,7,"0.921 [0.774, 1.000]","0.563 [0.215, 0.998]","0.272 [-0.188, 1.000]",0.9387755102040816,0.9128401360544218,False
+same cap,all,11-20,swe-rebench-v2-1-repaired,8,2,"1.000 [1.000, 1.000]","0.866 [0.866, 0.866]","1.000 [1.000, 1.000]",0.125,0.125,False
+same cap,all,11-20,tasktrove-curriculum_easy,96,21,"0.875 [0.776, 0.958]","0.926 [0.745, 0.974]","0.971 [0.856, 0.995]",0.8440334467120181,0.8295068027210883,False
+same cap,all,11-20,pooled,286,47,,"0.722 [0.454, 0.906] (family-weighted)","0.716 [0.539, 0.958] (family-weighted)",0.6656550031360062,0.5637664640324214,True
+same cap,all,2-5,contrastive_solver,26,6,"0.000 [0.000, 0.000]","-0.512 [-1.000, -0.372]","-0.555 [-1.000, -0.442]",0.10416666666666667,0.3125,False
+same cap,all,2-5,multi_solver,17,2,"0.471 [0.000, 0.571]","0.594 [0.000, 0.594]","1.000 [1.000, 1.000]",0.38903061224489793,0.34375,False
+same cap,all,2-5,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,17,4,"0.706 [0.667, 1.000]","0.931 [0.249, 0.943]","0.985 [0.980, 1.000]",0.7108134920634921,0.7157738095238095,False
+same cap,all,2-5,polaris-53k,2,2,"0.500 [0.000, 1.000]",n/a,n/a,0.9285714285714286,1.0,False
+same cap,all,2-5,swe-rebench-v2-1-repaired,6,2,"1.000 [1.000, 1.000]","0.708 [0.708, 0.708]","1.000 [1.000, 1.000]",0.3348214285714286,0.5625,False
+same cap,all,2-5,tasktrove-curriculum_easy,117,29,"0.838 [0.741, 0.930]","0.973 [0.922, 0.991]","0.983 [0.954, 0.997]",0.7067426108374385,0.7043650793650793,False
+same cap,all,2-5,pooled,185,45,,"0.714 [0.576, 0.922] (family-weighted)","0.770 [0.690, 0.991] (family-weighted)",0.6059697026958932,0.6439373897707231,True
+same cap,all,21-30,TaskTrove:DCAgent__exp_rpt_curriculum-easy,90,6,"0.811 [0.670, 0.917]","0.974 [0.410, 0.997]","0.996 [0.988, 1.000]",0.6164847883597884,0.6458333333333334,False
+same cap,all,21-30,contrastive_solver,64,10,"0.641 [0.308, 0.896]","0.521 [0.211, 0.954]","0.580 [0.337, 0.976]",0.21301020408163263,0.06875,False
+same cap,all,21-30,multi_solver,9,4,"0.778 [0.000, 1.000]",n/a,n/a,0.21875,0.0,False
+same cap,all,21-30,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,57,7,"0.754 [0.518, 0.947]","0.721 [0.002, 0.872]","0.882 [-0.155, 1.000]",0.8909438775510204,0.8414115646258503,False
+same cap,all,21-30,swe-rebench-v2-1-repaired,40,7,"0.550 [0.450, 0.719]","0.750 [0.392, 0.951]","0.851 [0.603, 0.998]",0.4207908163265306,0.5714285714285714,False
+same cap,all,21-30,tasktrove-curriculum_easy,50,20,"0.900 [0.762, 1.000]","0.966 [0.899, 1.000]","0.997 [0.988, 1.000]",0.7694444444444445,0.7625,False
+same cap,all,21-30,pooled,310,54,,"0.798 [0.600, 0.923] (family-weighted)","0.877 [0.741, 0.993] (family-weighted)",0.5791674540186444,0.5500440917107583,True
+same cap,all,31-40,TaskTrove:DCAgent__exp_rpt_curriculum-easy,156,13,"0.699 [0.517, 0.874]","0.895 [0.263, 0.981]","0.958 [0.740, 0.996]",0.8375877594627595,0.8605769230769231,False
+same cap,all,31-40,contrastive_solver,70,11,"0.543 [0.230, 0.912]","0.464 [-0.274, 0.929]","0.292 [-0.244, 0.962]",0.2581555349412492,0.18181818181818182,False
+same cap,all,31-40,multi_solver,29,2,"0.000 [0.000, 0.000]","0.287 [-0.617, 0.287]","1.000 [1.000, 1.000]",0.6710778061224489,0.3333333333333333,False
+same cap,all,31-40,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,36,5,"0.972 [0.875, 1.000]",n/a,n/a,0.99375,1.0,False
+same cap,all,31-40,swe-rebench-v2-1-repaired,22,5,"0.500 [0.125, 0.821]","0.851 [-0.246, 0.995]","0.873 [-0.946, 1.000]",0.3333333333333333,0.6,False
+same cap,all,31-40,tasktrove-curriculum_easy,90,43,"0.889 [0.815, 0.957]","0.981 [0.951, 0.995]","0.984 [0.962, 0.996]",0.7249446290143965,0.7063953488372093,True
+same cap,all,31-40,pooled,403,79,,"0.783 [0.478, 0.905] (family-weighted)","0.869 [0.720, 0.974] (family-weighted)",0.6693486466316485,0.6611286919831223,True
+same cap,all,41-50,TaskTrove:DCAgent__exp_rpt_curriculum-easy,260,21,"0.885 [0.785, 0.962]","0.970 [0.911, 0.994]","0.979 [0.950, 0.999]",0.7716917719468739,0.7962018140589568,False
+same cap,all,41-50,contrastive_solver,64,7,"0.906 [0.773, 0.988]","0.451 [-0.076, 0.720]","0.134 [-0.745, 0.987]",0.34818999028182696,0.25892857142857145,False
+same cap,all,41-50,multi_solver,16,3,"0.125 [0.000, 0.143]",n/a,n/a,0.6641156462585034,0.0,False
+same cap,all,41-50,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,59,6,"0.729 [0.469, 0.967]","0.335 [-0.150, 0.731]","0.302 [-0.534, 1.000]",0.8941798941798943,0.8660714285714285,False
+same cap,all,41-50,tasktrove-curriculum_easy,55,24,"0.927 [0.788, 1.000]","0.979 [0.928, 0.997]","0.987 [0.964, 0.998]",0.7372271825396824,0.7447916666666666,False
+same cap,all,41-50,pooled,454,61,,"0.809 [0.688, 0.882] (family-weighted)","0.810 [0.681, 0.970] (family-weighted)",0.7162907512731869,0.6820355191256832,True
+same cap,all,6-10,contrastive_solver,70,6,"0.800 [0.649, 0.927]","0.658 [-0.044, 0.826]","0.887 [-0.042, 0.998]",0.22321428571428573,0.16666666666666666,False
+same cap,all,6-10,multi_solver,12,2,"0.833 [0.000, 1.000]","-0.763 [-0.763, 0.000]","-1.000 [-1.000, -1.000]",0.6160714285714286,0.09375,False
+same cap,all,6-10,nemotron-terminal-pivot,12,1,"0.667 [0.667, 0.667]","0.000 [0.000, 0.000]",n/a,0.25,0.08333333333333333,False
+same cap,all,6-10,swe-rebench-v2-1-repaired,8,3,"1.000 [1.000, 1.000]","0.869 [-0.000, 0.980]","0.951 [0.951, 1.000]",0.2906746031746032,0.3958333333333333,False
+same cap,all,6-10,tasktrove-curriculum_easy,77,11,"0.883 [0.736, 1.000]","0.987 [0.895, 0.996]","0.986 [0.973, 1.000]",0.7196969696969696,0.7443181818181818,False
+same cap,all,6-10,pooled,179,23,,"0.670 [0.400, 0.819] (family-weighted)","0.774 [0.527, 0.989] (family-weighted)",0.5047877846790891,0.4628623188405797,False
+same cap,different prompt,11-20,contrastive_solver,7,4,"0.000 [0.000, 0.000]",n/a,n/a,0.59375,0.0,False
+same cap,different prompt,11-20,multi_solver,2,1,"0.000 [0.000, 0.000]",n/a,n/a,0.75,0.0,False
+same cap,different prompt,11-20,pooled,9,5,,n/a (family-weighted),n/a (family-weighted),0.625,0.0,False
+same cap,different prompt,2-5,contrastive_solver,26,6,"0.000 [0.000, 0.000]","-0.512 [-1.000, -0.372]","-0.555 [-1.000, -0.442]",0.10416666666666667,0.3125,False
+same cap,different prompt,2-5,multi_solver,3,1,"0.000 [0.000, 0.000]",n/a,n/a,0.0,0.125,False
+same cap,different prompt,2-5,pooled,29,7,,"-0.512 [-1.000, -0.372] (family-weighted)","-0.555 [-1.000, -0.442] (family-weighted)",0.08928571428571429,0.2857142857142857,False
+same cap,different prompt,21-30,contrastive_solver,3,3,"0.000 [0.000, 0.000]",n/a,n/a,0.20833333333333334,0.0,False
+same cap,different prompt,21-30,multi_solver,2,2,"0.000 [0.000, 0.000]",n/a,n/a,0.4375,0.0,False
+same cap,different prompt,21-30,pooled,5,5,,n/a (family-weighted),n/a (family-weighted),0.3,0.0,False
+same cap,different prompt,31-40,contrastive_solver,2,2,"0.000 [0.000, 0.000]",n/a,n/a,0.5625,0.0,False
+same cap,different prompt,31-40,multi_solver,1,1,"0.000 [0.000, 0.000]",n/a,n/a,0.875,0.0,False
+same cap,different prompt,31-40,pooled,3,3,,n/a (family-weighted),n/a (family-weighted),0.6666666666666666,0.0,False
+same cap,different prompt,41-50,contrastive_solver,2,2,"0.000 [0.000, 0.000]",n/a,n/a,0.875,0.0,False
+same cap,different prompt,41-50,multi_solver,2,2,"0.000 [0.000, 0.000]",n/a,n/a,0.75,0.0,False
+same cap,different prompt,41-50,pooled,4,4,,n/a (family-weighted),n/a (family-weighted),0.8125,0.0,False
+same cap,different prompt,6-10,contrastive_solver,6,2,"0.000 [0.000, 0.000]",n/a,n/a,0.45535714285714285,0.0,False
+same cap,different prompt,6-10,multi_solver,2,1,"0.000 [0.000, 0.000]",n/a,n/a,1.0,0.0,False
+same cap,different prompt,6-10,pooled,8,3,,n/a (family-weighted),n/a (family-weighted),0.6369047619047619,0.0,False
+same cap,same prompt,11-20,contrastive_solver,107,10,"0.551 [0.279, 0.868]","0.574 [0.015, 0.973]","0.608 [0.095, 0.993]",0.3591695011337868,0.15,False
+same cap,same prompt,11-20,multi_solver,28,3,"0.786 [0.500, 1.000]","0.994 [-0.000, 0.994]","1.000 [1.000, 1.000]",0.3253968253968254,0.3125,False
+same cap,same prompt,11-20,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,38,7,"0.921 [0.774, 1.000]","0.563 [0.215, 0.998]","0.272 [-0.188, 1.000]",0.9387755102040816,0.9128401360544218,False
+same cap,same prompt,11-20,swe-rebench-v2-1-repaired,8,2,"1.000 [1.000, 1.000]","0.866 [0.866, 0.866]","1.000 [1.000, 1.000]",0.125,0.125,False
+same cap,same prompt,11-20,tasktrove-curriculum_easy,96,21,"0.875 [0.776, 0.958]","0.926 [0.745, 0.974]","0.971 [0.856, 0.995]",0.8440334467120181,0.8295068027210883,False
+same cap,same prompt,11-20,pooled,277,43,,"0.745 [0.475, 0.915] (family-weighted)","0.776 [0.599, 0.979] (family-weighted)",0.6770701497653325,0.6162098560354373,True
+same cap,same prompt,2-5,multi_solver,14,1,"0.571 [0.571, 0.571]","0.000 [0.000, 0.000]",n/a,0.7780612244897959,0.5625,False
+same cap,same prompt,2-5,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,17,4,"0.706 [0.667, 1.000]","0.931 [0.249, 0.943]","0.985 [0.980, 1.000]",0.7108134920634921,0.7157738095238095,False
+same cap,same prompt,2-5,polaris-53k,2,2,"0.500 [0.000, 1.000]",n/a,n/a,0.9285714285714286,1.0,False
+same cap,same prompt,2-5,swe-rebench-v2-1-repaired,6,2,"1.000 [1.000, 1.000]","0.708 [0.708, 0.708]","1.000 [1.000, 1.000]",0.3348214285714286,0.5625,False
+same cap,same prompt,2-5,tasktrove-curriculum_easy,117,29,"0.838 [0.741, 0.930]","0.973 [0.922, 0.991]","0.983 [0.954, 0.997]",0.7067426108374385,0.7043650793650793,False
+same cap,same prompt,2-5,pooled,156,38,,"0.869 [0.787, 0.888] (family-weighted)","0.984 [0.959, 0.997] (family-weighted)",0.7011483321398736,0.7099258563074353,True
+same cap,same prompt,21-30,TaskTrove:DCAgent__exp_rpt_curriculum-easy,90,6,"0.811 [0.670, 0.917]","0.974 [0.410, 0.997]","0.996 [0.988, 1.000]",0.6164847883597884,0.6458333333333334,False
+same cap,same prompt,21-30,contrastive_solver,61,7,"0.672 [0.351, 0.956]","0.517 [0.158, 0.962]","0.596 [0.290, 1.000]",0.2150145772594752,0.09821428571428571,False
+same cap,same prompt,21-30,multi_solver,7,2,"1.000 [1.000, 1.000]",n/a,n/a,0.0,0.0,False
+same cap,same prompt,21-30,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,57,7,"0.754 [0.518, 0.947]","0.721 [0.002, 0.872]","0.882 [-0.155, 1.000]",0.8909438775510204,0.8414115646258503,False
+same cap,same prompt,21-30,swe-rebench-v2-1-repaired,40,7,"0.550 [0.450, 0.719]","0.750 [0.392, 0.951]","0.851 [0.603, 0.998]",0.4207908163265306,0.5714285714285714,False
+same cap,same prompt,21-30,tasktrove-curriculum_easy,50,20,"0.900 [0.762, 1.000]","0.966 [0.899, 1.000]","0.997 [0.988, 1.000]",0.7694444444444445,0.7625,False
+same cap,same prompt,21-30,pooled,305,49,,"0.800 [0.591, 0.925] (family-weighted)","0.898 [0.750, 0.994] (family-weighted)",0.6076539289185062,0.6061710398445092,True
+same cap,same prompt,31-40,TaskTrove:DCAgent__exp_rpt_curriculum-easy,156,13,"0.699 [0.517, 0.874]","0.895 [0.263, 0.981]","0.958 [0.740, 0.996]",0.8375877594627595,0.8605769230769231,False
+same cap,same prompt,31-40,contrastive_solver,68,9,"0.559 [0.250, 1.000]","0.515 [-0.247, 0.945]","0.628 [-0.125, 1.000]",0.19052343159486018,0.2222222222222222,False
+same cap,same prompt,31-40,multi_solver,28,2,"0.000 [0.000, 0.000]","0.360 [0.360, 0.360]","1.000 [1.000, 1.000]",0.6607142857142858,0.5,False
+same cap,same prompt,31-40,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,36,5,"0.972 [0.875, 1.000]",n/a,n/a,0.99375,1.0,False
+same cap,same prompt,31-40,swe-rebench-v2-1-repaired,22,5,"0.500 [0.125, 0.821]","0.851 [-0.246, 0.995]","0.873 [-0.946, 1.000]",0.3333333333333333,0.6,False
+same cap,same prompt,31-40,tasktrove-curriculum_easy,90,43,"0.889 [0.815, 0.957]","0.981 [0.951, 0.995]","0.984 [0.962, 0.996]",0.7249446290143965,0.7063953488372093,True
+same cap,same prompt,31-40,pooled,400,77,,"0.801 [0.518, 0.939] (family-weighted)","0.928 [0.780, 0.985] (family-weighted)",0.6718547538062845,0.6826298701298701,True
+same cap,same prompt,41-50,TaskTrove:DCAgent__exp_rpt_curriculum-easy,260,21,"0.885 [0.785, 0.962]","0.970 [0.911, 0.994]","0.979 [0.950, 0.999]",0.7716917719468739,0.7962018140589568,False
+same cap,same prompt,41-50,contrastive_solver,62,6,"0.935 [0.818, 1.000]","0.688 [0.286, 0.906]","0.976 [0.889, 1.000]",0.2312216553287982,0.3020833333333333,False
+same cap,same prompt,41-50,multi_solver,14,1,"0.143 [0.143, 0.143]",n/a,n/a,0.49234693877551017,0.0,False
+same cap,same prompt,41-50,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,59,6,"0.729 [0.469, 0.967]","0.335 [-0.150, 0.731]","0.302 [-0.534, 1.000]",0.8941798941798943,0.8660714285714285,False
+same cap,same prompt,41-50,tasktrove-curriculum_easy,55,24,"0.927 [0.788, 1.000]","0.979 [0.928, 0.997]","0.987 [0.964, 0.998]",0.7372271825396824,0.7447916666666666,False
+same cap,same prompt,41-50,pooled,450,58,,"0.845 [0.742, 0.914] (family-weighted)","0.911 [0.809, 0.986] (family-weighted)",0.7093747556493862,0.7173132183908046,True
+same cap,same prompt,6-10,contrastive_solver,64,6,"0.875 [0.706, 1.000]","0.794 [0.481, 0.955]","0.938 [0.893, 1.000]",0.1865079365079365,0.16666666666666666,False
+same cap,same prompt,6-10,multi_solver,10,1,"1.000 [1.000, 1.000]","0.000 [0.000, 0.000]",n/a,0.23214285714285712,0.1875,False
+same cap,same prompt,6-10,nemotron-terminal-pivot,12,1,"0.667 [0.667, 0.667]","0.000 [0.000, 0.000]",n/a,0.25,0.08333333333333333,False
+same cap,same prompt,6-10,swe-rebench-v2-1-repaired,8,3,"1.000 [1.000, 1.000]","0.869 [-0.000, 0.980]","0.951 [0.951, 1.000]",0.2906746031746032,0.3958333333333333,False
+same cap,same prompt,6-10,tasktrove-curriculum_easy,77,11,"0.883 [0.736, 1.000]","0.987 [0.895, 0.996]","0.986 [0.973, 1.000]",0.7196969696969696,0.7443181818181818,False
+same cap,same prompt,6-10,pooled,171,22,,"0.782 [0.640, 0.839] (family-weighted)","0.967 [0.954, 0.998] (family-weighted)",0.4722673160173161,0.4839015151515152,False

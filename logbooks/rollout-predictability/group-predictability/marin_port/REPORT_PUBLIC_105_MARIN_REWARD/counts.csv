@@ -1,0 +1,26 @@
+count,value
+runs,33
+training attempt rows,1532280
+rows with outcome status graded,130333
+rows with outcome status infra_error,1860
+rows with outcome status invalid_task,31
+rows with outcome status submission_failure,4841
+rows with outcome status unavailable,1395215
+repetitions (last retries),1521489
+attempts labelled pass,85042
+attempts labelled fail,43988
+attempts labelled partial,1303
+attempts with a stored reward,135174
+repetitions read on an earlier retry only,0
+groups read,18577
+eligible groups,16557
+eligible groups with 8 counted attempts,14486
+tasks with an eligible group,6139
+eligible groups at step 1,5543
+screen groups,5206
+screen groups with fewer than 8 counted attempts,895
+same-cap ordered screen pairs,29032
+tasks in same-cap screen pairs,922
+task ids read,6475
+task ids read at two or more caps,696
+task ids read under two or more task-set identities (input_row.identity),1026

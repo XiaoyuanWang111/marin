@@ -1,0 +1,9 @@
+family,ordered_pairs,auc
+contrastive_solver,160,"0.799 [0.667, 0.903]"
+goedel-iter1,2,n/a
+goedel-iter2,2,n/a
+multi_solver,52,"0.596 [0.350, 0.846]"
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,88,"0.745 [0.471, 0.922]"
+polaris-53k,82,"0.658 [0.426, 0.885]"
+swe-rebench-v2-1-repaired,276,"0.818 [0.749, 0.882]"
+pooled,662,"0.803 [0.747, 0.854]"

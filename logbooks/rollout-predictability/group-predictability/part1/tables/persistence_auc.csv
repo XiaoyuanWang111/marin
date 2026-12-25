@@ -1,0 +1,31 @@
+gap,predictor,family,pairs,auc,auc_lo,auc_hi
+1-4,mixed at s1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,3,0.5,0.5,0.5
+1-4,mixed at s1,tasktrove-curriculum_easy,3,,,
+1-4,mixed at s1,pooled,6,0.5,0.5,0.5
+1-4,p(1-p) at s1 (descriptive),TaskTrove:DCAgent__exp_rpt_curriculum-easy,3,0.5,0.5,0.5
+1-4,p(1-p) at s1 (descriptive),tasktrove-curriculum_easy,3,,,
+1-4,p(1-p) at s1 (descriptive),pooled,6,0.5,0.5,0.5
+5-9,mixed at s1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,34,0.7797619047619048,0.48484848484848486,0.9655172413793104
+5-9,mixed at s1,tasktrove-curriculum_easy,12,1.0,1.0,1.0
+5-9,mixed at s1,pooled,46,0.8031914893617021,0.6106870229007634,0.9733392330383481
+5-9,p(1-p) at s1 (descriptive),TaskTrove:DCAgent__exp_rpt_curriculum-easy,34,0.8005952380952381,0.48484848484848486,0.996551724137931
+5-9,p(1-p) at s1 (descriptive),tasktrove-curriculum_easy,12,1.0,1.0,1.0
+5-9,p(1-p) at s1 (descriptive),pooled,46,0.8218085106382979,0.6127924156611673,1.0
+10-19,mixed at s1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,118,0.8128654970760234,0.6790688775510204,0.9153504700254248
+10-19,mixed at s1,tasktrove-curriculum_easy,57,0.8120629370629371,0.675297256097561,0.9361174242424242
+10-19,mixed at s1,pooled,175,0.8126783530370975,0.7081632427355354,0.8965281802698548
+10-19,p(1-p) at s1 (descriptive),TaskTrove:DCAgent__exp_rpt_curriculum-easy,118,0.8343965975544922,0.6954079179748822,0.9371226638436249
+10-19,p(1-p) at s1 (descriptive),tasktrove-curriculum_easy,57,0.8138111888111889,0.6765828444193115,0.9377736394040741
+10-19,p(1-p) at s1 (descriptive),pooled,175,0.8295964125560538,0.7175897997416574,0.9144095019404915
+20+,mixed at s1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,435,0.7786139916421606,0.716292484922081,0.8338244402094551
+20+,mixed at s1,tasktrove-curriculum_easy,138,0.8179824561403509,0.7180356491167624,0.9043492405448927
+20+,mixed at s1,pooled,573,0.7823827851644507,0.7261707602531232,0.8339422125715882
+20+,p(1-p) at s1 (descriptive),TaskTrove:DCAgent__exp_rpt_curriculum-easy,435,0.7957359541866584,0.7289991291057919,0.8530431839902317
+20+,p(1-p) at s1 (descriptive),tasktrove-curriculum_easy,138,0.84375,0.7408109282837495,0.9319444444444445
+20+,p(1-p) at s1 (descriptive),pooled,573,0.800332400279916,0.7414408299854279,0.8549774621398033
+5+,mixed at s1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,587,0.7854718262050238,0.7308739017833726,0.8337778940473755
+5+,mixed at s1,tasktrove-curriculum_easy,207,0.8241758241758241,0.7519248521794424,0.8917921594938553
+5+,mixed at s1,pooled,794,0.7901952019073163,0.7428118285318147,0.8343335831410716
+5+,p(1-p) at s1 (descriptive),TaskTrove:DCAgent__exp_rpt_curriculum-easy,587,0.8033880685675492,0.7464370567799711,0.855211478399502
+5+,p(1-p) at s1 (descriptive),tasktrove-curriculum_easy,207,0.8428724053724054,0.7685022742040286,0.9119384149535458
+5+,p(1-p) at s1 (descriptive),pooled,794,0.808206675607212,0.7580989288357269,0.8541299657628081

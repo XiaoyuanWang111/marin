@@ -1,0 +1,51 @@
+domain,forms,bucket,block,mean_weight,same_sign_folds,top_string,top_share,occurrences
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",4310,A,1.42383873462677,5,model:] now,0.9995696148052508,4647
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2031,A,1.3483896255493164,5,model:let,0.999986942101277,76582
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2878,A,1.2191779613494873,5,model:. [,1.0,18841
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",5531,A,1.1526110172271729,5,model:is,1.0,117650
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",1091,A,1.1274023056030273,5,model:. let,0.9998726412090595,47111
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",1852,A,1.1193420886993408,5,model:1 ),0.9999013514846602,10137
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",1661,A,1.1172447204589844,5,model:) `,1.0,29877
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",3299,A,1.1040282249450684,5,model:me check,1.0,10713
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",4836,A,1.0975797176361084,5,model:verify,0.9998684037373339,7599
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",1379,A,1.0699529647827148,5,model:c,0.999906402096593,21368
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",3871,A,1.0671992301940918,5,model:: [,0.9997977755308393,9890
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2127,A,1.0317190885543823,5,model:use,0.9996488147497805,11390
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",10152,B,1.0293878316879272,5,char4:'\n[re',1.0,19755
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",6722,B,1.0203001499176025,5,char4:'}\n[r',1.0,18991
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",4000,A,1.013306736946106,5,model:check,1.0,26792
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2923,A,0.9920295476913452,5,model:0 .,1.0,14785
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",5612,A,0.9903691411018372,5,model:now let,1.0,5172
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",1056,A,0.9867348670959473,5,model:good,1.0,1744
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2713,A,0.9734989404678345,5,model:me,1.0,73225
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",1026,A,0.9707409143447876,5,model:content,0.9991569481523114,7117
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",839,A,0.9449092745780945,5,model:now,0.9996735653195795,15317
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",46,A,0.9367666244506836,5,model:code,0.999931029726188,14499
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2847,A,0.9304466247558594,5,model:=,0.9999967391871446,306672
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2282,A,0.9292064905166626,5,env:0 .,0.9997703085521782,13061
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",5327,A,0.9234280586242676,5,"model:` ,",0.9994775339602926,21054
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",4198,A,-1.0552972555160522,5,model:think i,0.9968268359020852,2206
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",20231,B,-0.9904778599739075,5,char4:'e lo',0.9932509074410163,17632
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",5741,A,-0.8744884729385376,5,model:' {,0.9990662931839402,2142
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",3667,A,-0.8587360382080078,5,model:i think,1.0,7981
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",9100,B,-0.8336149454116821,5,char4:'   -',0.9980058116346647,17551
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",257,A,-0.8218342065811157,5,model:) and,0.996488988190233,3133
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",13623,B,-0.7601110339164734,5,char4:'nter',0.9998729728585342,23617
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",9169,B,-0.7399473190307617,5,char4:'thin',0.9987140830081589,22552
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",6974,B,-0.7322428822517395,5,char4:'ch m',0.9479571984435797,2056
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",8899,B,-0.7017497420310974,5,char4:'}\n[t',0.9995696653169807,51123
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",10767,B,-0.6962600946426392,5,char4:' cal',1.0,17408
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",5333,A,-0.6961132287979126,5,model:- d,0.9973730297723292,1142
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",3051,A,-0.6872733235359192,5,model:create the,1.0,849
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",18878,B,-0.6866987943649292,5,char4:'nd s',0.9972494412927626,5817
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",11970,B,-0.6826344728469849,5,char4:' try',1.0,10111
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",2777,A,-0.6821895837783813,5,model:pattern,1.0,3746
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",742,A,-0.6772843599319458,5,model:[ 0,1.0,10726
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",18442,B,-0.6746174693107605,5,char4:' I t',0.9995466223364062,6617
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",8699,B,-0.6687433123588562,5,char4:'ok a',0.9997003520862986,13349
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",10134,B,-0.6581268310546875,5,char4:'Wait',1.0,8922
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",10170,B,-0.6568306684494019,5,char4:'call',1.0,56348
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",10209,B,-0.6565052270889282,5,char4:'ook ',0.9986296900489396,15325
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",8240,B,-0.6534161567687988,5,char4:'n\\ni',0.9610310533793384,4927
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",364,A,-0.6528984308242798,5,model:files and,0.9701492537313433,201
+agentic,"pairwise,pairwise,pairwise,pairwise,pairwise",16780,B,-0.6386691927909851,5,char4:'y to',1.0,7395

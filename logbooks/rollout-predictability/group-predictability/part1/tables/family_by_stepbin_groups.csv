@@ -1,0 +1,12 @@
+family,1,2-5,6-10,11-20,21-30,31-40,41-50
+polaris-53k,845.0,222.0,283.0,434.0,335.0,324.0,281.0
+nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,896.0,226.0,283.0,411.0,316.0,320.0,257.0
+contrastive_solver,1029.0,215.0,254.0,357.0,302.0,300.0,232.0
+swe-rebench-v2-1-repaired,903.0,167.0,188.0,254.0,252.0,247.0,237.0
+TaskTrove:DCAgent__exp_rpt_curriculum-easy,382.0,104.0,130.0,262.0,260.0,258.0,258.0
+tasktrove-curriculum_easy,405.0,156.0,189.0,260.0,135.0,130.0,64.0
+nemotron-terminal-pivot,431.0,144.0,179.0,238.0,132.0,119.0,60.0
+multi_solver,311.0,60.0,83.0,136.0,102.0,92.0,80.0
+nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,28.0,9.0,15.0,,,,
+goedel-iter2,31.0,2.0,,,,,
+goedel-iter1,14.0,,,,,,

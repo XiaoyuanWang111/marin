@@ -1,0 +1,7 @@
+family,label,rollouts,share_extracted
+math_tir,fail,260,0.5192307692307693
+math_tir,pass,380,0.9394736842105263
+polaris-53k,fail,4154,0.9752046220510352
+polaris-53k,pass,17979,0.9864286111574615
+reasoning_gym,fail,2171,0.9180101335789959
+reasoning_gym,pass,20204,0.8681944169471392

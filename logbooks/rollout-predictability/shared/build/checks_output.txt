@@ -1,0 +1,202 @@
+## coverage
+conversation rows written: 125870 distinct rollouts: 125870 conversation_index values: {0: 125870}
+rollouts in more than one conversation row: 0
+graded attempts with no conversation row: 4463
+family                             stop_reason       
+contrastive_solver                 error                  96
+                                   length                 23
+                                   max_turns              43
+                                   stop                  506
+                                   total_turn_timeout     66
+multi_solver                       error                  19
+                                   length                  9
+                                   max_turns               7
+                                   stop                  187
+                                   total_turn_timeout     14
+polaris-53k                        stop                  850
+reasoning_gym                      stop                  829
+swe-rebench-v2-1-repaired          error                  91
+                                   length                 64
+                                   max_turns              52
+                                   stop                  508
+                                   total_turn_timeout    138
+tasktrove-dcagent-curriculum-easy  error                   6
+                                   max_turns              22
+                                   stop                  924
+                                   total_turn_timeout      9
+by run: {'mochi-loop-judge-control-805ebafc4e-in-a45fbd4e': 4463}
+rows not matching a graded attempt: 0
+
+## per family: build vs attempt tables (graded rows)
+                                   attempt_tables  build  missing
+family                                                           
+reasoning_gym                               24466  23637      829
+polaris-53k                                 22983  22133      850
+contrastive_solver                          21507  20773      734
+swe-rebench-v2-1-repaired                   17879  17026      853
+tasktrove-dcagent-curriculum-easy           13384  12423      961
+tasktrove-curriculum_easy                   10753  10753        0
+nemotron-terminal-pivot                     10380  10380        0
+multi_solver                                 6896   6660      236
+goedel                                       1445   1445        0
+math_tir                                      640    640        0
+
+by label:
+label                               fail  partial   pass
+family                                                  
+contrastive_solver                 15984        0   4789
+goedel                              1445        0      0
+math_tir                             260        0    380
+multi_solver                        4032        0   2628
+nemotron-terminal-pivot             1487        0   8893
+polaris-53k                         4154        0  17979
+reasoning_gym                       2171     1262  20204
+swe-rebench-v2-1-repaired           7730        0   9296
+tasktrove-curriculum_easy           2602        0   8151
+tasktrove-dcagent-curriculum-easy   2791        0   9632
+
+## model tokens by family and label (quantiles 0.1, 0.25, 0.5, 0.75, 0.9, max)
+                                            0.1  0.25    0.5   0.75    0.9     max      n
+family                            label                                                  
+contrastive_solver                fail      160  1084   6073  16336  32996   95051  15984
+                                  pass     1916  4195   9930  20737  33472   93764   4789
+goedel                            fail     4559  9166  12689  17191  23049   45735   1445
+math_tir                          fail      625  3863  16046  27770  33792   54578    260
+                                  pass     1606  2955   7513  16516  25816   57484    380
+multi_solver                      fail      164   824   4323  10593  25846  100094   4032
+                                  pass     2167  3265   5430  12598  25763   86047   2628
+nemotron-terminal-pivot           fail      128   221    354    540   1146   24576   1487
+                                  pass      147   208    295    399    529   24576   8893
+polaris-53k                       fail      790  1612   3322   7937  17683   39921   4154
+                                  pass     1130  2114   4218   8838  15284   41754  17979
+reasoning_gym                     fail      774  1960   5333  11717  18391   51951   2171
+                                  partial   242   493   2082   9430  17675   50972   1262
+                                  pass      287   577   1573   4585  10449   44245  20204
+swe-rebench-v2-1-repaired         fail     4343  7610  17400  28460  43695   82019   7730
+                                  pass     3582  6788  13707  24696  39114   83958   9296
+tasktrove-curriculum_easy         fail      900  1917   4104  12002  30208   55687   2602
+                                  pass      563   846   1671   3074   7196   55782   8151
+tasktrove-dcagent-curriculum-easy fail     1060  1992   3745   7831  20071   90770   2791
+                                  pass      594   902   1699   2970   5961   92480   9632
+
+## reasoning text
+                                   rollouts  share_with_reasoning  share_reasoning_complete  reasoning_token_share  model_tokens  history_token_share  masked  unclosed_reasoning  exact_continuation_false  exact_continuation_checked
+family                                                                                                                                                                                                                                 
+contrastive_solver                    20773                0.9997                       1.0                 0.4733     264268948                  0.0    1614                 324                         0                       13481
+goedel                                 1445                0.9986                       1.0                 0.8135      19423685                  0.0       0                   0                         0                           0
+math_tir                                640                1.0000                       1.0                 0.8338       8530880                  0.0       0                 102                         0                         358
+multi_solver                           6660                0.9998                       1.0                 0.4635      65095265                  0.0     593                 109                         0                        4317
+nemotron-terminal-pivot               10380                0.2532                       1.0                 0.1046       4421838                  0.0       4                  42                         0                           0
+polaris-53k                           22133                1.0000                       1.0                 0.9549     141270119                  0.0       1                   0                         0                           0
+reasoning_gym                         23637                1.0000                       1.0                 0.9933      99361222                  0.0       2                   0                         0                           0
+swe-rebench-v2-1-repaired             17026                0.9961                       1.0                 0.6611     323576374                  0.0    1726                 967                         0                       17016
+tasktrove-curriculum_easy             10753                1.0000                       1.0                 0.1568      56432326                  0.0     842                 229                         0                       10680
+tasktrove-dcagent-curriculum-easy     12423                1.0000                       1.0                 0.1570      54766186                  0.0     894                 120                         0                       12386
+rollouts whose stored model tokens differ from the records' response tokens: 4167 all masked: True sum of differences: -225781 of 1037372624
+
+## final-answer markers (single-answer families)
+family                             answer_marker
+contrastive_solver                 n/a              20773
+goedel                             n/a               1445
+math_tir                           boxed              514
+                                   none               124
+                                   visible_start        2
+multi_solver                       n/a               6660
+nemotron-terminal-pivot            n/a              10380
+polaris-53k                        boxed            22080
+                                   visible_start       53
+reasoning_gym                      boxed               11
+                                   visible_start    23626
+swe-rebench-v2-1-repaired          n/a              17026
+tasktrove-curriculum_easy          n/a              10753
+tasktrove-dcagent-curriculum-easy  n/a              12423
+
+## usable pairs: prefix of the shorter attempt has >= 64 model tokens; length = tokens before the final answer (single-answer families) or all model tokens (others)
+                                                         pairs  f0.1  f0.25  f0.5  f0.75  f0.9  tasks_pairs  tasks_f0.1  tasks_f0.25  tasks_f0.5  tasks_f0.75  tasks_f0.9
+family                            stratum                                                                                                                                
+contrastive_solver                failure_completed       6465  6416   6451  6452   6458  6458          377         375          376         376          376         376
+                                  failure_not_completed   5709  5341   5451  5564   5616  5622          345         335          337         341          343         343
+math_tir                          failure_completed        274   225    274   274    274   274           24          23           24          24           24          24
+                                  failure_not_completed     58    58     58    58     58    58           14          14           14          14           14          14
+multi_solver                      failure_completed        965   944    947   952    952   952           77          74           74          75           75          75
+                                  failure_not_completed   2471  2322   2344  2381   2411  2430          103         102          102         102          103         103
+nemotron-terminal-pivot           failure_completed       5398   337   3130  4718   5223  5387          308          54          230         294          307         308
+                                  failure_not_completed     91     6     66    84     89    91           17           4           15          16           16          17
+polaris-53k                       failure_completed       3969  3676   3959  3969   3969  3969          324         317          324         324          324         324
+                                  failure_not_completed     84    84     84    84     84    84           19          19           19          19           19          19
+reasoning_gym                     failure_completed       5448  4923   5286  5407   5433  5436          407         373          397         407          407         407
+                                  failure_not_completed      8     8      8     8      8     8            1           1            1           1            1           1
+swe-rebench-v2-1-repaired         failure_completed       2684  2630   2681  2681   2681  2681          275         268          274         274          274         274
+                                  failure_not_completed   9747  9566   9680  9728   9735  9738          550         548          549         550          550         550
+tasktrove-curriculum_easy         failure_completed       2050  1992   2043  2043   2050  2050          105          99          104         104          105         105
+                                  failure_not_completed    796   782    796   796    796   796           78          78           78          78           78          78
+tasktrove-dcagent-curriculum-easy failure_completed       2384  2323   2382  2384   2384  2384          126         120          125         126          126         126
+                                  failure_not_completed    472   457    465   472    472   472           50          49           50          50           50          50
+
+## the same with length = all model tokens
+                                                         pairs  f0.1  f0.25  f0.5  f0.75  f0.9  tasks_pairs  tasks_f0.1  tasks_f0.25  tasks_f0.5  tasks_f0.75  tasks_f0.9
+family                            stratum                                                                                                                                
+contrastive_solver                failure_completed       6465  6416   6451  6452   6458  6458          377         375          376         376          376         376
+                                  failure_not_completed   5709  5341   5451  5564   5616  5622          345         335          337         341          343         343
+math_tir                          failure_completed        274   225    274   274    274   274           24          23           24          24           24          24
+                                  failure_not_completed     58    58     58    58     58    58           14          14           14          14           14          14
+multi_solver                      failure_completed        965   944    947   952    952   952           77          74           74          75           75          75
+                                  failure_not_completed   2471  2322   2344  2381   2411  2430          103         102          102         102          103         103
+nemotron-terminal-pivot           failure_completed       5398   337   3130  4718   5223  5387          308          54          230         294          307         308
+                                  failure_not_completed     91     6     66    84     89    91           17           4           15          16           16          17
+polaris-53k                       failure_completed       3969  3683   3961  3969   3969  3969          324         317          324         324          324         324
+                                  failure_not_completed     84    84     84    84     84    84           19          19           19          19           19          19
+reasoning_gym                     failure_completed       5448  4925   5293  5410   5434  5439          407         373          398         407          407         407
+                                  failure_not_completed      8     8      8     8      8     8            1           1            1           1            1           1
+swe-rebench-v2-1-repaired         failure_completed       2684  2630   2681  2681   2681  2681          275         268          274         274          274         274
+                                  failure_not_completed   9747  9566   9680  9728   9735  9738          550         548          549         550          550         550
+tasktrove-curriculum_easy         failure_completed       2050  1992   2043  2043   2050  2050          105          99          104         104          105         105
+                                  failure_not_completed    796   782    796   796    796   796           78          78           78          78           78          78
+tasktrove-dcagent-curriculum-easy failure_completed       2384  2323   2382  2384   2384  2384          126         120          125         126          126         126
+                                  failure_not_completed    472   457    465   472    472   472           50          49           50          50           50          50
+
+## scored submission failures (reward 0.0, label none), kept apart
+rows: 4839 distinct: 4839 attempt rows: 4841 missing: 2
+                                                         n  median_tokens  share_with_reasoning  answer_found
+family                            stop_reason                                                                
+contrastive_solver                error                  1        12401.0                 1.000             0
+                                  length               662        24576.0                 1.000             0
+                                  max_turns              2        17045.5                 1.000             0
+                                  stop                  17         4279.0                 1.000             0
+                                  tool_calls            35         5834.0                 1.000             0
+goedel                            length               100        24576.0                 1.000             0
+                                  stop                  38         1087.5                 1.000             0
+math_tir                          error                 13         8248.0                 1.000             0
+                                  length                45        24576.0                 1.000             0
+                                  total_turn_timeout   104        27813.5                 1.000             0
+multi_solver                      length               150        24576.0                 1.000             0
+                                  tool_calls            11         4444.0                 1.000             0
+polaris-53k                       length              1885        24576.0                 1.000             0
+reasoning_gym                     length              1722        24576.0                 1.000             0
+                                  stop                  34         2284.5                 0.971             0
+swe-rebench-v2-1-repaired         tool_calls            15        12894.0                 0.867             0
+tasktrove-dcagent-curriculum-easy max_turns              3        33089.0                 1.000             0
+                                  stop                   2         5990.0                 1.000             0
+
+## usable pairs with the submission failures counted as failures (length before the final answer)
+                                                         pairs  f0.1  f0.25  f0.5  f0.75  f0.9  tasks_pairs  tasks_f0.1  tasks_f0.25  tasks_f0.5  tasks_f0.75  tasks_f0.9
+family                            stratum                                                                                                                                
+contrastive_solver                failure_completed       6465  6416   6451  6452   6458  6458          377         375          376         376          376         376
+                                  failure_not_completed   5776  5407   5517  5630   5682  5688          347         337          339         343          345         345
+math_tir                          failure_completed        274   225    274   274    274   274           24          23           24          24           24          24
+                                  failure_not_completed    191   191    191   191    191   191           32          32           32          32           32          32
+multi_solver                      failure_completed        965   944    947   952    952   952           77          74           74          75           75          75
+                                  failure_not_completed   2515  2366   2388  2425   2455  2474          104         103          103         103          104         104
+nemotron-terminal-pivot           failure_completed       5398   337   3130  4718   5223  5387          308          54          230         294          307         308
+                                  failure_not_completed     91     6     66    84     89    91           17           4           15          16           16          17
+polaris-53k                       failure_completed       3969  3676   3959  3969   3969  3969          324         317          324         324          324         324
+                                  failure_not_completed   2569  2566   2569  2569   2569  2569          173         173          173         173          173         173
+reasoning_gym                     failure_completed       5615  5061   5440  5566   5592  5596          426         390          415         425          425         425
+                                  failure_not_completed   2788  2732   2777  2783   2785  2786          197         197          197         197          197         197
+swe-rebench-v2-1-repaired         failure_completed       2684  2630   2681  2681   2681  2681          275         268          274         274          274         274
+                                  failure_not_completed   9797  9616   9730  9778   9785  9788          551         549          550         551          551         551
+tasktrove-curriculum_easy         failure_completed       2050  1992   2043  2043   2050  2050          105          99          104         104          105         105
+                                  failure_not_completed    796   782    796   796    796   796           78          78           78          78           78          78
+tasktrove-dcagent-curriculum-easy failure_completed       2389  2328   2387  2389   2389  2389          126         120          125         126          126         126
+                                  failure_not_completed    479   464    472   479    479   479           51          50           51          51           51          51
+checks exit 0

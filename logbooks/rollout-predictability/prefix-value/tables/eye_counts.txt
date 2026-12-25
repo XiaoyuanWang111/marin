@@ -1,0 +1,21 @@
+polaris-53k
+  right: tasks 9, groups 10, failing rollouts 13, passing rollouts 11
+  wrong: tasks 11, groups 12, failing rollouts 15, passing rollouts 12
+  top 5%: 198 pairs on 101 tasks (of 324), three most frequent tasks hold 0.111
+  bottom 5%: 198 pairs on 97 tasks (of 324), three most frequent tasks hold 0.182
+  CONFIDENTLY RIGHT: 15 pairs, {'pass_more_doubt': 3, 'pass_more_reasoning': 0, 'pass_less_rep4': 5, 'pass_not_stop': 0}
+  CONFIDENTLY WRONG: 15 pairs, {'pass_more_doubt': 10, 'pass_more_reasoning': 0, 'pass_less_rep4': 3, 'pass_not_stop': 0}
+reasoning_gym
+  right: tasks 9, groups 10, failing rollouts 12, passing rollouts 12
+  wrong: tasks 8, groups 11, failing rollouts 11, passing rollouts 15
+  top 5%: 270 pairs on 101 tasks (of 407), three most frequent tasks hold 0.156
+  bottom 5%: 270 pairs on 125 tasks (of 407), three most frequent tasks hold 0.152
+  CONFIDENTLY RIGHT: 15 pairs, {'pass_more_doubt': 2, 'pass_more_reasoning': 0, 'pass_less_rep4': 14, 'pass_not_stop': 0}
+  CONFIDENTLY WRONG: 15 pairs, {'pass_more_doubt': 12, 'pass_more_reasoning': 0, 'pass_less_rep4': 5, 'pass_not_stop': 0}
+contrastive_solver
+  right: tasks 8, groups 10, failing rollouts 10, passing rollouts 15
+  wrong: tasks 8, groups 11, failing rollouts 14, passing rollouts 12
+  top 5%: 322 pairs on 133 tasks (of 376), three most frequent tasks hold 0.118
+  bottom 5%: 322 pairs on 123 tasks (of 376), three most frequent tasks hold 0.165
+  CONFIDENTLY RIGHT: 15 pairs, {'pass_more_doubt': 13, 'pass_more_reasoning': 12, 'pass_less_rep4': 15, 'pass_not_stop': 0}
+  CONFIDENTLY WRONG: 15 pairs, {'pass_more_doubt': 2, 'pass_more_reasoning': 0, 'pass_less_rep4': 2, 'pass_not_stop': 9}

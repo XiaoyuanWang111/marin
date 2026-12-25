@@ -1,0 +1,45 @@
+rows 46410
+share of rollouts where each cut is found:
+               visible_start_token  last_boxed_token  first_boxed_token  first_phrase_token  last_phrase_token
+family                                                                                                        
+math_tir                    0.8062            0.8031             0.8156              0.7609             0.7609
+polaris-53k                 1.0000            0.9976             0.9989              0.9521             0.9521
+reasoning_gym               1.0000            0.0005             0.0005              0.7869             0.7869
+
+visible_start_token as a share of all model tokens (quantiles 0.1, 0.5, 0.9):
+                 0.1    0.5    0.9
+family                            
+math_tir       0.729  0.939  0.988
+polaris-53k    0.764  0.946  0.994
+reasoning_gym  0.962  0.995  1.000
+
+last_boxed_token as a share of all model tokens (quantiles 0.1, 0.5, 0.9):
+                 0.1    0.5    0.9
+family                            
+math_tir       0.980  0.997  1.000
+polaris-53k    0.987  0.998  0.999
+reasoning_gym  0.986  0.990  0.997
+
+first_boxed_token as a share of all model tokens (quantiles 0.1, 0.5, 0.9):
+                 0.1    0.5    0.9
+family                            
+math_tir       0.702  0.945  0.998
+polaris-53k    0.690  0.964  0.999
+reasoning_gym  0.019  0.042  0.630
+
+first_phrase_token as a share of all model tokens (quantiles 0.1, 0.5, 0.9):
+                 0.1    0.5    0.9
+family                            
+math_tir       0.491  0.851  0.972
+polaris-53k    0.278  0.787  0.974
+reasoning_gym  0.047  0.747  0.988
+
+last_phrase_token as a share of all model tokens (quantiles 0.1, 0.5, 0.9):
+                 0.1    0.5    0.9
+family                            
+math_tir       0.703  0.934  0.984
+polaris-53k    0.731  0.932  0.991
+reasoning_gym  0.640  0.960  0.998
+
+first phrases: {'final answer': 15713, 'the answer is': 13345, '': 6250, 'answer is': 3634, 'answer:': 3572, 'answer should be': 3293, 'answer would be': 558, 'answer =': 45}
+last phrases: {'final answer': 22567, 'the answer is': 10510, '': 6250, 'answer:': 3722, 'answer is': 2260, 'answer should be': 1000, 'answer would be': 84, 'answer =': 17}

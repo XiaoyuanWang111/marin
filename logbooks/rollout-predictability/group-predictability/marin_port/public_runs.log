@@ -1,0 +1,10 @@
+start 2026-12-25T10:01:57Z rule=task-grade
+INFO:__main__:read 1532280 training attempt rows from 42 inputs
+INFO:__main__:wrote REPORT_PUBLIC_105_MARIN/REPORT.md
+exit=0 wall=14.9s peak_rss=2065MiB
+end 2026-12-25T10:02:11Z
+start 2026-12-25T10:02:11Z rule=reward
+INFO:__main__:read 1532280 training attempt rows from 42 inputs
+INFO:__main__:wrote REPORT_PUBLIC_105_MARIN_REWARD/REPORT.md
+exit=0 wall=15.9s peak_rss=2047MiB
+end 2026-12-25T10:02:27Z

@@ -1,0 +1,196 @@
+split,k,predictor,family,groups,auc_rest_mixed,pearson,spearman
+S1,1,1 screening attempts,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.551 [0.503, 0.592]",0.8746823658248479,0.7991178729088921
+S1,1,1 screening attempts,contrastive_solver,2689,"0.712 [0.690, 0.732]",0.6328664530917169,0.6194383653993484
+S1,1,1 screening attempts,goedel-iter1,7,n/a,,
+S1,1,1 screening attempts,goedel-iter2,33,n/a,,
+S1,1,1 screening attempts,multi_solver,864,"0.651 [0.604, 0.694]",0.7729975535859005,0.767559430043775
+S1,1,1 screening attempts,nemotron-terminal-pivot,1303,"0.616 [0.587, 0.642]",0.5407118077311472,0.4741535424439303
+S1,1,1 screening attempts,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.493 [0.318, 0.672]",0.6011197787387972,0.5690984067610075
+S1,1,1 screening attempts,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.555 [0.523, 0.587]",0.657812831412109,0.5305030188194294
+S1,1,1 screening attempts,polaris-53k,2724,"0.560 [0.528, 0.592]",0.8686069652581305,0.7818782620697665
+S1,1,1 screening attempts,swe-rebench-v2-1-repaired,2248,"0.491 [0.466, 0.518]",0.6893726557517921,0.679475430438547
+S1,1,1 screening attempts,tasktrove-curriculum_easy,1339,"0.537 [0.495, 0.576]",0.8812327318009355,0.8081936659227638
+S1,1,1 screening attempts,pooled,15622,"0.591 [0.579, 0.604]",0.733536055536791,0.6722242592106471
+S1,1,1 screening attempts,"pooled, five forecast families",11977,"0.542 [0.528, 0.557]",,
+S1,1,prompt F1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.621 [0.561, 0.679]",0.30435222414204977,0.30302040075136455
+S1,1,prompt F1,contrastive_solver,2689,"0.544 [0.504, 0.580]",0.12468395329005948,0.1176470292801937
+S1,1,prompt F1,goedel-iter1,14,n/a,,
+S1,1,prompt F1,goedel-iter2,33,n/a,,
+S1,1,prompt F1,multi_solver,864,"0.507 [0.436, 0.577]",0.07688050439869604,0.029689514435008536
+S1,1,prompt F1,nemotron-terminal-pivot,1303,"0.644 [0.602, 0.684]",0.2950562057425103,0.30191559633051185
+S1,1,prompt F1,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.441 [0.262, 0.621]",0.06168286111165152,0.12574399130098282
+S1,1,prompt F1,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.581 [0.542, 0.621]",0.05662838953205696,0.11188830970514228
+S1,1,prompt F1,polaris-53k,2724,"0.526 [0.476, 0.573]",0.053750194995628935,0.05071632725860926
+S1,1,prompt F1,swe-rebench-v2-1-repaired,2248,"0.534 [0.499, 0.568]",-0.06296060097019875,-0.045274322584031926
+S1,1,prompt F1,tasktrove-curriculum_easy,1339,"0.698 [0.646, 0.747]",0.27011798070337406,0.34975592003795725
+S1,1,prompt F1,pooled,15629,"0.563 [0.545, 0.579]",0.11633542634963015,0.1316222731883556
+S1,1,prompt F1,"pooled, five forecast families",11977,"0.573 [0.553, 0.592]",,
+S1,1,prompt F2-lin,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.561 [0.497, 0.630]",0.2503949219400617,0.21964677394144247
+S1,1,prompt F2-lin,contrastive_solver,2689,"0.596 [0.558, 0.635]",0.207072287390234,0.21861254548412534
+S1,1,prompt F2-lin,goedel-iter1,14,n/a,,
+S1,1,prompt F2-lin,goedel-iter2,33,n/a,,
+S1,1,prompt F2-lin,multi_solver,864,"0.553 [0.478, 0.624]",0.21194285172153596,0.2115170298413315
+S1,1,prompt F2-lin,nemotron-terminal-pivot,1303,"0.644 [0.602, 0.684]",0.2950562057425103,0.30191559633051185
+S1,1,prompt F2-lin,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.350 [0.161, 0.574]",-0.28832276322992567,-0.2708886922052383
+S1,1,prompt F2-lin,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.761 [0.727, 0.792]",0.65300586996989,0.4432853604747576
+S1,1,prompt F2-lin,polaris-53k,2724,"0.549 [0.504, 0.595]",0.2112096932755176,0.1908512357997338
+S1,1,prompt F2-lin,swe-rebench-v2-1-repaired,2248,"0.525 [0.493, 0.557]",0.18475278294035158,0.1849069331182112
+S1,1,prompt F2-lin,tasktrove-curriculum_easy,1339,"0.640 [0.581, 0.695]",0.20154840799408463,0.23441629991206228
+S1,1,prompt F2-lin,pooled,15629,"0.607 [0.590, 0.624]",0.29220127958850434,0.25436390975416745
+S1,1,prompt F2-lin,"pooled, five forecast families",11977,"0.614 [0.595, 0.632]",,
+S1,1,prompt kNN,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.426 [0.357, 0.495]",0.11690921985184755,0.09745315656746716
+S1,1,prompt kNN,contrastive_solver,2689,"0.581 [0.542, 0.620]",0.20449154104384074,0.1971592388511127
+S1,1,prompt kNN,goedel-iter1,14,n/a,,
+S1,1,prompt kNN,goedel-iter2,33,n/a,,
+S1,1,prompt kNN,multi_solver,864,"0.598 [0.521, 0.672]",0.1497113230168709,0.15521336459143728
+S1,1,prompt kNN,nemotron-terminal-pivot,1303,"0.500 [0.500, 0.500]",,
+S1,1,prompt kNN,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.633 [0.418, 0.785]",-0.018881993953508456,-0.17258909847922818
+S1,1,prompt kNN,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.812 [0.785, 0.837]",0.6990532799448124,0.5206870114740774
+S1,1,prompt kNN,polaris-53k,2724,"0.503 [0.458, 0.546]",0.17221020382286858,0.16167390782215352
+S1,1,prompt kNN,swe-rebench-v2-1-repaired,2248,"0.487 [0.452, 0.523]",0.15172173383081877,0.14163801579384225
+S1,1,prompt kNN,tasktrove-curriculum_easy,1339,"0.544 [0.473, 0.611]",0.08154443939696375,0.10678404134315879
+S1,1,prompt kNN,pooled,15629,"0.578 [0.561, 0.595]",0.2584004341478302,0.2196137691428237
+S1,1,prompt kNN,"pooled, five forecast families",11977,"0.576 [0.557, 0.595]",,
+S1,1,prompt step-aware,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.550 [0.483, 0.613]",0.2499453739684167,0.21883474733385838
+S1,1,prompt step-aware,contrastive_solver,2689,"0.833 [0.806, 0.860]",0.5413247499396289,0.6006891108556296
+S1,1,prompt step-aware,goedel-iter1,14,n/a,,
+S1,1,prompt step-aware,goedel-iter2,33,n/a,,
+S1,1,prompt step-aware,multi_solver,864,"0.847 [0.806, 0.883]",0.6620433041693061,0.6684943199585924
+S1,1,prompt step-aware,nemotron-terminal-pivot,1303,"0.659 [0.617, 0.698]",0.2946463022709099,0.30361960215511524
+S1,1,prompt step-aware,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.497 [0.279, 0.697]",-0.286188605309292,-0.2765848751329146
+S1,1,prompt step-aware,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.780 [0.739, 0.814]",0.6506794985673657,0.43684197396073976
+S1,1,prompt step-aware,polaris-53k,2724,"0.527 [0.485, 0.567]",0.21146270531280173,0.1920249171118199
+S1,1,prompt step-aware,swe-rebench-v2-1-repaired,2248,"0.516 [0.482, 0.552]",0.31759396249010224,0.3031143091141334
+S1,1,prompt step-aware,tasktrove-curriculum_easy,1339,"0.665 [0.607, 0.717]",0.20723031941556858,0.23532367096164505
+S1,1,prompt step-aware,pooled,15629,"0.680 [0.663, 0.695]",0.3940590063267153,0.3618918531449668
+S1,1,prompt step-aware,"pooled, five forecast families",11977,"0.614 [0.594, 0.632]",,
+S1,2,2 screening attempts,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.631 [0.578, 0.679]",0.9219694285304304,0.8386180019459419
+S1,2,2 screening attempts,contrastive_solver,2689,"0.802 [0.781, 0.820]",0.7392477921324206,0.7418173528300531
+S1,2,2 screening attempts,goedel-iter1,7,n/a,,
+S1,2,2 screening attempts,goedel-iter2,33,n/a,,
+S1,2,2 screening attempts,multi_solver,864,"0.783 [0.746, 0.819]",0.8499428541976074,0.8571057711861223
+S1,2,2 screening attempts,nemotron-terminal-pivot,1303,"0.675 [0.642, 0.705]",0.6654100861218399,0.5684344342362659
+S1,2,2 screening attempts,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.517 [0.329, 0.716]",0.6211421304229259,0.6292589535952448
+S1,2,2 screening attempts,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.625 [0.589, 0.657]",0.7327624765096186,0.5637938029124435
+S1,2,2 screening attempts,polaris-53k,2724,"0.619 [0.584, 0.653]",0.9093924096331062,0.8125270980130734
+S1,2,2 screening attempts,swe-rebench-v2-1-repaired,2248,"0.619 [0.595, 0.644]",0.7802981612576069,0.7693345660489974
+S1,2,2 screening attempts,tasktrove-curriculum_easy,1339,"0.624 [0.578, 0.669]",0.9201222455589817,0.8430517562319322
+S1,2,2 screening attempts,pooled,15622,"0.680 [0.667, 0.693]",0.8082946048565401,0.7376911558099308
+S1,2,2 screening attempts,"pooled, five forecast families",11977,"0.627 [0.612, 0.641]",,
+S1,2,prompt F1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.621 [0.561, 0.680]",0.30206884387796257,0.3006010988068947
+S1,2,prompt F1,contrastive_solver,2689,"0.543 [0.503, 0.578]",0.12068033430731098,0.11461311465985408
+S1,2,prompt F1,goedel-iter1,14,n/a,,
+S1,2,prompt F1,goedel-iter2,33,n/a,,
+S1,2,prompt F1,multi_solver,864,"0.510 [0.438, 0.581]",0.07156440848612525,0.028493949497969587
+S1,2,prompt F1,nemotron-terminal-pivot,1303,"0.637 [0.594, 0.677]",0.2879477380629592,0.28784537600142046
+S1,2,prompt F1,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.445 [0.262, 0.626]",0.02713890127567808,0.10629249965134255
+S1,2,prompt F1,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.578 [0.537, 0.618]",0.05285236333101071,0.10144411668843849
+S1,2,prompt F1,polaris-53k,2724,"0.535 [0.485, 0.583]",0.05417877690589793,0.05149694113146941
+S1,2,prompt F1,swe-rebench-v2-1-repaired,2248,"0.528 [0.493, 0.561]",-0.05774264978536219,-0.04421455765802758
+S1,2,prompt F1,tasktrove-curriculum_easy,1339,"0.696 [0.643, 0.746]",0.26983364603254967,0.3427375931000241
+S1,2,prompt F1,pooled,15629,"0.561 [0.542, 0.578]",0.11454446650599129,0.12740460026451716
+S1,2,prompt F1,"pooled, five forecast families",11977,"0.571 [0.551, 0.590]",,
+S1,2,prompt F2-lin,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.557 [0.489, 0.630]",0.24937744582465235,0.21875909270318247
+S1,2,prompt F2-lin,contrastive_solver,2689,"0.588 [0.549, 0.628]",0.19786620666787977,0.20730298442332515
+S1,2,prompt F2-lin,goedel-iter1,14,n/a,,
+S1,2,prompt F2-lin,goedel-iter2,33,n/a,,
+S1,2,prompt F2-lin,multi_solver,864,"0.554 [0.482, 0.623]",0.21083271518757035,0.2113037191252469
+S1,2,prompt F2-lin,nemotron-terminal-pivot,1303,"0.637 [0.594, 0.677]",0.2879477380629592,0.28784537600142046
+S1,2,prompt F2-lin,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.370 [0.179, 0.577]",-0.295247352811042,-0.2775950357091927
+S1,2,prompt F2-lin,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.759 [0.723, 0.790]",0.6415992831622429,0.42497895725772317
+S1,2,prompt F2-lin,polaris-53k,2724,"0.551 [0.505, 0.599]",0.2112124914743789,0.1918098019362709
+S1,2,prompt F2-lin,swe-rebench-v2-1-repaired,2248,"0.520 [0.487, 0.553]",0.18703148072102393,0.18568597926216607
+S1,2,prompt F2-lin,tasktrove-curriculum_easy,1339,"0.638 [0.577, 0.697]",0.20015990468832628,0.22732801804003527
+S1,2,prompt F2-lin,pooled,15629,"0.602 [0.584, 0.619]",0.2880523166023028,0.247595395588827
+S1,2,prompt F2-lin,"pooled, five forecast families",11977,"0.609 [0.590, 0.627]",,
+S1,2,prompt kNN,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.417 [0.347, 0.487]",0.11547293345436838,0.09684763340868932
+S1,2,prompt kNN,contrastive_solver,2689,"0.581 [0.542, 0.619]",0.19758114753370645,0.19140676448699082
+S1,2,prompt kNN,goedel-iter1,14,n/a,,
+S1,2,prompt kNN,goedel-iter2,33,n/a,,
+S1,2,prompt kNN,multi_solver,864,"0.594 [0.515, 0.668]",0.14440967408176583,0.1529632881741245
+S1,2,prompt kNN,nemotron-terminal-pivot,1303,"0.500 [0.500, 0.500]",,
+S1,2,prompt kNN,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.709 [0.489, 0.857]",-0.016427177086118107,-0.1794211024899123
+S1,2,prompt kNN,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.809 [0.781, 0.835]",0.6869238637581856,0.5022075436664396
+S1,2,prompt kNN,polaris-53k,2724,"0.506 [0.459, 0.551]",0.17133999273234923,0.15914991338643672
+S1,2,prompt kNN,swe-rebench-v2-1-repaired,2248,"0.484 [0.450, 0.520]",0.15289023435043975,0.14274771853305449
+S1,2,prompt kNN,tasktrove-curriculum_easy,1339,"0.539 [0.468, 0.606]",0.08170506887369172,0.10290750388031678
+S1,2,prompt kNN,pooled,15629,"0.574 [0.557, 0.591]",0.2543444774702255,0.21412477089098703
+S1,2,prompt kNN,"pooled, five forecast families",11977,"0.571 [0.551, 0.589]",,
+S1,2,prompt step-aware,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.540 [0.473, 0.605]",0.24892591395069003,0.21780398768093695
+S1,2,prompt step-aware,contrastive_solver,2689,"0.821 [0.794, 0.848]",0.5299306376987968,0.5828974856203837
+S1,2,prompt step-aware,goedel-iter1,14,n/a,,
+S1,2,prompt step-aware,goedel-iter2,33,n/a,,
+S1,2,prompt step-aware,multi_solver,864,"0.846 [0.806, 0.880]",0.6566264039701316,0.6640294140983144
+S1,2,prompt step-aware,nemotron-terminal-pivot,1303,"0.650 [0.607, 0.688]",0.2876225111053252,0.28906516391204906
+S1,2,prompt step-aware,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.575 [0.343, 0.766]",-0.25984078342415623,-0.24417182594887446
+S1,2,prompt step-aware,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.777 [0.735, 0.812]",0.6394862722714559,0.41802646832902424
+S1,2,prompt step-aware,polaris-53k,2724,"0.532 [0.489, 0.571]",0.21144740939380505,0.19416981841709482
+S1,2,prompt step-aware,swe-rebench-v2-1-repaired,2248,"0.511 [0.477, 0.548]",0.31887824450880503,0.30032615750251784
+S1,2,prompt step-aware,tasktrove-curriculum_easy,1339,"0.662 [0.602, 0.718]",0.2060362152292079,0.22897873341353056
+S1,2,prompt step-aware,pooled,15629,"0.674 [0.657, 0.690]",0.38931872746301405,0.35351197125172334
+S1,2,prompt step-aware,"pooled, five forecast families",11977,"0.608 [0.588, 0.627]",,
+S1,3,3 screening attempts,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.694 [0.638, 0.741]",0.933296711845933,0.853449513743487
+S1,3,3 screening attempts,contrastive_solver,2689,"0.835 [0.813, 0.853]",0.7674305218957415,0.784295605861803
+S1,3,3 screening attempts,goedel-iter1,7,n/a,,
+S1,3,3 screening attempts,goedel-iter2,33,n/a,,
+S1,3,3 screening attempts,multi_solver,864,"0.850 [0.814, 0.882]",0.8769278029602284,0.8865473152901386
+S1,3,3 screening attempts,nemotron-terminal-pivot,1303,"0.711 [0.675, 0.742]",0.6913171789383526,0.5825883700424188
+S1,3,3 screening attempts,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.594 [0.374, 0.812]",0.6744096847041724,0.6837960547696079
+S1,3,3 screening attempts,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.682 [0.647, 0.715]",0.7653736972246634,0.5992519103720068
+S1,3,3 screening attempts,polaris-53k,2724,"0.688 [0.649, 0.723]",0.9343107282376305,0.8328852867413894
+S1,3,3 screening attempts,swe-rebench-v2-1-repaired,2248,"0.686 [0.662, 0.708]",0.8170722172174616,0.805402146778992
+S1,3,3 screening attempts,tasktrove-curriculum_easy,1339,"0.702 [0.647, 0.747]",0.9298101463737543,0.8590399178568329
+S1,3,3 screening attempts,pooled,15622,"0.735 [0.722, 0.747]",0.8343645580856103,0.7658949251423998
+S1,3,3 screening attempts,"pooled, five forecast families",11977,"0.689 [0.673, 0.704]",,
+S1,3,prompt F1,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.624 [0.561, 0.684]",0.30174131578765095,0.30031328357324727
+S1,3,prompt F1,contrastive_solver,2689,"0.542 [0.503, 0.576]",0.11368417374372689,0.10839277170449518
+S1,3,prompt F1,goedel-iter1,14,n/a,,
+S1,3,prompt F1,goedel-iter2,33,n/a,,
+S1,3,prompt F1,multi_solver,864,"0.520 [0.450, 0.589]",0.0674905339338714,0.02735994274262732
+S1,3,prompt F1,nemotron-terminal-pivot,1303,"0.644 [0.600, 0.684]",0.2865631418941442,0.2870287473739504
+S1,3,prompt F1,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.455 [0.236, 0.669]",0.06344516095662497,0.13712033496157702
+S1,3,prompt F1,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.567 [0.524, 0.608]",0.0466429141866796,0.08498952288729655
+S1,3,prompt F1,polaris-53k,2724,"0.534 [0.477, 0.587]",0.052648526130934244,0.05079810945921823
+S1,3,prompt F1,swe-rebench-v2-1-repaired,2248,"0.531 [0.496, 0.563]",-0.05594719393758264,-0.043433615154623594
+S1,3,prompt F1,tasktrove-curriculum_easy,1339,"0.689 [0.635, 0.741]",0.2662922554404615,0.3291317628971094
+S1,3,prompt F1,pooled,15629,"0.560 [0.541, 0.577]",0.11168950717891206,0.12223292075726223
+S1,3,prompt F1,"pooled, five forecast families",11977,"0.569 [0.549, 0.589]",,
+S1,3,prompt F2-lin,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.564 [0.496, 0.637]",0.2504201489214514,0.22499744055186224
+S1,3,prompt F2-lin,contrastive_solver,2689,"0.591 [0.551, 0.631]",0.18869901213246923,0.2030885091701675
+S1,3,prompt F2-lin,goedel-iter1,14,n/a,,
+S1,3,prompt F2-lin,goedel-iter2,33,n/a,,
+S1,3,prompt F2-lin,multi_solver,864,"0.547 [0.473, 0.616]",0.2037415264991514,0.20027594457837286
+S1,3,prompt F2-lin,nemotron-terminal-pivot,1303,"0.644 [0.600, 0.684]",0.2865631418941443,0.2870287473739504
+S1,3,prompt F2-lin,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.377 [0.167, 0.594]",-0.26427255183361864,-0.25119933843794784
+S1,3,prompt F2-lin,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.752 [0.715, 0.785]",0.6362064892392654,0.4119843760982282
+S1,3,prompt F2-lin,polaris-53k,2724,"0.540 [0.489, 0.592]",0.20968909566358165,0.18729742120475987
+S1,3,prompt F2-lin,swe-rebench-v2-1-repaired,2248,"0.513 [0.482, 0.545]",0.1841813799458441,0.18275511979430334
+S1,3,prompt F2-lin,tasktrove-curriculum_easy,1339,"0.636 [0.574, 0.697]",0.19702233660713764,0.21528636241673987
+S1,3,prompt F2-lin,pooled,15629,"0.598 [0.580, 0.615]",0.2842907185727288,0.24243300442574983
+S1,3,prompt F2-lin,"pooled, five forecast families",11977,"0.603 [0.583, 0.622]",,
+S1,3,prompt kNN,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.416 [0.345, 0.489]",0.11792904411761493,0.10480174030666865
+S1,3,prompt kNN,contrastive_solver,2689,"0.582 [0.543, 0.622]",0.19047466651708353,0.19044433099291874
+S1,3,prompt kNN,goedel-iter1,14,n/a,,
+S1,3,prompt kNN,goedel-iter2,33,n/a,,
+S1,3,prompt kNN,multi_solver,864,"0.583 [0.505, 0.659]",0.13792295079711353,0.14651961651606651
+S1,3,prompt kNN,nemotron-terminal-pivot,1303,"0.500 [0.500, 0.500]",,
+S1,3,prompt kNN,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.746 [0.541, 0.895]",0.02128414587775619,-0.0680078089130377
+S1,3,prompt kNN,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.804 [0.775, 0.832]",0.67630122339085,0.4878603297398505
+S1,3,prompt kNN,polaris-53k,2724,"0.510 [0.460, 0.557]",0.17014322705596785,0.15882929482296765
+S1,3,prompt kNN,swe-rebench-v2-1-repaired,2248,"0.487 [0.453, 0.522]",0.14621951599899327,0.13715811520716517
+S1,3,prompt kNN,tasktrove-curriculum_easy,1339,"0.541 [0.468, 0.607]",0.08140799711042053,0.09956460543283797
+S1,3,prompt kNN,pooled,15629,"0.574 [0.556, 0.590]",0.24966040617392757,0.21075945934347684
+S1,3,prompt kNN,"pooled, five forecast families",11977,"0.570 [0.550, 0.588]",,
+S1,3,prompt step-aware,TaskTrove:DCAgent__exp_rpt_curriculum-easy,1654,"0.546 [0.478, 0.612]",0.2499793793817669,0.22384801342059685
+S1,3,prompt step-aware,contrastive_solver,2689,"0.811 [0.783, 0.838]",0.5167151192684791,0.5645584400256205
+S1,3,prompt step-aware,goedel-iter1,14,n/a,,
+S1,3,prompt step-aware,goedel-iter2,33,n/a,,
+S1,3,prompt step-aware,multi_solver,864,"0.842 [0.801, 0.876]",0.6493190843248364,0.6527985707965536
+S1,3,prompt step-aware,nemotron-terminal-pivot,1303,"0.656 [0.614, 0.697]",0.2867082506785945,0.28828677264262365
+S1,3,prompt step-aware,nemotron_ultra_rlvr1_ultra_sft_step3200_math_tir,52,"0.664 [0.399, 0.877]",-0.2089740799459798,-0.19321117034222696
+S1,3,prompt step-aware,nemotron_ultra_rlvr1_ultra_sft_step3200_reasoning_gym,2709,"0.774 [0.729, 0.811]",0.6339072728601373,0.40538155305879214
+S1,3,prompt step-aware,polaris-53k,2724,"0.530 [0.485, 0.574]",0.20976714090603857,0.18957196592356423
+S1,3,prompt step-aware,swe-rebench-v2-1-repaired,2248,"0.506 [0.475, 0.542]",0.3125344874084467,0.2944692575824408
+S1,3,prompt step-aware,tasktrove-curriculum_easy,1339,"0.666 [0.605, 0.722]",0.2026752185207204,0.2167928818793528
+S1,3,prompt step-aware,pooled,15629,"0.671 [0.653, 0.687]",0.38437035527170155,0.34557669944706476
+S1,3,prompt step-aware,"pooled, five forecast families",11977,"0.606 [0.585, 0.625]",,

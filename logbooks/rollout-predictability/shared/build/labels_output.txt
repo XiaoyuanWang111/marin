@@ -1,0 +1,187 @@
+attempt rows 1532280 runs 33
+dup (attempt_id, rollout_id): 0 dup rollout_id: 0
+
+## grade sources by outcome status and arm
+arm        outcome_status      grade_sources        
+control    graded              task_grading              66898
+           infra_error         output_capture                1
+                               task_grading                968
+           invalid_task        task_grading                 20
+           submission_failure  output_capture                5
+                               task_grading               2468
+           unavailable                                  793217
+                               output_capture               87
+                               task_grading               3198
+treatment  graded              task_grading              63435
+           infra_error         output_capture                1
+                               task_grading                890
+           invalid_task        task_grading                 11
+           submission_failure  output_capture                2
+                               submission_validation        62
+                               task_grading               2304
+           unavailable                                  595647
+                               output_capture               59
+                               task_grading               3007
+
+n_task_grades among graded rows: {1: 130333}
+
+## graded rows: 130333 runs 32 tasks 6396 groups 18366
+task grade bounds: Counter({(0.0, 1.0): 130333})
+label by arm:
+ arm      control  treatment     All
+label                              
+fail       22501      21487   43988
+partial      691        612    1303
+pass       43706      41336   85042
+All        66898      63435  130333
+verdict vs label:
+ label          fail  partial   pass
+task_verdict                       
+fail           8044        0      0
+not_reported  35944     1303  75207
+pass              0        0   9835
+
+## outcome.reward against the task grade, by arm
+arm          control  treatment     All
+reward_kind                            
+equal          66898      63435  130333
+All            66898      63435  130333
+
+## families (graded rows), every family listed
+                                    rows  tasks  groups  pass_   fail  partial  none
+family                                                                              
+reasoning_gym                      24466   1416    3634  20911   2252     1303     0
+polaris-53k                        22983   1377    3319  18669   4314        0     0
+contrastive_solver                 21507    804    2923   5039  16468        0     0
+swe-rebench-v2-1-repaired          17879    894    2331   9835   8044        0     0
+tasktrove-dcagent-curriculum-easy  13384    393    1841  10393   2991        0     0
+tasktrove-curriculum_easy          10753    423    1413   8151   2602        0     0
+nemotron-terminal-pivot            10380    623    1308   8893   1487        0     0
+multi_solver                        6896    258     931   2771   4125        0     0
+goedel                              1445    114     512      0   1445        0     0
+math_tir                             640     94     154    380    260        0     0
+
+subtypes: family              subtype              
+contrastive_solver  data-processing          2181
+                    data-querying             148
+                    data-science             1153
+                    debugging                1363
+                    file-operations          1375
+                    games                     270
+                    machine-learning          225
+                    mathematics               653
+                    model-training            335
+                    optimization              118
+                    personal-assistant        701
+                    scientific-computing     1897
+                    security                  959
+                    software-engineering     7941
+                    system-administration    2188
+goedel              iter1                     540
+                    iter2                     905
+multi_solver        data-processing           542
+                    data-science              678
+                    debugging                 678
+                    file-operations           260
+                    games                     124
+                    machine-learning           20
+                    mathematics               293
+                    model-training             24
+                    personal-assistant        194
+                    scientific-computing      664
+                    security                  377
+                    software-engineering     2555
+                    system-administration     487
+
+all attempt rows by family (any status): {'math_tir': 1244848, 'swe-rebench-v2-1-repaired': 149386, 'reasoning_gym': 32963, 'polaris-53k': 29301, 'contrastive_solver': 23887, 'tasktrove-dcagent-curriculum-easy': 16344, 'tasktrove-curriculum_easy': 12237, 'nemotron-terminal-pivot': 10464, 'multi_solver': 7592, 'goedel': 5258}
+
+## generation cap (sampling_json max_tokens) by run, graded rows
+                                                        max_tokens temperature   rows  steps
+run                                                                                         
+mochi-combined-105-115-control-11950f1e28-in-ed211320     [126976]       [0.7]   1314      1
+mochi-combined-105-115-control-2dc74edf23-in-ed211320     [126976]       [0.7]   3293      1
+mochi-combined-105-115-control-727726a3c2-in-7a524bcb     [126976]       [0.7]   1035      1
+mochi-combined-105-115-control-83bab529fd-in-2369bb88     [126976]       [0.7]   1571      1
+mochi-combined-105-115-treatment-2dc74edf23-in-ed211320   [126976]       [0.7]   2700      1
+mochi-combined-105-115-treatment-727726a3c2-in-ac22e985   [126976]       [0.7]   1084      1
+mochi-combined-105-115-treatment-83bab529fd-in-e45ee758   [126976]       [0.7]   1525      1
+mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5    [24576]       [0.7]   4448      9
+mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e           [126976]       [0.7]   1650      1
+mochi-loop-judge-control-48dc8573c3-in-a45fbd4e           [126976]       [0.7]    170      1
+mochi-loop-judge-control-656b0b52c7-in-a45fbd4e           [126976]       [0.7]   1193      1
+mochi-loop-judge-control-71cc237625-in-a45fbd4e           [126976]       [0.7]   1037      1
+mochi-loop-judge-control-805ebafc4e-in-a45fbd4e           [126976]       [0.7]  26602     50
+mochi-loop-judge-control-a130deb5c6-in-4225cbff            [24576]       [0.7]   1256      1
+mochi-loop-judge-control-a7c6509b9a-in-f0e2e612            [24576]       [0.7]  21862     45
+mochi-loop-judge-control-a80ee8779f-in-a45fbd4e           [126976]       [0.7]    590      1
+mochi-loop-judge-control-b17a77d436-in-a45fbd4e           [126976]       [0.7]    947      1
+mochi-loop-judge-control-b7a207393b-in-a45fbd4e           [126976]       [0.7]   1482      1
+mochi-loop-judge-control-b8b7b2190b-in-8a40ab89            [24576]       [0.7]   1482      1
+mochi-loop-judge-control-c3a8497cee-in-4225cbff            [24576]       [0.7]   1414      1
+mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e         [126976]       [0.7]   1694      1
+mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e         [126976]       [0.7]    167      1
+mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e         [126976]       [0.7]   1039      1
+mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612          [24576]       [0.7]  10774     21
+mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e         [126976]       [0.7]  26353     50
+mochi-loop-judge-treatment-a130deb5c6-in-4225cbff          [24576]       [0.7]   1295      1
+mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612          [24576]       [0.7]   5748     10
+mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e         [126976]       [0.7]    536      1
+mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e         [126976]       [0.7]   1510      1
+mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89          [24576]       [0.7]   1422      1
+mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e         [126976]       [0.7]   1637      1
+mochi-loop-judge-treatment-c3a8497cee-in-4225cbff          [24576]       [0.7]   1503      1
+
+## stop reasons by label
+label                fail  partial   pass     All
+stop_reason                                      
+error                3836        0    397    4233
+length               1498        1    467    1966
+max_turns            3128        0   1511    4639
+stop                31012     1302  80839  113153
+tool_calls              3        0    297     300
+total_turn_timeout   4511        0   1531    6042
+All                 43988     1303  85042  130333
+
+## mixed groups with the task-grade label (pass and fail in the same group)
+                                   mixed_groups  tasks  pairs_failure_completed  pairs_failure_not_completed
+family                                                                                                      
+ALL                                        5176   2552                    31994                        21059
+swe-rebench-v2-1-repaired                  1258    613                     2960                        10679
+contrastive_solver                         1156    446                     7247                         6159
+reasoning_gym                               728    411                     5881                            8
+nemotron-terminal-pivot                     523    314                     5398                           91
+polaris-53k                                 522    339                     4305                           84
+multi_solver                                334    126                     1132                         2647
+tasktrove-dcagent-curriculum-easy           330    136                     2747                          537
+tasktrove-curriculum_easy                   275    129                     2050                          796
+math_tir                                     50     38                      274                           58
+by arm: {'groups': {'control': 2576, 'treatment': 2600}, 'tasks': {'control': 1969, 'treatment': 1867}}
+by policy step: {Interval(0, 1, closed='right'): 1940, Interval(1, 5, closed='right'): 458, Interval(5, 10, closed='right'): 516, Interval(10, 20, closed='right'): 680, Interval(20, 30, closed='right'): 585, Interval(30, 40, closed='right'): 520, Interval(40, 50, closed='right'): 477}
+
+## the same with outcome.reward (rule: >= 0.999 success, <= 0.001 failure)
+                                   mixed_groups  tasks  pairs_failure_completed  pairs_failure_not_completed
+family                                                                                                      
+ALL                                        5177   2553                    32000                        21059
+swe-rebench-v2-1-repaired                  1258    613                     2960                        10679
+contrastive_solver                         1156    446                     7247                         6159
+reasoning_gym                               729    412                     5887                            8
+nemotron-terminal-pivot                     523    314                     5398                           91
+polaris-53k                                 522    339                     4305                           84
+multi_solver                                334    126                     1132                         2647
+tasktrove-dcagent-curriculum-easy           330    136                     2747                          537
+tasktrove-curriculum_easy                   275    129                     2050                          796
+math_tir                                     50     38                      274                           58
+
+## difference, task grade minus reward
+                                   mixed_groups  tasks  pairs_failure_completed  pairs_failure_not_completed
+family                                                                                                      
+ALL                                          -1     -1                       -6                            0
+swe-rebench-v2-1-repaired                     0      0                        0                            0
+contrastive_solver                            0      0                        0                            0
+reasoning_gym                                -1     -1                       -6                            0
+nemotron-terminal-pivot                       0      0                        0                            0
+polaris-53k                                   0      0                        0                            0
+multi_solver                                  0      0                        0                            0
+tasktrove-dcagent-curriculum-easy             0      0                        0                            0
+tasktrove-curriculum_easy                     0      0                        0                            0
+math_tir                                      0      0                        0                            0

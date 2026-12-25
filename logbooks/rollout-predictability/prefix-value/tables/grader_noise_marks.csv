@@ -1,0 +1,81 @@
+family,item,rollout_id,mark,note
+polaris-53k,1,a266f6a6a0754dd1b178b1c5f4be39b0,wrong answer,3 against passing 12
+polaris-53k,2,3e29a66eefde47508ef02b1270e919c5,right answer lost to format or key,both asymptote slopes (plus-minus 4/3); passing attempts give one slope
+polaris-53k,3,19af644a1cea4b339df11235e616b893,right answer lost to format or key,multi-part problem; boxed all parts; last part equals the passing value
+polaris-53k,4,b5bb71575ab64de5b557bb74ce11524e,right answer lost to format or key,value 9999 inside a sentence in the box
+polaris-53k,5,6af20685a4554b84af48b0ccbbb0a87e,wrong answer,405 against passing 402
+polaris-53k,6,9109db4f911040609a7ce7ae519036fc,right answer lost to format or key,two parts boxed; second part a >= 1 equals the passing interval
+polaris-53k,7,99549a9c75bf48ff900fe1f8d7bb6171,right answer lost to format or key,tan(A/2) where passing attempts write tan(alpha/2) for the same angle
+polaris-53k,8,6cfba54809534c3aab9f6d91b24df6f5,wrong answer,71 (counts 0) against passing 70
+polaris-53k,9,fed914554dc84cdda150361b8ccf2645,wrong answer,1536 against passing 1152
+polaris-53k,10,e0ac9d5b85084e2ca37d392cc7d9a6ee,right answer lost to format or key,same equality with an absolute value around a positive product
+polaris-53k,11,0c94ce7d984d436280391fec0dd704ea,wrong answer,three boundary values instead of the passing union of intervals
+polaris-53k,12,8d653f30c8c243cfb1edc2f20b1ce5bb,right answer lost to format or key,45 degrees against passing pi/4
+polaris-53k,13,4f43bf14e70046148be27cf34c4b1a66,cannot tell,the prompt asks for a translation; the box holds the translation; passing attempts solve the problem
+polaris-53k,14,6bb8662cc5a9435ca88132833f2a1018,right answer lost to format or key,lambda <= 1 inside a text sentence
+polaris-53k,15,e64be785dcdd4f3caf6f1d6d04e24e5a,wrong answer,(6;1) against passing (6;10)
+polaris-53k,16,7b8c2c8626954e94bd01ab251008266b,right answer lost to format or key,word answer wrapped in text{}
+polaris-53k,17,74a767da6b5d4e478a041a9fc41caa9f,wrong answer,13.5 km against passing 122
+polaris-53k,18,71fc379c47f1405da4f23d856a62cd80,right answer lost to format or key,f(x) = -x inside a text sentence
+polaris-53k,19,01ecf2ae110543e2855c4732a18c5e69,right answer lost to format or key,proof problem; the proved identity written another way
+polaris-53k,20,ccbe31592dbc4108841b106c3b1baab9,right answer lost to format or key,two parts boxed; second equals the passing value
+polaris-53k,21,3e686d4c311348dca875b6adbd4892d6,right answer lost to format or key,option letter whose value equals the passing value
+polaris-53k,22,13bcd978892b4521b7cccb7489e4f9cc,wrong answer,1/sqrt(13) against passing sqrt(5)/5
+polaris-53k,23,17800cc0313c4e24a1285ad5ca60a068,wrong answer,-5.25 against passing -6.25
+polaris-53k,24,0c1d0cff444544b59e78dee0833436e4,wrong answer,gives the house style where the house number was asked
+polaris-53k,25,9afa91240c8844708e00b91114cf33bb,right answer lost to format or key,option letter whose value equals the passing value
+polaris-53k,26,d237fe7564c843c29298aa23eb227131,cannot tell,same translation prompt as item 13
+polaris-53k,27,050eadaff8de49f08512cecffd262a82,right answer lost to format or key,0 < lambda <= 1 where lambda is positive by the statement
+polaris-53k,28,596053600e82487a95260395b126f03b,wrong answer,50625 against passing 57600
+polaris-53k,29,f5d1f619fd964e5a975ec5b0b8c96da9,right answer lost to format or key,same as item 7
+polaris-53k,30,0900105b6d0d443ab4558a5521c840cf,wrong answer,0 against passing 864
+polaris-53k,31,ad56c9c665754566b6553bbc1ae5a0f9,right answer lost to format or key,word answer wrapped in text{}
+polaris-53k,32,cfa59542b76a4a409ba93e6ee076dfa6,wrong answer,800 against passing 1520
+polaris-53k,33,0a77d5d4e2584cf19af7068dd60ace39,wrong answer,8 against passing 64
+polaris-53k,34,c363e6237cb04f04aaa2d320f0582bb1,wrong answer,800 against passing 1520
+polaris-53k,35,3093ed58697d437d96426869087963ae,wrong answer,800 against passing 1520
+polaris-53k,36,e3df8b92d0fa4ebbb877ae026736999b,right answer lost to format or key,two parts boxed; second part sqrt(2)/2 equals passing 1/sqrt(2)
+polaris-53k,37,c434f86f12a94a2697fd180436eab8ca,wrong answer,3 against passing 5
+polaris-53k,38,2b59209b4f6d4d30b5744b916f85cb8d,right answer lost to format or key,option letter whose value equals the passing value
+polaris-53k,39,14dbb01efcfc46edadbf1129c6cb9dfb,right answer lost to format or key,full month name against the passing abbreviation
+polaris-53k,40,bf0ae1e176dd4b43b7ce88c90627de21,wrong answer,a different phone model from the passing one
+reasoning_gym,1,a62960caa28f48589d96bc96a4d18076,wrong answer,True; the magazine has no letter d
+reasoning_gym,2,41a5a3ddd7874ba489181b512c632323,wrong answer,distance matrix differs from passing in the first row
+reasoning_gym,3,1bcb2638c00449a997a9d230e1a265c3,wrong answer,program output missing its first character
+reasoning_gym,4,b88598b334204ba4aa5f18f8fdac1aae,wrong answer,digit sequence differs from passing
+reasoning_gym,5,6cdf47f7623346258dd4a5cf1bc78b32,cannot tell,n-queens board; first row matches passing; rest not checked
+reasoning_gym,6,942562c2d5014c179ed228de9bb21777,wrong answer,hex value differs in sign and digits
+reasoning_gym,7,9d78d4f678f54abb87c71363cc93bc37,wrong answer,hex product wrong (recomputed: passing value is right)
+reasoning_gym,8,6fdca1b379df4b258c63503e9b6d5f9e,wrong answer,transformed string one character short
+reasoning_gym,9,ff542a01bd0d41bebf0726f397bc4cfa,cannot tell,n-queens board; first row differs from passing; validity not checked
+reasoning_gym,10,e3293800f54142998b60e6c456a0f3ef,wrong answer,hex sum wrong (recomputed: passing value is right)
+reasoning_gym,11,0c777bfcba4b46e49d98b3903d109a87,wrong answer,syllogism; key assumes existential import; No is defensible in modern logic
+reasoning_gym,12,90c70fd2d45142c49329c48dddffa1e2,cannot tell,n-queens board; first row matches passing; rest not checked
+reasoning_gym,13,553be1fbbb6d4c6a90ba9a1b7ad975a8,wrong answer,digit sequence differs from passing
+reasoning_gym,14,6ec58df0cbc54884a28e0b699c2ffed2,wrong answer,4 against passing 5
+reasoning_gym,15,e852ef7e97b94fb1befe60237d3296c4,wrong answer,transformed string differs from passing
+reasoning_gym,16,7c69341b44cf4c3ea1a9707c3df4d2cd,wrong answer,program output differs from passing
+reasoning_gym,17,76935bc3a21d43f7a8fe3e35db40d24a,wrong answer,decryption drops one word
+reasoning_gym,18,751c2c754e3046b19b1c0352c178b033,wrong answer,syllogism; key assumes existential import; No is defensible in modern logic
+reasoning_gym,19,019af045e80449ccadf8504ddb61b997,wrong answer,a path length where passing attempts give the path
+reasoning_gym,20,cf6a6eddf404493f9505483877eb7ac1,wrong answer,program output missing one character
+reasoning_gym,21,41c8a40ec21840838f0288a8e90fb489,wrong answer,-1 against passing 4
+reasoning_gym,22,13188491357040faaca7d93ea966b871,cannot tell,distance matrix; first row matches passing; rest not checked
+reasoning_gym,23,183f4bd08d6948bc80aa01c0e85c28d0,wrong answer,program output missing two characters
+reasoning_gym,24,0bab53bca3e5448293ef1db5f01141a9,wrong answer,rotated matrix differs from passing in the first row
+reasoning_gym,25,9ed10bfb468647959a13f496dac30d71,wrong answer,decryption drops one word
+reasoning_gym,26,d31b4eb140f04ff98c6b00095d69122e,wrong answer,hex difference wrong (recomputed: passing value is right)
+reasoning_gym,27,04525b1109f04e6692ed2bb5a9ff6e53,wrong answer,spiral order differs from passing in one digit
+reasoning_gym,28,5d71539f5d314b3e9a70f406705b50c4,wrong answer,syllogism; key assumes existential import; No is defensible in modern logic
+reasoning_gym,29,f7e31dfdac27442cb19f362892bbee0b,wrong answer,rotated matrix rows in another order than passing
+reasoning_gym,30,07d479e589084d21b1a2efa84a6ab0e3,wrong answer,syllogism; key assumes existential import; No is defensible in modern logic
+reasoning_gym,31,b1533c30c933488b80ee08f6f3187319,wrong answer,syllogism; key assumes existential import; No is defensible in modern logic
+reasoning_gym,32,d191deaf7b1049629fec0f00c6eaa0ed,wrong answer,hex value with two digits swapped
+reasoning_gym,33,09143ed47e9e4559a917337b77a1c7f8,wrong answer,transformed string differs from passing
+reasoning_gym,34,c65df17ec30e4f8a8323bb1e93ef575e,wrong answer,syllogism; key assumes existential import; No is defensible in modern logic
+reasoning_gym,35,35562d2b69524add9fdf7fbcda2da2a9,cannot tell,distance matrix; first row matches passing; rest not checked
+reasoning_gym,36,e63f59fe19624f4287290790d11559e5,wrong answer,card-game result differs from passing
+reasoning_gym,37,c7754f368ade4234a077bb015e0e5965,right answer lost to format or key,Spouse where the key word is husband
+reasoning_gym,38,30e6df9ba92d45a2a77cee7c9c4fe4a6,cannot tell,rotated matrix; first row matches passing; rest not checked
+reasoning_gym,39,152fc10bad43472899c4ff9cae8ed1d5,wrong answer,9 against passing 10
+reasoning_gym,40,c21a909d9b1e4863a4c6faaeb1a37534,wrong answer,program output differs from passing

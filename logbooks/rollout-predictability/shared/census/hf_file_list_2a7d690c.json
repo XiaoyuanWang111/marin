@@ -1,0 +1,4447 @@
+{
+"repo": "open-athena/mochi-rl-105-loop-judge-rollouts-redacted",
+"commit": "2a7d690c8284d96e26424026a074e5279154951b",
+"lastModified": "2026-12-16T01:29:05.000Z",
+"files": [
+{
+"path": ".gitattributes",
+"size": 2504,
+"sha256": null
+},
+{
+"path": "README.md",
+"size": 918,
+"sha256": null
+},
+{
+"path": "bandwidth-probe/probe5-512MB.bin",
+"size": 536870912,
+"sha256": "d040ead702f9f46b458b146aeede1df814a7635e76a1d746a4d349fb43c68dc3"
+},
+{
+"path": "bandwidth-probe/probe5-64MB.bin",
+"size": 67108864,
+"sha256": "140ea2230b2f2503b82dff3527d4ecc826c63a24a7c96d6073c81ecea0b842a3"
+},
+{
+"path": "mochi-combined-105-115-control-0cd7d8954e-in-21ec238e/2026.12.09.2/attempts/shard-0000.parquet",
+"size": 16403,
+"sha256": "77553b1254787722fa9535b2ca952fdb79d5ee19607b029e15c74b596399958c"
+},
+{
+"path": "mochi-combined-105-115-control-0cd7d8954e-in-21ec238e/2026.12.09.2/manifest.json",
+"size": 1579,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-0cd7d8954e-in-21ec238e/2026.12.09.2/provenance/run_inputs.json",
+"size": 360,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/attempts/shard-0000.parquet",
+"size": 13541,
+"sha256": "27849b0909160a652860c62e890f390291505e221e6b85d75df406800c8099e9"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/manifest.json",
+"size": 57130,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/provenance/resolved-launch.yaml",
+"size": 27162,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/provenance/run_inputs.json",
+"size": 360,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_attempts/shard-0000.parquet",
+"size": 69080757,
+"sha256": "8d007b9a3b79bf90781d2b2b2833d19b80f7214accf3699ff4add0a3e288c8d0"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0000.parquet",
+"size": 88977473,
+"sha256": "717c43005cf74eeb68a9d6ce183427346e3bc92c2d674018ccd669a3080fc5ad"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0001.parquet",
+"size": 82132108,
+"sha256": "3c2ba5e387fa55918854691fb4e4ad5f4a78ac7522c01f8d3392ec8209777e61"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0002.parquet",
+"size": 86832635,
+"sha256": "6f251b0ab83caf51ea33e1c631dd691c930555ce39bf195586e742cbbefc3fec"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0003.parquet",
+"size": 89779841,
+"sha256": "60da935c981b059624957629a1928d784709338ba517b952c54cc8eb4f168ca7"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0004.parquet",
+"size": 91057378,
+"sha256": "451b0b042b0f43d3bba40c8a96f162c11dffa56971819be9451b9bf277f915c0"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0005.parquet",
+"size": 92450960,
+"sha256": "ede4ff3162abbe6764240c1dc6ad7231c216cfb319b433a6baf26ae0721c89f7"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0006.parquet",
+"size": 79876544,
+"sha256": "065f04f914485321b3b9be0dc1e7a0dfc899a1a61abdea9af2dc33d1b3884b6a"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0007.parquet",
+"size": 81951330,
+"sha256": "6fac671e99fe3db6a0e97c8c49f1f8dd3ebdd7cce2969fa6557231b033c4c234"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0008.parquet",
+"size": 82577856,
+"sha256": "256114c77e1fe8fba4e4d6c9ee511d021b56f52d6b32669111249c499374f901"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0009.parquet",
+"size": 93810255,
+"sha256": "0f0e8b7a8aafd1e0dca6636ae8663a46a3a091ba6b031da824a45ff9b1847a61"
+},
+{
+"path": "mochi-combined-105-115-control-11950f1e28-in-ed211320/2026.12.09.4/rollout_conversations/shard-0010.parquet",
+"size": 15946607,
+"sha256": "264406dad1be496f084953d1a953f4a3c9fcad330f2ac6aa47417074bd5c67f9"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/attempts/shard-0000.parquet",
+"size": 15747,
+"sha256": "371c4398c62740581e77ae886cc78a9f0a627d4d390d3431c37d3c88cb9e38a6"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/manifest.json",
+"size": 36073,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/provenance/resolved-launch.yaml",
+"size": 27162,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/provenance/run_inputs.json",
+"size": 360,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0000.parquet",
+"size": 73759095,
+"sha256": "b12d7bc197085bf595b2fcbc94a505abc7525bdf761b9589042d01bdc716182d"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0001.parquet",
+"size": 73821722,
+"sha256": "7da526246abe382e36d08529fca92aa2e66ed1145fd106e95001c4267436e83e"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0002.parquet",
+"size": 73612127,
+"sha256": "a57c9dd8c8f45b3fefa04f5549f2d9328a2bb9db0cdd2da079993a47dc572c91"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0003.parquet",
+"size": 73741234,
+"sha256": "9ff3210e3cf55c9d3747e530c6e51123de9dfde311f9acc3598edce7c0c7cac1"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0004.parquet",
+"size": 12650844,
+"sha256": "5210ab5377f8f7e2657c8384ed6b11334c307e5039c91fee8f5ffdc9e1a603f6"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0000.parquet",
+"size": 89974890,
+"sha256": "5992dbe9d8d3a5f8632e93e4d0a54bd39d05309356325cc336208ae66e8fdbcd"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0001.parquet",
+"size": 98802429,
+"sha256": "f46f65a02de69a2ced55860b34cfaa8b51c7d44d7ffb58d91e4c0e1c74e634fa"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0002.parquet",
+"size": 85281247,
+"sha256": "fa52ba4a23bc26df9029cc87d44519b8b2daf725c4c0d9fef7181f651faa9953"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0003.parquet",
+"size": 88626991,
+"sha256": "8dfe0073799295d0f5506916dbf25a11400c7a4a57ffbc761034e8c63216b3ba"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0004.parquet",
+"size": 98261954,
+"sha256": "94f36f35e36f245a363444d3b64e125bb484b30e447fe5ecb1390f90a4deb012"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0005.parquet",
+"size": 84200148,
+"sha256": "1abb5c1b611c00d82a6f3de138139f9a2d469c484dbcb0eda8f72eab1a45b10e"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0006.parquet",
+"size": 92084077,
+"sha256": "449154f79e6cb60c5a05f761c6b1168cbf0616201ee0742e3f777ae56ba0e30e"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0007.parquet",
+"size": 83527953,
+"sha256": "c9270ea43a8bc4503f55907424eb76c5a5ddde271d3776dd17f26ee9eeb95959"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0008.parquet",
+"size": 95362784,
+"sha256": "f7d8d184fc1d2dd48a8f811b18e0e2ef424b83b3596cbcd6734f132bb155ca57"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0009.parquet",
+"size": 96780948,
+"sha256": "d9caf3c46a36f8c42139e34c3725ac92bc1d2064db1a74c36e373870796d21fe"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0010.parquet",
+"size": 91398937,
+"sha256": "7f61d3f5e9d47b0564dd7015f7076ef331e5b7e868e67f8884e3a0409aa10764"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0011.parquet",
+"size": 89852289,
+"sha256": "7dc2cce0414dd8479e7e6f3890214ed08f3e38ce6b6dd9726c27808f6214da94"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0012.parquet",
+"size": 89370775,
+"sha256": "4e775771af119edf1e9f51441c05876301995eb5aff1b6b42f8f6e4d1d436943"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0013.parquet",
+"size": 82857733,
+"sha256": "2dfbddaecc89d57ad09f726f3db590776bd638396c86409bcafb2a6a7e798363"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0014.parquet",
+"size": 90700113,
+"sha256": "3e9e7e36162451ec1a40915cdb03c4f6b5f45bc9cdc0f8e8fee97aa89a624960"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0015.parquet",
+"size": 79368615,
+"sha256": "258b4d0223f3e5af7e3bcfab07e1ef53fd917a21b2b6e90459e313f344467c67"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0016.parquet",
+"size": 89947025,
+"sha256": "11648e1dbace90a52ce3a2c960a4053c8b3ad8ea963eb73f99b33942bb5721aa"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0017.parquet",
+"size": 85020403,
+"sha256": "e8e8fb4168f47f77f72c3f55770518d09867379b079fbbe4902a4fa8bcf6a0d0"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0018.parquet",
+"size": 100022404,
+"sha256": "6337387eaa92f4c151a74df8b57726c5dc5d0bb3f9a231d4b09ee24710feda29"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0019.parquet",
+"size": 90081259,
+"sha256": "237f7f2ef36be98a75d7f5d1ef69d3739d74180a0a284ca2c0eed9cd5049372b"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0020.parquet",
+"size": 88482659,
+"sha256": "b94310476086bc0f6a73132b58830ea9ce1ed24ce37db91fdeae33ceba5842b4"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0021.parquet",
+"size": 88351663,
+"sha256": "750a9e272c29b7748d637e7efde7ba21527f3c6a455c51f0f7eabab68663448c"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0022.parquet",
+"size": 91596444,
+"sha256": "dc609d49a80cd78df954566b4ee20f4bd64f3d105dcb05e9d4f34c57c91d53d1"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0023.parquet",
+"size": 77271618,
+"sha256": "857d50ae01990233847fc0f0fd43d03290001c11986900216422e1e17f67bff4"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0024.parquet",
+"size": 88961496,
+"sha256": "e2bd06d0f4a5cfcf3c9f490217d2ddf4f5678a97ad7939486ec5416eba9203c9"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0025.parquet",
+"size": 93784727,
+"sha256": "09152c3ddf4c4701469cd543fc4f5a5b30c1541103f9c9f6019fd3ec45c272b7"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0026.parquet",
+"size": 88845078,
+"sha256": "41d3f8063025a52ab0385347464e28a014e23df2200c75d853a39944ba06f44d"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0027.parquet",
+"size": 89857773,
+"sha256": "7eb87095f0b9ea61ae4f23b5a35591cc7b5ef05e3f01eee48b51ab8c048321c3"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0028.parquet",
+"size": 91273680,
+"sha256": "2eeea4c21b5dfea4d0c07550d271913c9f767896f3980cafec16f7558d47e380"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0029.parquet",
+"size": 92979429,
+"sha256": "98f638b5b260172b6ceaefd374c151d0f3c303ba43d8f9f99ab04f48b9071bad"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0030.parquet",
+"size": 82798596,
+"sha256": "92d7cb10655c3196dbd3a1722eed425ce9d43391c4ad7e7c0544e7f527e685ff"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0031.parquet",
+"size": 95519084,
+"sha256": "76fdbf3edceb150480bf93f19afe2e68863870e94314ca87226c39635a5db843"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0032.parquet",
+"size": 83015836,
+"sha256": "5605e04ca6078961e370642627419205402a716af36f4d4d0772cb22f0fae7f6"
+},
+{
+"path": "mochi-combined-105-115-control-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0033.parquet",
+"size": 44510752,
+"sha256": "f554d09be888f74108ddc9927fb355ad9607525a5e4fe0b218dfe39fdb19b845"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/attempts/shard-0000.parquet",
+"size": 14001,
+"sha256": "fd08302eddc30acf1d79971f9f3ad9d15cb8144247b860ec86a7bec72bc50df8"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/manifest.json",
+"size": 66070,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27074,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/provenance/run_inputs.json",
+"size": 360,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 72300136,
+"sha256": "9b8c19696be98caba111775dd84c08f187f9cfd89b6fb9dc70d59961e1b05b31"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_attempts/shard-0001.parquet",
+"size": 14044336,
+"sha256": "4a8bc641dcc166f25789f5137f23b7d7157da2dd3b64ff2abe4d8f8ddb58905f"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 77614909,
+"sha256": "1807bd3a514cad5cc390443ddc4ac677ac3b1ce660898110d16e69ac2627a0b8"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 73974981,
+"sha256": "9c8e5e1e52017de7e87df1029787b07d571b99e24bc7de1e23700cf5a737f50a"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 81391922,
+"sha256": "a67bf515580b0cda640e407214ea1eb80d9f0a28c15de444d23338958eacf40d"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 66854134,
+"sha256": "efc05feda8ea9ea3992e1151140e60c7194d675db72bb70cc09879ea17428fc3"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 86775618,
+"sha256": "b39ed827cfab26aa2fc950c17e9f92ec1beb5643523bec834a228074ccaea6c0"
+},
+{
+"path": "mochi-combined-105-115-control-727726a3c2-in-7a524bcb/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 5211787,
+"sha256": "b7c7b7c2457b2c77fc58e3b8ed8ca94f60e1b7507dda47ac05d0e58e1bcabf40"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/attempts/shard-0000.parquet",
+"size": 13997,
+"sha256": "ed3a0206921c5896bfa0833e90d6d85615d3898c612a1d8011cf15036a2aef32"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/manifest.json",
+"size": 12255,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27074,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/provenance/run_inputs.json",
+"size": 360,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 2707448,
+"sha256": "d9f3dc5a726d5d186e2c12277e8445bd15da54944b3746d9f425f6d999453cde"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 92932855,
+"sha256": "437a802d7f4e52d3c63480d5e0886a6fe2f6cf80d629343c82a2279ba2205185"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 89812118,
+"sha256": "e5964a4bd57aef2c18a3b2f918f07c285dae37941dd8fc0fdbad6fcc0b63eb6b"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 93490690,
+"sha256": "f0ab371bd4bdac380eab725527c0e590a23a68dd929064188c96e9a775c5ec88"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 97452241,
+"sha256": "b67c9a79dd716a717101dd48bf2f16996b27fa33fdcd61796ef160eaddbda976"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 93700162,
+"sha256": "e2c43dc31052bd036063e8cc5eac044dc1860e105efb0d7cb57b1b76ad3b0406"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 83888678,
+"sha256": "e2984fa16ffb10fa06b35f593ab50c0f7754a65ac7206e4e28ec093cbc8e1461"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 91944835,
+"sha256": "5574d4255bc0c41d38c79ec8d1ba73c47f430a55c6104d924e0fc017970a268e"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 94533002,
+"sha256": "a5b7a3e5a3d10c18136ae3d6759827a7d5dfab2018634f208929820751d22875"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 92164277,
+"sha256": "32a77be986cb1a5f14eb5e2729387dc3fdf366ebc8234a00c31527758d2e06fa"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 95175078,
+"sha256": "8884a0276e7dc3b1fe80864155ca9f93c98da1f21a8e457ca18ab64f27d4ecbb"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 88197031,
+"sha256": "ec303df050217c68c3412147568157f55f724e63d25377eca719967a5da275ed"
+},
+{
+"path": "mochi-combined-105-115-control-83bab529fd-in-2369bb88/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 57742092,
+"sha256": "318e779bd708f7fefbfa337dff37d9e41f6552ce262da99a5a172dd535515335"
+},
+{
+"path": "mochi-combined-105-115-treatment-0cd7d8954e-in-21ec238e/2026.12.09.2/attempts/shard-0000.parquet",
+"size": 16436,
+"sha256": "e2b887b9a36fcae3815a7338ae1e94bb355ea2b196f7283120fdb5ff6e4d9043"
+},
+{
+"path": "mochi-combined-105-115-treatment-0cd7d8954e-in-21ec238e/2026.12.09.2/manifest.json",
+"size": 1589,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-0cd7d8954e-in-21ec238e/2026.12.09.2/provenance/run_inputs.json",
+"size": 362,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-11950f1e28-in-ed211320/2026.12.09.4/attempts/shard-0000.parquet",
+"size": 14313,
+"sha256": "9955863bf3fc3ec0f2b85ec1e4559a8a9f1d65c44b0ad86934ed5fa0dde43881"
+},
+{
+"path": "mochi-combined-105-115-treatment-11950f1e28-in-ed211320/2026.12.09.4/manifest.json",
+"size": 4651,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-11950f1e28-in-ed211320/2026.12.09.4/provenance/resolved-launch.yaml",
+"size": 27357,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-11950f1e28-in-ed211320/2026.12.09.4/provenance/run_inputs.json",
+"size": 362,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-11950f1e28-in-ed211320/2026.12.09.4/rollout_attempts/shard-0000.parquet",
+"size": 31045,
+"sha256": "838a68ec7cf37810d89e6c0a993ac2cde1df0a0babb40b07f662ed3a0f67af6b"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/attempts/shard-0000.parquet",
+"size": 15816,
+"sha256": "f01f9e633fec4fa6a9918a8cf3ebe67be1d7cb643b91f0b2ef27932062893572"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/judge-traces/manifest.json",
+"size": 669,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/judge-traces/shard-0000.parquet",
+"size": 78817488,
+"sha256": "4de11ba7ef01e4be982ec23b5efa6705975566ed05c6714008d544d41edfea85"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/judge-traces/shard-0001.parquet",
+"size": 4469874,
+"sha256": "b2097e3628ff56bed8a54d909ccf3d5e8ed42cfefc20f79510c9432f98e72e24"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/manifest.json",
+"size": 32525,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/provenance/resolved-launch.yaml",
+"size": 27357,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/provenance/run_inputs.json",
+"size": 362,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0000.parquet",
+"size": 74539771,
+"sha256": "63a59735a1797c04c06ac87657ef5428483b06816a8bde9247aad3e91b099a44"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0001.parquet",
+"size": 73882107,
+"sha256": "77e9bed90aa3b502ed69f4d0c4351a8562f1f14c06ed28f58b557d0d4cece507"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0002.parquet",
+"size": 73416038,
+"sha256": "65bc99de900e24ceb53d9d7a62bfdce36b1eec2dc02855d688f0e4c944c2e299"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_attempts/shard-0003.parquet",
+"size": 31986079,
+"sha256": "b8a49dfed136bae26650f90aac977147b86c7918816cdb0b3bd1c1d7fe07bbc9"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0000.parquet",
+"size": 81299912,
+"sha256": "45eb0a30efb4055ef8589ce9d3ca44c6619fd89bf39b09b7ceda432a1708ab28"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0001.parquet",
+"size": 87015969,
+"sha256": "14e815a7762db73fd26cc2f2e8c5ad2d6007621904512fe070c13d092ee9fa8d"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0002.parquet",
+"size": 85459004,
+"sha256": "11b975a9ff968ec3537380ab3b083edcda82e65a45f1209a2a5172268cf7ae39"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0003.parquet",
+"size": 89283791,
+"sha256": "82b4b3e5b9487b29a18d97de1f6f449c8bd1eef9390f3517cba3571c2f0449ca"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0004.parquet",
+"size": 82579824,
+"sha256": "8d9acfc0c823d0f8f9fa309c3a66249c0dc9f070b1c6f339306df7b7f86dbaab"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0005.parquet",
+"size": 82972754,
+"sha256": "a682def610a70852097ec08911089a88b5d0d56b785b39e11659313dfd3cf898"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0006.parquet",
+"size": 83061857,
+"sha256": "cfd1112a1dbc52069dac9d57db3d867b59e68d261c2eb12dc3591bb88d9de2e4"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0007.parquet",
+"size": 84872777,
+"sha256": "2b5ca5b1794f814a95695d3f323b898910a9f0f4887fe4f8f6ff1d30907f38e0"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0008.parquet",
+"size": 83748307,
+"sha256": "2e3dbb09ccf86ca9c5b413dbd8c93e85dc9bee50251f23c2fe48f81e8e93ea96"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0009.parquet",
+"size": 84909042,
+"sha256": "39d76a884becc52623fe0552dd882ef969db886c3a9d55fb6fdd4bd162995270"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0010.parquet",
+"size": 89893689,
+"sha256": "a5b027bf2a8bc942372210760ccd6b0cf5cb6d5dac17777536559f71a9675414"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0011.parquet",
+"size": 84906609,
+"sha256": "0ad4a9bbf67a9c0735631f550e0c87d5ff79fdf2d678bf5a3eee6189a9d5377f"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0012.parquet",
+"size": 81608157,
+"sha256": "0e42e5ff80e33849cd34172b69cede8a1138f34c989638dae8af002bf49842e3"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0013.parquet",
+"size": 90644162,
+"sha256": "6a66951661d52fa4e5cc56e924a74fac24036e26d1968df2c045bd75a63cb6c0"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0014.parquet",
+"size": 82975508,
+"sha256": "3537def14bb659489a81c66333672f48852cf98fc392554480bf7f2240654075"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0015.parquet",
+"size": 82171968,
+"sha256": "2e11f4f7f1ef78c5633b10f2b27b99cec0170634dbe80508632ae86686fc36fe"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0016.parquet",
+"size": 81376376,
+"sha256": "5c5f55706797c03d1793d2e8d9c1aaf897923902464382dce5eefe11ebb0f487"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0017.parquet",
+"size": 86790285,
+"sha256": "c7cb5595c52b1e8b7910834253edacbcbeaffc34d9e895799572670b7d05c61d"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0018.parquet",
+"size": 87916013,
+"sha256": "a0b206c4744b3b5c088593ebd5ed533116d0a36d3a59aea4eb1caba628064a6f"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0019.parquet",
+"size": 80819712,
+"sha256": "4e16a4ded6316f4df89132eb435c4b155f64fc14e1d1b3cc074240933ed54744"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0020.parquet",
+"size": 84803836,
+"sha256": "c018286be5287c282cff0aa9ff0671d32d5f8b5a7a77af245d646adbfd220ef8"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0021.parquet",
+"size": 88983128,
+"sha256": "322be531fda9fb2e9e6d06b49171ac8eb88332fa1b95f75442875d9b47fe30f0"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0022.parquet",
+"size": 87695189,
+"sha256": "3d137162ccce59611faafe7add84d13a7e55724882391706cc800278d7e5c9e2"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0023.parquet",
+"size": 90849512,
+"sha256": "a130abcc212acbe7faf11502e23525151ac1753764bc8726f11b3aa0dadd0a84"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0024.parquet",
+"size": 89656836,
+"sha256": "fd7499f278905e1ea3ed2645fa03e30d8cf00212ede308b81ad3e0f6a3108af2"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0025.parquet",
+"size": 89299688,
+"sha256": "3631fb97f1de2419bc54c50a3cee4b533be1759d236eaa9b1ad39edd0437758e"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0026.parquet",
+"size": 89669091,
+"sha256": "7ace49d29f59ca69c6ac89c10dec47d4dba3f07a6850f2975f9b3ba242e0373f"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0027.parquet",
+"size": 88321149,
+"sha256": "9fd09243fc5232da34989936dc1b45afd50841b70ec589e0352afd27d7416c2f"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0028.parquet",
+"size": 84693659,
+"sha256": "e9e389480b1a241da32a1a2aaea6be39d192ea4fa3c6121d2d7763b8ee246ec4"
+},
+{
+"path": "mochi-combined-105-115-treatment-2dc74edf23-in-ed211320/2026.12.09.4/rollout_conversations/shard-0029.parquet",
+"size": 65020020,
+"sha256": "15ee86f0caa99ec5c11dd5cec55b49b9777f1a0367f1a58168780cd31328eb7c"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/attempts/shard-0000.parquet",
+"size": 13556,
+"sha256": "8b1fca9b6b888690834882c9b3e21ddfd1194fa7565bc940ba5faf46f0d8826b"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/judge-traces/manifest.json",
+"size": 604,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 10810780,
+"sha256": "e23658095f9f302860944370a6943b89d3cbe3df2defc43d54fbefb7391ca5b4"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/manifest.json",
+"size": 74529,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27344,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/provenance/run_inputs.json",
+"size": 511,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 72589242,
+"sha256": "1c7deb13f4fe7108f47c59cf581425398f95439402e37bd826836f7c1ef89af9"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_attempts/shard-0001.parquet",
+"size": 13300391,
+"sha256": "ac1397b2f55356d43f512f2121258e25cc43696d48baee94615d1b8e669e9802"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 76242078,
+"sha256": "7879ae2a910b5c920cf5397b761d7060a3570f4ea838eee8b28bfd35f26b3bf2"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 78047329,
+"sha256": "6eeb55ee0cee50917293f4814f09e55a1f08dcd9edba8144aed99d20acedae1f"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 78693301,
+"sha256": "82dab6f19227c78e347b581e03b00cdc8c81847c86d6adb3a1a3862742a7a536"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 76801068,
+"sha256": "c59f06c24de0be24ff3fe74e9d6b9203b59d7edc879b5a1b2189b5b02f2234dc"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 69631506,
+"sha256": "5441a9d45726c6272ed0486e2e61598bfbda0c094bb6c40e7ec25cfd9644c3f5"
+},
+{
+"path": "mochi-combined-105-115-treatment-727726a3c2-in-ac22e985/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 53849975,
+"sha256": "bf228fb5609591f5ed897a6579ede46a726381934e85fc7bbe96c141bdff8a32"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/attempts/shard-0000.parquet",
+"size": 13548,
+"sha256": "2c2b77a98f85380ee11de8b831c5ab1892d7a5858200650d0bb7dd71acd2b065"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/judge-traces/manifest.json",
+"size": 604,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 20808992,
+"sha256": "112739be472ba772bec4e615ba000e531d1a9cb5fd1e4e0979bcdc2f7a2d87ab"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/manifest.json",
+"size": 18950,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27344,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/provenance/run_inputs.json",
+"size": 511,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 2625399,
+"sha256": "44a32723f9cee51577f0565a27753b7fcfe6378b9c03100c2277f31811ac6a04"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 93942260,
+"sha256": "1f255768a06d82410e74c38a2ac0020fa1a8fb1057484094565ba15bf82cd9fc"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 92080875,
+"sha256": "24b0ddb689f0f08d6c21e77569ca12e8aba3067e3a242ecd5ac284d1a2a467ed"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 101068983,
+"sha256": "c15ec8df696dd419f7dc46d50ee0d7f59f00c626fffaef2d51021c52e8d711ba"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 95881113,
+"sha256": "eae1c4caadfe258721733292870a757b3073aab5b24830c9689148fb9c1479a4"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 92277016,
+"sha256": "c6cb0fb7238f5b1aee6d0e70bebf67c663874bad6621df22476c3defa5e09cb7"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 87760809,
+"sha256": "0127a6e86869c3e98e117d6e152f0f73750b82aaa39750a80088dae07586d8cb"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 95427704,
+"sha256": "e57511ffa45549af1b0721e34b1f1c8c899bfd4aab03b2fa4b70159a63137dc2"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 89605240,
+"sha256": "38946ff2eee44c89d2bd98b4f036ae5528b452d89e8d53c806f507bb0ecc84a9"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 96346493,
+"sha256": "c6810d63e899a4faa4fe62f4ca1bec4201c8228a0abec40f13755a6377646016"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 82763170,
+"sha256": "e715085a75e39a8574bc383072e2667320ffbb7661efe58e5f2a41ed15358b85"
+},
+{
+"path": "mochi-combined-105-115-treatment-83bab529fd-in-e45ee758/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 72893684,
+"sha256": "5453ab7ea978a0739d01acdf449286ad2179fe8dfca9007efb1cf5f55f676a85"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/attempts/shard-0000.parquet",
+"size": 15704,
+"sha256": "fc5c8be0aa31b096840e8218b3543d403e68321ba0fce379bb738f1071dfcbed"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/judge-traces/manifest.json",
+"size": 670,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/judge-traces/shard-0000.parquet",
+"size": 69288883,
+"sha256": "894e428bcff47c9c80e55210196ba5ee1ae5e3f76e003a71ec215e7e2467cc09"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/judge-traces/shard-0001.parquet",
+"size": 57607626,
+"sha256": "37318ee4e81cef14ce600f9e60fc6026b9e4c98a2ed1e2762bd819c253aec7bf"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/manifest.json",
+"size": 34814,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/provenance/resolved-launch.yaml",
+"size": 27354,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/provenance/run_inputs.json",
+"size": 361,
+"sha256": null
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_attempts/shard-0000.parquet",
+"size": 6536481,
+"sha256": "c06c6801f3f42be8e3ea798de1981ec18bc02ca90d276e0b8795758fcfc9748a"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0000.parquet",
+"size": 96385851,
+"sha256": "9f8294e45df65f86b680fe478601b1ac9f075f41c2bfb5b4c13957a7a6dc2015"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0001.parquet",
+"size": 85936684,
+"sha256": "d5d0b8b6a36cf19a8ce852eecb1bf52144cdc12ecfc5961b84855a04404c1509"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0002.parquet",
+"size": 92204518,
+"sha256": "1de5a97d3c8be871a03113b3c8ce156c69dc65ad11a332473ed35399561db227"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0003.parquet",
+"size": 95527755,
+"sha256": "d4781c935938bdd4a78a1524cbb740e777568f48861ae778c82a0424a25c485e"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0004.parquet",
+"size": 96377200,
+"sha256": "e1dc49ace91905626baea60028f62ad561a61d735553649562fc4149be8e3e25"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0005.parquet",
+"size": 97661531,
+"sha256": "d674e28ec74a33389ab76c823c31ef31340f6403c441e7ec0cfdb74ecf084d49"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0006.parquet",
+"size": 97323716,
+"sha256": "ecd61043ed394b63dc611b7b062608c0f324d431fb4b1c0e6cfb49a0ee6b9f82"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0007.parquet",
+"size": 84369932,
+"sha256": "a5af8a6c52d49353862a99b995aa64ce189990280df593f5f8b58c8e142797c4"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0008.parquet",
+"size": 90024345,
+"sha256": "acc5837ae68ffae8b5171c3afac037ccb822b15cdc340e865d4d3cb7cff4c05a"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0009.parquet",
+"size": 85822935,
+"sha256": "d4ee9ae6390b9bb75379d896fe8612754a2358601e53ce8963633cdcb2f5cf72"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0010.parquet",
+"size": 98039785,
+"sha256": "fe9eb846b4249abc052f9a42966a36abf5beb6adc251fb848ea65526f5cd0abf"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0011.parquet",
+"size": 99210162,
+"sha256": "dbeed74a3c55662ff0e122fd94ae3979303f6198856e191f0ac89df2ba8f4f51"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0012.parquet",
+"size": 94554364,
+"sha256": "388789826e62856f157cd0b821cf3934fc0ee726473045fa346d24a2c9534844"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0013.parquet",
+"size": 92089890,
+"sha256": "1d5ed361264f1f4f82f6845b040612d685988fd658ef10f10f89f3371afacbaf"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0014.parquet",
+"size": 93288161,
+"sha256": "aa81962d1147253d89eac6ebb33ff90716de86eeae18a3673f9ac4e491b8ff17"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0015.parquet",
+"size": 100577898,
+"sha256": "660890b6a3946a6e04ee82640b2fd8f95e8153cb5a5682e224e5ba55f70a315a"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0016.parquet",
+"size": 93240540,
+"sha256": "d8f5e60a4296f5e928ea71399023d6cee76c542413d287fab5f81085c6d08e4b"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0017.parquet",
+"size": 97411563,
+"sha256": "00fca54ca3232ead117f0e54f1eb1e459c36227ee0e2d38ea4b40ae98ff801e4"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0018.parquet",
+"size": 92942442,
+"sha256": "7e073ac43cf0b47f9b5e7f58d2655012d4f1b735215367eac521afc222f73a6e"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0019.parquet",
+"size": 99411338,
+"sha256": "3de54b8c47f5973e9e62058245c34f30212bcabc4c97d2ccbb912a261f1de59b"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0020.parquet",
+"size": 94811190,
+"sha256": "7569b83f251b9fd9973a778b7b795c2a90d2aa62b9c0d158c306a2d53f41c9b6"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0021.parquet",
+"size": 91679964,
+"sha256": "013beda9a4d845a8798d4162e7fe162bcf5ee874c5bd0ba1016349321a8de8fd"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0022.parquet",
+"size": 97898563,
+"sha256": "f2d31de0d98f6bccbbf23707b551ec3f33c759746190f4006c09a946669bad69"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0023.parquet",
+"size": 96749598,
+"sha256": "260b311af5e1cb069b3cbccf4dbd25f3740f2e6695602168ee64c94f1fee6868"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0024.parquet",
+"size": 91554331,
+"sha256": "5bcf6cbd341ea968953ade39b9cdb817ae59ab415d4165ed3d88bcbfe9711251"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0025.parquet",
+"size": 92929123,
+"sha256": "f31e78f0dd3946cc7766bbacba8af68343c270af14aa1414a338e54889ff982d"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0026.parquet",
+"size": 92830553,
+"sha256": "3e4730b01b354c6456199c8425d25a47d1f68987aedd69a1bbaac4d8ce4e9397"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0027.parquet",
+"size": 91490550,
+"sha256": "6df43f2dbe0c2c6b0e960eadc9599a7a73f0a0b140bd660c3e7f8f10308b9130"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0028.parquet",
+"size": 94220459,
+"sha256": "3717d66bb137d40f0969df6ae9e1ad702036fce43811cbc73d4beed7f2bcacb0"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0029.parquet",
+"size": 91908451,
+"sha256": "0272fc26eb4bb1ef36f10fd03062d9ad8232223f4fb1aaad07aa90e6bf43248b"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0030.parquet",
+"size": 94278428,
+"sha256": "4688a16ffcf809191bd1b939ee170945c7462384c8949d94a9710e89f1bca421"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0031.parquet",
+"size": 92250175,
+"sha256": "51e46a48ea69150cb1260382d58adafd46295beb21f8fd1017a8288647618ef2"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0032.parquet",
+"size": 88813876,
+"sha256": "3d979974a54fa63d3fa6d252cd077b29ec196d74c679eea765a7b77b8d3fe1bd"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0033.parquet",
+"size": 97355447,
+"sha256": "cb7a1c32043eba63423f660c32d50f41c17c89210352e430ad8f4537ca9826d3"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0034.parquet",
+"size": 89052048,
+"sha256": "58222ff12a52c06c03a115a8df2328c39709c4aaf3beb09a69235585ecf98a8c"
+},
+{
+"path": "mochi-combined-105-115-treatment-e653e81786-in-9d2f0fa5/2026.12.11.3/rollout_conversations/shard-0035.parquet",
+"size": 77161,
+"sha256": "3970983198c8020f49fcccec27bc3ba808c3e7d88b6ac3e39dc8a41e53b3054a"
+},
+{
+"path": "mochi-loop-judge-control-2c41083bd0-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 12224,
+"sha256": "fabee5d2006c53409a4c3b149f1f320391f4371379104766157a0344523da19e"
+},
+{
+"path": "mochi-loop-judge-control-2c41083bd0-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 1239,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-2c41083bd0-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-3180ab3da3-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 15455,
+"sha256": "8fcd13688a8359fe650841c3c1d064f8ecef516260d0e8b39b8c5c3876c541d6"
+},
+{
+"path": "mochi-loop-judge-control-3180ab3da3-in-4225cbff/2026.11.25/manifest.json",
+"size": 2788,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-3180ab3da3-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27088,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-3180ab3da3-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14239,
+"sha256": "a30221247c11c62534d92d4c362b9705c3e4570f25509f1b022982f490f651aa"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 18424,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27757,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 2694126,
+"sha256": "6ee3f1f3d0ae8e64725097eee676e49e8a085312fbfeeff543f39d33221014a5"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 80439978,
+"sha256": "c92419297d60e6cbdbf8e00401437ab7e7872ce6e6a5d68df9d332838f8729f3"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 90513630,
+"sha256": "9f119550a3163fddb63615af4154e33dd6e31f541a527fa389594f5f3b7c1092"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 72511182,
+"sha256": "5a97446b6bcc20c50acb211ac76f0d880bfe4f97490c28d6b21c29b157fcd710"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 86699898,
+"sha256": "3606857bb0cbbe69f157170d88590c915b4ff3f8e1d483bcd5ee28c02442dea7"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 86466800,
+"sha256": "ea6e13929af04821a9d5814ce5877504332a6bf63587312797bac8f04dccd2d3"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 70778505,
+"sha256": "b77eb37de47cbe4fbb542f73b8f5fa0013dcedc4be919019962910c7e4e49d95"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 94053836,
+"sha256": "861f16bf270f0477a8cea7fe1950701ad47c132bdb6b51f8c4bcd07f2c818eeb"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 78912001,
+"sha256": "1ac1155a33203011468c87a6ff796d359d162f5720e41ec489179303101d3727"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 81479669,
+"sha256": "80ea7aec05a4763e6cdaa1e803034e58fa648d010d44d2e3f72ed99dc27085c6"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 76635220,
+"sha256": "dca88290c470747153a585fdad14dbdd062d012534cdf127394b4a0f38a921a4"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 85330525,
+"sha256": "e57e16bf6f14ae166d071e974bc241198c9293fecf8647e5b8390e5d53dd73ba"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 84852224,
+"sha256": "54a4285250259467c8ed17d4946b7b946299af253939fb4e0eb36dd9cc166b24"
+},
+{
+"path": "mochi-loop-judge-control-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0012.parquet",
+"size": 62813719,
+"sha256": "18df1faa1c5522e32275fc80bb81d4f4df0bc1dbd1bdb36df144b6e61813ed9d"
+},
+{
+"path": "mochi-loop-judge-control-4082f1e431-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 11771,
+"sha256": "fd0842533721939af6917770d577cfbef7439e330c2d13766b6fa19ced015252"
+},
+{
+"path": "mochi-loop-judge-control-4082f1e431-in-4225cbff/2026.11.25/manifest.json",
+"size": 1442,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-4082f1e431-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-48dc8573c3-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14223,
+"sha256": "0db9b7dcfdb85bd92d45f22b6966b2d2434c407649df6ea5cbf1d8a4c6e4864d"
+},
+{
+"path": "mochi-loop-judge-control-48dc8573c3-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 5664,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-48dc8573c3-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27619,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-48dc8573c3-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-48dc8573c3-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 81918,
+"sha256": "0aa7409cc1c9499a003d87e551ebe88787714be8be7c2e9450388730ccc91f79"
+},
+{
+"path": "mochi-loop-judge-control-48dc8573c3-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 7239908,
+"sha256": "5cae613083736ea0f25f2aa4feed9638a783a63b0ec1f6b2b27a21875b68dea6"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14182,
+"sha256": "345c671b764f84193be6dd4f912af4d20b41eae33e2e2b24f5a6c2f3fc5e9ee0"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 24069,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27619,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 3767627,
+"sha256": "daaa0a98eeb7fbd1b6a712e60f2c94c8579a5342f19e21fb12f86d0db1b93f6e"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 74857987,
+"sha256": "817aba851122e2342fc25d37c40b6a17bd8593f90726e7d124c9f4112240e224"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 86232372,
+"sha256": "207d0891a1c8c1d1e9a3f1298deee00c74de6e55887072bfbb5b158423008a49"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 79384632,
+"sha256": "1e980f6f0fca4fa53aa5cd3b00c2c38a5dafa37c3b6bb5c5837cddfb067b866a"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 80895381,
+"sha256": "ae4d4a78faa67b98d6b00b7b5a513a36dc34affd7a044cebfc28a21dc678d333"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 76649681,
+"sha256": "7f30861f3879dadbfbb79fbd8d99d95c417cbdc5e320be1ec15708643b2b77d8"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 96562854,
+"sha256": "45d3b74a57f8acc76bb96fc5152677389bc095612acdfff184fb3cc91bb05280"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 78270729,
+"sha256": "f79125b605a62060e19caa5741bc32eaa0b785476e1aa3ba76abf1dfb5039e73"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 67221462,
+"sha256": "4702c2e60ae7a72b5309a657cb71e595afe15d8db92f7a19d96bac01a3b45d2e"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 75041067,
+"sha256": "470538157f39803b0bee2dad6bf466eb8b95d812544e8e1544051bd5492bb650"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 77968356,
+"sha256": "10a7f9366f2c5ea41c58dd5019c08b1c11bc6cd1108e60671f0dfe333b6ddf80"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 75028835,
+"sha256": "5ad920b08ceaea8c873675a9dc6bf5344e50a46a5d94b13acc045d66b01d446b"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 83126367,
+"sha256": "317bace6f932ce4bcc3ff413aa5d9e9e2a522815c1227a5b18614b6ea0bf0439"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0012.parquet",
+"size": 86882090,
+"sha256": "32d4a0a023115d177e2553118e085c8039fd5c60cfba93cdc3454d8483e202d2"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0013.parquet",
+"size": 88508961,
+"sha256": "f72432802adfdfac629b6b2de2de1fd0c5f0948dc8e171fa2a0a9429c6df98a4"
+},
+{
+"path": "mochi-loop-judge-control-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0014.parquet",
+"size": 9741985,
+"sha256": "132f00bc8001e528ff672e3681ff71903ac3bd5410113ebb83ac7e6ff455ccdb"
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14205,
+"sha256": "71f71b1e5505cfe7617a5849d81eedc56f9b6e2500384723ca9dde7aa216bbc0"
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 7401,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27578,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 2108812,
+"sha256": "0e00f0cde82bf80520f5d361c43ff81eaa0545cafe3d74a4b481b05458fc4949"
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 67993040,
+"sha256": "dd18d2d4f9d9d0bd6641c8905e7ac3078bb1ba1929ac2eab457baf3fbe1b683c"
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 65798924,
+"sha256": "ca29807806aef48a055459d4bea007a9126268644105119ba0f56f9575cd6aa4"
+},
+{
+"path": "mochi-loop-judge-control-71cc237625-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 12405717,
+"sha256": "056e8c70056684a8f830988959ca718341189140e96d4763cb99f80945b564b1"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 32572173,
+"sha256": "50844a919ff563f7435620f2b6c24808e77e9ff427d7efe1d38869558f98d1c2"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 93321039,
+"sha256": "943e1bc68a535985fbbc6801efd1bd9d473ee141bfb4066bada47de1fcc4d82f"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 93929517,
+"sha256": "150bc6f5a9de5c4f8971864ca07a75631e7763798298410641e31a33eea56f72"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 99745727,
+"sha256": "4edab032fa209d634af4938fdde1eec56b7d6169d19cc5ebdfa47446063fc6a7"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 92410940,
+"sha256": "6c0d1a5d580d9d522562cc3c6429f47702f160ca1c6630f903857d7d4a39d5be"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 96918233,
+"sha256": "9a79d9c1c0efa5bfdbbd53047bc3b8588ad68b83856b8c5da29bde10aa389d6e"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 102941387,
+"sha256": "bd44aa84e0552856e5c5ce5bb955c147d9004f872d4f516464ee643473163c6f"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 101609921,
+"sha256": "fa8a84669ab75fbe7904f16ee1f82056daafdbe617e51834fa5981e593b935b6"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 94766327,
+"sha256": "b52361e1e4592a3d79b5deeed2f5f6e950e4eee4cb4577a26370b074e6d83167"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 93345811,
+"sha256": "ba4201c56a7b034a275960713dfe3835020d3f14baeaf43e1e5aebe0272bb6d5"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 97976175,
+"sha256": "aa04bfbea500ddebe7a44b6d5986d6226df88d2050a2d042e57e7abfd08f5746"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 102627316,
+"sha256": "c37d703857fbe97909ed1b2080240653228bd026fe7b4b27c03da5312579288c"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 94370979,
+"sha256": "f7b8fa6380765668d9c8ad1a041ccefdffb85932d5b679cc78dbf720c5a23ab2"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0012.parquet",
+"size": 96201744,
+"sha256": "b08382a74c0b1ebe0a77bafbe6d6a67c809bf7c04bfe88c0405e043bf6e3a328"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0013.parquet",
+"size": 102668448,
+"sha256": "28ac10f75f96acdbf197654118260bf89697d3324f1aeed14e18986142b26c35"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0014.parquet",
+"size": 105180331,
+"sha256": "e185e7a23ba5bb718c18611be5439888c603f79e9d3cd5e01e173e0a2699fd0a"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0015.parquet",
+"size": 103000543,
+"sha256": "f9afbd17663db4857cf43704301d4e64c28f874626a18ad802ed9bfd2a303a3d"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0016.parquet",
+"size": 105174083,
+"sha256": "6d1e8f175ae7dd46ec8b79966fe4e32e032eacb13438f7be22b5a90c0855facc"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0017.parquet",
+"size": 93000702,
+"sha256": "3fae296f40156a925029350cd80b0ea84cdb280ddfc31cf67db99045d68a8e68"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0018.parquet",
+"size": 98122461,
+"sha256": "14b6f937f8e7b40c107b04c6b829c16c03a1360c3c23354a5f6289966e12c726"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0019.parquet",
+"size": 89037435,
+"sha256": "82750898c67a42f67f74a2454686aa1805cfa974ccb6af3a89083f61c07457db"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0020.parquet",
+"size": 99258689,
+"sha256": "1c483cf98b684fc6c95286545c65216b7f84796fed7ebd2eab323ab4619b5ac9"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0021.parquet",
+"size": 98998643,
+"sha256": "926e10ea0fc1bc4a1fd988a4a0d2e5a31854e8a6d08fc019a01b0fcad02b98e5"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0022.parquet",
+"size": 94016095,
+"sha256": "b11fc1ae79e6e207b5c2452a38772893685234dafdb5412148dfa31d679dc5ba"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0023.parquet",
+"size": 88948382,
+"sha256": "372f0bdd9e30f23cb28b1edecf1d7379472938bb43a6d6a0ecbee072b0685b6e"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0024.parquet",
+"size": 92612067,
+"sha256": "0fa7dda02f23c78cd6149964a6ce28e972a51b3e278d97a413096b9b2a5b1586"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0025.parquet",
+"size": 100275181,
+"sha256": "10c9651be532ca6b5de630f77e66c7e445d7e2a94245a91e3b2a02d4a28b9cf5"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0026.parquet",
+"size": 100179426,
+"sha256": "f862e1a78ddef14fd681db4b5421910f550f82c635f2d44d0d094e9f8fb2d8a3"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0027.parquet",
+"size": 103590267,
+"sha256": "5471dab5af78441ce6646c2299deb88665b59ba35fa01d4f35706c679d0b87ed"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0028.parquet",
+"size": 104320053,
+"sha256": "98c23fe0a3689b2e309d436964864d7386e76217a5cfa573f4116a19b243480e"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0029.parquet",
+"size": 90467683,
+"sha256": "dca9ad15f91dac494621b414e707a7bf478eb21ea203c41a253d08ac5048fa39"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0030.parquet",
+"size": 95973879,
+"sha256": "db62cb62d588e9277d2f35586fa4b3085f7e353bba6d990978f37c69430faa59"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0031.parquet",
+"size": 92335426,
+"sha256": "238ac8967bc3a60e0e759196f42744164a937f635755c8a436cf943b23ecf079"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0032.parquet",
+"size": 99821165,
+"sha256": "598b5e287f6d3c40637d9bc04772343b0a2e2a2ee03a55532fa16a213d128310"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0033.parquet",
+"size": 99316531,
+"sha256": "a97cb99f4741c766fee1a62ca705df186f61bc0ff68e16355f627f2a33c2b65c"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0034.parquet",
+"size": 96576892,
+"sha256": "6e2d5a540c7368afe78b1a4e10dd9640a1ea8061950b07afb7a0d12055d180d4"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0035.parquet",
+"size": 98522292,
+"sha256": "dcec9b681c49d8f62ca49d17e14fb2e1e051201d60347465c2e0194704f2491c"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0036.parquet",
+"size": 98485654,
+"sha256": "61f545f64fa8c9ab167caeadada24a3698f503c05bc8794c7fa0f266be460ed5"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0037.parquet",
+"size": 94209682,
+"sha256": "93cc802c025d99cfdb679c894fd82465e7c913cf80a796225976302f8c110bcd"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0038.parquet",
+"size": 98767159,
+"sha256": "f0bd92b6d10aad961face36fe0eb4505b94d833dec56219a80f14bc0c845df42"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0039.parquet",
+"size": 95789741,
+"sha256": "f193e705d67ea9a9cb5c10546deac62835a4eb65225db029dd1febd81c4cb061"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0040.parquet",
+"size": 95475160,
+"sha256": "b24d6eb87fb2e79c125b0ae4680cd47ed9c7558ece6e153b27165f2556c0eb34"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0041.parquet",
+"size": 96886863,
+"sha256": "ae1cce999a655687c5f47af66a29487478d06ea92acbaa6518ea657a8409b95b"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0042.parquet",
+"size": 97252054,
+"sha256": "990394726fe4594871e75dad223a2fe94daf0a593d839d196967a9c583be6597"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0043.parquet",
+"size": 94490482,
+"sha256": "6e6c85f30633b5eb19c5bbb80615213601689a7d642511d7d8d268a5f9fb230e"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0044.parquet",
+"size": 89434631,
+"sha256": "4388065e167c5cdc9a974ef6fd6b79450e2c5afa9d59268b7b58b7c08d25553c"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0045.parquet",
+"size": 96644022,
+"sha256": "a412c3a73abe3cd212951d702594d1fa7f6f7f7314b6ca147429d1375080e340"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0046.parquet",
+"size": 95528405,
+"sha256": "dfe6be856fb75fc6023c3a08469de9a3cd94da5983f5796e0bbf2c6283a309ae"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0047.parquet",
+"size": 101770510,
+"sha256": "9804bab4c29cce1037c6e2b81d436d30452d4c4d5a6181623609160913f95de9"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0048.parquet",
+"size": 96972970,
+"sha256": "8064ed51895e2e1c6ef3a7cb3efedcd2baa4a1850aa4c21940fbb8dc9e191d91"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0049.parquet",
+"size": 99032624,
+"sha256": "dac2c13b81cd46cd514dd6e2d470b4915bfc856d40f62ad28c015bfdad7f8af7"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0050.parquet",
+"size": 103911867,
+"sha256": "9b3eacd355298e489a400f3e1e1b6fc7914c93ec584203883075c4cc782a01a5"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0051.parquet",
+"size": 103210261,
+"sha256": "c61c120ca24f9258ffbe4e6507f7a7084b7c5e44a50759f34dacab1155048b4b"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0052.parquet",
+"size": 95772273,
+"sha256": "7942eb015ef39f150df1a7fc5d89c6840739f169cdf5d15a16758e2e8d4b39db"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0053.parquet",
+"size": 87090372,
+"sha256": "3ecdc674e47f06e956a6d8ec7b96448031df03e4e59dea2139b8976f61b61270"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0054.parquet",
+"size": 99728041,
+"sha256": "26ef832c0d012e97b7fba0eb1e8e8e24b7fcf9d379e5027b4fee8a59ac8a81bf"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0055.parquet",
+"size": 106018999,
+"sha256": "adc797ff2b6e222c3f7c62534bc4cef5a0187355686dce9ffe824f97d9bfcd10"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0056.parquet",
+"size": 93896280,
+"sha256": "73c1884701b8801e6cb6e73b5f568926dee5449a4200cf9b6a719e067abccbe8"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0057.parquet",
+"size": 94075379,
+"sha256": "a439af27754ab3c78f7356653de55fc8457978309ef81e480c72cdf2b1204dee"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0058.parquet",
+"size": 100285837,
+"sha256": "31ef785685d006d58c58188be3a514499af4ef9101959961fec9b413967a9854"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0059.parquet",
+"size": 94661745,
+"sha256": "111ec6c5b3e9240829a9190e4ec2cc347e1c4a86e546afc26c2fb693f608ae18"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0060.parquet",
+"size": 98735594,
+"sha256": "f10a70846d85f37a9a29f314d1a16f40fd310dee9b0ce38113b744cba3d7c431"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0061.parquet",
+"size": 89299978,
+"sha256": "25527f2bc5523c3f006ee3c699956b9e62eed93133720fce2890cb4b81eea8ea"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0062.parquet",
+"size": 99450602,
+"sha256": "26d1c9def4e8b93fcee4715efdc29cd36146e5711c2edafae317994b1065fac8"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0063.parquet",
+"size": 94332581,
+"sha256": "45b0c7ffd950b4b62c8b53b8756d8eda568123119092f330c874ace5a11835d9"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0064.parquet",
+"size": 99059113,
+"sha256": "c6c0771e69bc3081c97266317ac2de7ddb3026c2f540a26f982f53d59b95e1ca"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0065.parquet",
+"size": 95053196,
+"sha256": "075592c4a63ffe992ff6c05d3be9161f3c250e77182c5c4405a1d880deab2c2a"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0066.parquet",
+"size": 97017692,
+"sha256": "5725f848d9f174354078c6eec5427e9b440764a651867498f2f6c60b726bfc5e"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0067.parquet",
+"size": 85362634,
+"sha256": "cb6e6a33a4a468140e692849af5df041fb546948cded82c7a363ebbfe53bc239"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0068.parquet",
+"size": 104561868,
+"sha256": "a5b58b3d482103521a2a2671689906997e71aeab9884b1ced1ebfa9170fb022f"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0069.parquet",
+"size": 102206910,
+"sha256": "d9ca39d0b36dd87c22f0745ad34f69a22add49a3a28c73dd8a2aede69ae768e5"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0070.parquet",
+"size": 98528872,
+"sha256": "2dbc8c0142e719ae6cff33618e672bdc02f6f2ddc298b67ad1a907c7ac4a272d"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0071.parquet",
+"size": 98127015,
+"sha256": "a08414007a344f2b11afcc40d019717375d66ac85a77e2f49394b5fc5c50f5ee"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0072.parquet",
+"size": 94679088,
+"sha256": "9897d8b0897a2370be3a1fe6c0db3e4d6b4d22840dd6c1d16253bce43f83033c"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0073.parquet",
+"size": 95973082,
+"sha256": "9008cb73b20d6558a02b09c53983914f3fb5eaa5a75c50c4b1e5583bf95b2f52"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0074.parquet",
+"size": 107368168,
+"sha256": "bbb68a8003bf068a6fd13e9e39f0d135e849ef5b77d571be105cf97a525db2b2"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0075.parquet",
+"size": 96460277,
+"sha256": "93ee73dd2df543f19c7c66ffe43f569789fd2cb8d05a67446dd0737cca4b9f80"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0076.parquet",
+"size": 98000436,
+"sha256": "645c8c453d5436ba54ccc55a17894e1738f7186e564c703488cb68ed1866fc04"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0077.parquet",
+"size": 93116382,
+"sha256": "cddcad44e2755c2201af479135ed77f4c0aa3b6cb63e636be866fb81f04bf44d"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0078.parquet",
+"size": 96801467,
+"sha256": "b00ada464149dee3197dbd36018bd0fcc3c4d98ef0ce4dbbaa3dad02f76d0cd5"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0079.parquet",
+"size": 93171937,
+"sha256": "35455ab2043386ec28a89ff69c654b9bf28b7c78cfa5e94e269c8d387916de4d"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0080.parquet",
+"size": 101128514,
+"sha256": "168eb3d4bdca9f8e462f4f6b0a72b7d8e65ed833ef7e2f1ee7f8a5ced8ed8f14"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0081.parquet",
+"size": 101106612,
+"sha256": "a38224e73dbbb095ede94c2c4f8a39a1634f559f6c99d46d40fb5886b11eb1ed"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0082.parquet",
+"size": 92422853,
+"sha256": "9c737fb39d8df087ef2de92e76040df0eceb87cf2eb6ef5682deaa95ff67716d"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0083.parquet",
+"size": 94422427,
+"sha256": "c0ebd7152871b0d1aadb3e540a5698295388d8b4dbc47e1d191cd321177ad537"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0084.parquet",
+"size": 103201536,
+"sha256": "4da0192af05af88a66f342f63f1d59299752a1899c63dd1595d98e9524d209bf"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0085.parquet",
+"size": 98476353,
+"sha256": "baac47e6374635eb4200733eba3e5a474a50729ed2080660d87b46dc74fe233e"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0086.parquet",
+"size": 104886931,
+"sha256": "84e83523d1020065381c76f52879976056f0dce8775bc3a346f0a87db88fc22d"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0087.parquet",
+"size": 94329873,
+"sha256": "2cd3b68fc03ba8b2097b05633ce0a1c4fb1260e746d9994ca075fec2adeb7afe"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0088.parquet",
+"size": 104386031,
+"sha256": "7bffd242863ea97c29662e20c1e69f39d3d985c89d4102c5f4dbd6bd55965b16"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0089.parquet",
+"size": 99104423,
+"sha256": "216f869b29a80e8d654369062843c19a3ad641c0383ebca6441195e0ad39445a"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0090.parquet",
+"size": 94790355,
+"sha256": "12cb1e4198dd28b4fbf96772f90d66357dfa46baa53e246832bcf0ecb32c3ff6"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0091.parquet",
+"size": 93457497,
+"sha256": "388b5fae3a833024c67de6794d4ec20de2f4f734c6963bd751cc3533620e6925"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0092.parquet",
+"size": 103307178,
+"sha256": "3e951ec1cad3afa261f9d2413df051adc2652ceaac5da3b54947d498f3c85f1f"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0093.parquet",
+"size": 99538189,
+"sha256": "a26d43053e2e7dd8a4da72b3ea04964035b7813f5304b78568f73075a5802762"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0094.parquet",
+"size": 97699726,
+"sha256": "47e66e476785108bae58f008f0e9a6f4b2f30d14da1489f9bcc9437db497f657"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0095.parquet",
+"size": 90070809,
+"sha256": "1b3339a1bd3c3a4712d4e6ea55284ea831cb76f364991f4c2e6da389509144f1"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0096.parquet",
+"size": 98755690,
+"sha256": "eaef9c8e0f60eed5f7c5d0e2e799ec17ecdb9791e4a5342237b25b14e33906b6"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0097.parquet",
+"size": 105112417,
+"sha256": "608ba2f42cad868845e700237c029e91344323b1d2727c027cfc7e24cd6e3330"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0098.parquet",
+"size": 92503654,
+"sha256": "f5bd553d7d43404a6a57fb4f30c188c1b95c9b1b83d005768350a67f7750268e"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0099.parquet",
+"size": 99709810,
+"sha256": "d6647ff233cf487645c08c7e3d0d348e336496fec42affd6b76cab4ed174a8af"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0100.parquet",
+"size": 98413649,
+"sha256": "8454e76167568afc44c8a2eb6b6624c1ce489c3c6a62c4d803c7860d7e754c3f"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0101.parquet",
+"size": 98832170,
+"sha256": "db3aa178b0a2a5dba4809c35b5b700f520188b86d7331169d1a3aa5345e52060"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0102.parquet",
+"size": 94527448,
+"sha256": "e3f8fd97a263c0ffb179bfd0bf968d311d0c8e9cfbb75ac0f96c6fca4646bc6a"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0103.parquet",
+"size": 101105360,
+"sha256": "a6dab6fc7559a6ae506e36dbd9ddfe97ccc1850ee3f6f291e7ab4d88ae49bdaa"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0104.parquet",
+"size": 96831915,
+"sha256": "07edd6e4c6b33621de0701ac62a838ea0f45db751bbd1e8f9c5521791c08a330"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0105.parquet",
+"size": 93541586,
+"sha256": "b9884a7dfec6c6a4f10543c3b84f94244c875c91c39b6bac148c81cf8d6de172"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0106.parquet",
+"size": 105564197,
+"sha256": "61d947db5f21daecd08ac6818eb5a2223e6a7f54f413d57177deb4847a2c4154"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0107.parquet",
+"size": 101615540,
+"sha256": "d02ef09e6c4828f174cf8861b0873e465a9147c4a4b6cc5bf9ccdae11335441f"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0108.parquet",
+"size": 100568666,
+"sha256": "16360ede0ac1671e361ee5bc48198fbe95f8457ff8359178964927072aed2194"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0109.parquet",
+"size": 96753549,
+"sha256": "f594ac68273f9f96d7f5ac00141b682ecbd7c4377cf4f9e7b01f73e6ac4fcd72"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0110.parquet",
+"size": 98963480,
+"sha256": "f23d19eee2f417b2d8930d1e23887bd32abe41009367b55e8e428587df90d4cb"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0111.parquet",
+"size": 99236738,
+"sha256": "3269f4af1a8131320c4e411dd1000eddf16e2fea2c2063d591bdec4d119e5cce"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0112.parquet",
+"size": 95265858,
+"sha256": "6c53100e391cc74de0e8b6b03b5e43f9d866cb8e97610f95031b435045a94985"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0113.parquet",
+"size": 96739317,
+"sha256": "27f8e0addf79cf790a03bf5ee65ea773ad1853da0d64f91e96e050dd9abb16b6"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0114.parquet",
+"size": 90804557,
+"sha256": "c515dc3dbd4bdd6572bf12567a55f84165dfb07e3b8275fac09ebc614ceae43b"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0115.parquet",
+"size": 96521875,
+"sha256": "ba8934f14b096cbc1c8094a41b74ead33e829d7989bfbe70748f97215d948191"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0116.parquet",
+"size": 95775328,
+"sha256": "4076aadb9ae16946d8fc67bac3be8d5b4cb4a6d29d9051b7ce1d1965f1f9d674"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0117.parquet",
+"size": 103945707,
+"sha256": "75b1906440860469e0841e2516283db82f9be0f3b5d35d9c3695f745bfd71301"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0118.parquet",
+"size": 106471371,
+"sha256": "623ab4061a6c96e783dcbd01fe4dd0fde79e9ca46403224e039861f039226121"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0119.parquet",
+"size": 92740825,
+"sha256": "f471c823e0c6779a4b08a7ba5249357e5f81ed333900ec6d9f2ed59be11f0c68"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0120.parquet",
+"size": 99078002,
+"sha256": "9c36f58f9eba2d2c7a794f5ca3d56987708ceb35d3af505bb21469e2dbaeaa72"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0121.parquet",
+"size": 99709390,
+"sha256": "db54b11bc06121a36ca7b85a442c53b403dcffc5d9edf656330a40ae6594cb88"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0122.parquet",
+"size": 98732324,
+"sha256": "8c4f0c5d390acfa3a1f423772aa3577db80678eb0d65b2b1663212fce2539c5c"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0123.parquet",
+"size": 91867207,
+"sha256": "b6cdd161bfec9b88a0f4a943190c56bd1823850cf584390afeb374ddc936b3bc"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0124.parquet",
+"size": 93105379,
+"sha256": "f95566f64ffc85691a156942b65ab15083a9c5af6246b5f0148f20f332eff18f"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0125.parquet",
+"size": 101778616,
+"sha256": "2ce2aa7483e2a474a76b19e1fccda345f7fd91e91ddb9cc6b52df4607ecfaf73"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0126.parquet",
+"size": 101286720,
+"sha256": "55f3f24f8c1e38e699898e8d763af772591351f8ffcaa6312b615a115f4ad7be"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0127.parquet",
+"size": 101930422,
+"sha256": "3c113c945749e996366d82c5fec05cbd33ad3d5d9ede5e56f4a1f119bef6e53a"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0128.parquet",
+"size": 98892747,
+"sha256": "052ec34a835f64583483944474579bada89b71a75f987514bb0bf8cc443b0b73"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0129.parquet",
+"size": 104263567,
+"sha256": "8d9883321b8f9aa37ce576f7c5e33c10e191207be23b772730390441b3a96acd"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0130.parquet",
+"size": 106975663,
+"sha256": "006e589fbde5f762121d70fd0a8cb9166f117a21077a5848e1c312c818df6464"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0131.parquet",
+"size": 96704939,
+"sha256": "30f647b9a966dda25b92102e6e2de092ea10e3d09ad740b95aff79a19fd337ed"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0132.parquet",
+"size": 102571115,
+"sha256": "71ba8e9432f0f939ad0efdd481c6f31e0d5fc7794061a468d1803650bc8b0a85"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0133.parquet",
+"size": 94636911,
+"sha256": "74bb5f796415a3755a1cc6dab045b8efd55c1f8d88f84f3a235f3b167e1334e4"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0134.parquet",
+"size": 99386986,
+"sha256": "30403946882bb33ffda0cb4899ead08c1dbd2b45f9ec68048c2d4774aca72616"
+},
+{
+"path": "mochi-loop-judge-control-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0135.parquet",
+"size": 89863630,
+"sha256": "4f491d100d6f1915b9a46cf62c3dc064faf7e78e0c57057de9fd0bffb1bb53b1"
+},
+{
+"path": "mochi-loop-judge-control-8cb0f8ec6d-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 15921,
+"sha256": "c8ed4bb0fe91f879808d2e24b0ac8c4b5ad8fcfe56ef950996972290e4250a76"
+},
+{
+"path": "mochi-loop-judge-control-8cb0f8ec6d-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 1677,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-8cb0f8ec6d-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27545,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-8cb0f8ec6d-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-8ed9aa14c1-in-f0e2e612/2026.11.25/attempts/shard-0000.parquet",
+"size": 13867,
+"sha256": "de657b5f5678177b1c1bacc19d4c38d60b5b354cb17193c6f71bcdd251d06833"
+},
+{
+"path": "mochi-loop-judge-control-8ed9aa14c1-in-f0e2e612/2026.11.25/manifest.json",
+"size": 2256,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-8ed9aa14c1-in-f0e2e612/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26732,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-8ed9aa14c1-in-f0e2e612/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a130deb5c6-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 13332,
+"sha256": "3a9bc0d198ec79b9ee6a3dbce99433da52709b3851ce0d732bbd42eee105e48a"
+},
+{
+"path": "mochi-loop-judge-control-a130deb5c6-in-4225cbff/2026.11.25/manifest.json",
+"size": 16153,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a130deb5c6-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26730,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a130deb5c6-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a130deb5c6-in-4225cbff/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 26744577,
+"sha256": "66e81c928c5c1cd40a521f7d3eddb2de29dcac72fee0b61d121f4e54399f1359"
+},
+{
+"path": "mochi-loop-judge-control-a130deb5c6-in-4225cbff/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 50305046,
+"sha256": "c6c47f1a266afd6b62f873613903211d78d42e9615128da1d94acaec5455933a"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/attempts/shard-0000.parquet",
+"size": 13340,
+"sha256": "1d443d466ea4351bca6061b4d74ec9127ce1659c619ce3d435bab81409028d7e"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/manifest.json",
+"size": 25480,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26730,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 103154337,
+"sha256": "27ec9d77f351a43fc4f228b6e69fda6e9495cf170011d7c1963d239c6bcff5ea"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 97395825,
+"sha256": "641ed74f71bfe0d5cc462b379c59e6f67698f4b53e47153bd00e8c15a1d12bae"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 92208678,
+"sha256": "b9ecdad10e5e26f3b2d9227152e0a0d68b0ebe26f73f6d7937806d97c0a39a85"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 88515054,
+"sha256": "e62c1e481d13f9ad99dcf3f20bd554052c09800d97cbd0c2618508eef0b748a5"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 85142214,
+"sha256": "3985ed70388a7e2d19d5e91970ece1258b93c953c0fdfd7de4d1407a5345e751"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 88497101,
+"sha256": "9b3396432328b2032fc4ab786d0a28eb06c787927fe08d81e1ceb30f0adcb582"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 88991942,
+"sha256": "1c115fe64e601d4ee50c0f0faa8f2288f3cbc7e68057ea2f1f16b22e888d73e5"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 87995816,
+"sha256": "3c7ca36cc21bd215ea2ca7a14fd5fa72ac2f0ab7846c44264cac61e5945ee64d"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 88562756,
+"sha256": "cb972df59d64ccf92cb7225d0ccfdf55f6a823e769ad77a35de4066d96e5e5a9"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 85120261,
+"sha256": "3911eebb11c99c7a785e726b3922cb4c63ec15cee37353c946045f77e44dd2b9"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 76909591,
+"sha256": "031f793be97437d448d47eeafae9754bb787b0006a5e35341b4426dc91204849"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 83420943,
+"sha256": "de8cf55134e3a194b386fe9d707bd74c0ff29fe0c0fb1634297ee405f7fb3fd3"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 86643185,
+"sha256": "e3ed792ee6fc9874e2e8d29e0efa26c1500058ea7ff300e031bc24b6b428e716"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0012.parquet",
+"size": 84475598,
+"sha256": "15a25514ddc6b0076dfda59dcb95bebea93dff1f162dc6d8006b17dbadef0d54"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0013.parquet",
+"size": 88204512,
+"sha256": "2313e156d38dcf71b6ab72d812e54d6d522b5d2261323a5886d147447b64a596"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0014.parquet",
+"size": 86884715,
+"sha256": "c7bfdaaade308675db9862216b9193eb97a541a10de67096f76e2650f9f5fb29"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0015.parquet",
+"size": 81192753,
+"sha256": "9c5f0c9a23ef9574f1dc221c572f9dccb06afb22d1f44f953b3d45c7bdbe22d8"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0016.parquet",
+"size": 85254866,
+"sha256": "2f7ac14bab010eb1585e856793a08ca522280c191020c6d5d04a98ad91404447"
+},
+{
+"path": "mochi-loop-judge-control-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0017.parquet",
+"size": 85197253,
+"sha256": "e81fea20a5d421e96d64cba0fcc30ff8862c6c7c6400c65f5f1ee8e4f8483515"
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14221,
+"sha256": "cc2ae5cca2c6aa5080f614a1bb93a1e7ec3f1d0700336dcf657b4f63598283e2"
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 11321,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27578,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 1814787,
+"sha256": "7cfd87535c8bfce97704f69eff3a0db623d3bfb61b6bf523c524aa2bf302cf74"
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 80457460,
+"sha256": "efd7728f4e8c7ee09449a1bcfab6e467c921f65640855d93414c21ea7075f805"
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 70054979,
+"sha256": "0e9692b97a2175f5c20d0bf9435fba55dbb14e26f0df49f2f85bf3be7541da1a"
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 77883080,
+"sha256": "dfa85fe03c97316e32d12b80999a63b6748a8adfbd7cfa890da199924dfc3626"
+},
+{
+"path": "mochi-loop-judge-control-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 2214601,
+"sha256": "3172739eac8479edcd09305d166c9e9cceea9ea3811aea4e8a0beed311df67e8"
+},
+{
+"path": "mochi-loop-judge-control-b17a77d436-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14194,
+"sha256": "6e76ab4ac2b9faebcd41ef369ab44396427c00480e18d106eb1e8a371e06b637"
+},
+{
+"path": "mochi-loop-judge-control-b17a77d436-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 7730,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b17a77d436-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27578,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b17a77d436-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b17a77d436-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 3814050,
+"sha256": "d58f9de6c42003a22e7b5bf185d0cc92e7320fc53ff4067c377b8cad57f6c40c"
+},
+{
+"path": "mochi-loop-judge-control-b17a77d436-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 63768135,
+"sha256": "f7bea2c35a6425ec9ec1e8ca62c97c70f2452388f3704d68ed3cbb090a811de5"
+},
+{
+"path": "mochi-loop-judge-control-b17a77d436-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 31308476,
+"sha256": "a3caf3626aa320d0296913d1b3f52a9ed5453212ddefb5c4c1a54538cd35fa2e"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 13807,
+"sha256": "27c6160ca23d9c9826585ecc9081fd1a1d1a19efd6bd40421a75cf8ece7b035b"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 13202,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27757,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 1912981,
+"sha256": "0eb2c2a8d82e89b0d83fabcd04cbfd06fb1b82565275e77fc81b770118f25555"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 85226983,
+"sha256": "71c089a2cc0c336f1b473583ec18485635f398a67672e2b9dc3678e9976565aa"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 80696474,
+"sha256": "95c0064a1e0ae7ea65bfc70d169d666950400675d19bfc0e6ff5dcabbd4dd2c5"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 83888167,
+"sha256": "c15da7d1ed20f8a0b3371f74f1e2b3ea5262821bb5f6984bf5cdddf95ffa3c84"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 80767222,
+"sha256": "75d1ec7bba2b1851dcaaa455d2ba5d7375f28da429b37fb774a16beab0ba71aa"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 79446947,
+"sha256": "89b586eed8e323beced3f807f65b109fec8c86ff7bd334128dbf9e847d9adf4f"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 79415003,
+"sha256": "1ae7f88154100b689d73d7c56a7b8c31c07974daa52891f84870ef2889ff656d"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 83524747,
+"sha256": "6c071c1da7dae10670e6ce3b93eccc9edf8f9ea55ca3cd893e423acc3c4e6886"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 73910834,
+"sha256": "dc34dca2a4a75a126f39388231fda7dd6efa64a00f64f5997487ca0d71084f4d"
+},
+{
+"path": "mochi-loop-judge-control-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 15705714,
+"sha256": "7eb2cd826b42461e20233c2e35539fd1f80d999203cb9e1ecc39d5caefd58936"
+},
+{
+"path": "mochi-loop-judge-control-b8b7b2190b-in-8a40ab89/2026.11.25/attempts/shard-0000.parquet",
+"size": 13947,
+"sha256": "84d5ea00dc7dcc9386ecae5e80ef40126b863c8e5f343f8c2b041fa3884efc80"
+},
+{
+"path": "mochi-loop-judge-control-b8b7b2190b-in-8a40ab89/2026.11.25/manifest.json",
+"size": 10088,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b8b7b2190b-in-8a40ab89/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26994,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b8b7b2190b-in-8a40ab89/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b8b7b2190b-in-8a40ab89/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 10801287,
+"sha256": "1f2f183b1cc77412d729275c1740ad756f06f65b6ae6f43792b018e354792c2f"
+},
+{
+"path": "mochi-loop-judge-control-b8b7b2190b-in-8a40ab89/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 70409720,
+"sha256": "a4a8863b29629e19ecbe5e1c6f19c5eabe288fcd982ea09b273704b3f7a58416"
+},
+{
+"path": "mochi-loop-judge-control-b8b7b2190b-in-8a40ab89/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 54366623,
+"sha256": "3ffdd855fc4662e5722e78d4ece616c979ba394b81f95acb98a54d6a5c357cce"
+},
+{
+"path": "mochi-loop-judge-control-b9cbdc6034-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14270,
+"sha256": "29fbb66f672192b05c1658bac614409bb7ce84802b88b887a834b44f1f84ea9b"
+},
+{
+"path": "mochi-loop-judge-control-b9cbdc6034-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 2053,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b9cbdc6034-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27757,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-b9cbdc6034-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 13784,
+"sha256": "a320319a390916b6ed84ab76a3c84d002be76a909a33179fb9f7dc16c9ffffed"
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/manifest.json",
+"size": 10202,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26778,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 11198973,
+"sha256": "79e33199b06da8bff1cb6f6c6f654980c84144307c211771672a7b2ce3561ddb"
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 68207888,
+"sha256": "f1849290c5ad65b939f1c8c90d3efe698df83f45dcb8f2a4b67b1d21cc7135a5"
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 66051719,
+"sha256": "52a70eba88efd3b3a50e6e51e7e01efa595e7b62d6cc327f0c9645a1d38e5cd4"
+},
+{
+"path": "mochi-loop-judge-control-c3a8497cee-in-4225cbff/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 27089569,
+"sha256": "ff1d4840128e4087dc057bb17562e9b8652160260431881a0c9353a07b1bd434"
+},
+{
+"path": "mochi-loop-judge-control-ee146c2993-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14257,
+"sha256": "bbc814a1be0b1be6f695b0f42168968789dd536860b11b2e6b5ead76eb3bb8dc"
+},
+{
+"path": "mochi-loop-judge-control-ee146c2993-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 2030,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-ee146c2993-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27578,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-ee146c2993-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-f94519db18-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 13809,
+"sha256": "383be50a1810bf33e47825d6904a4b3346893274e66f3faa77302ae242d4fee1"
+},
+{
+"path": "mochi-loop-judge-control-f94519db18-in-4225cbff/2026.11.25/manifest.json",
+"size": 2256,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-f94519db18-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26730,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-control-f94519db18-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 352,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-2c41083bd0-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 12286,
+"sha256": "12d8c103f04da77def83295419c3d7d5545fa5cb368c20a889c213ce03563ca4"
+},
+{
+"path": "mochi-loop-judge-treatment-2c41083bd0-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 1247,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-2c41083bd0-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3180ab3da3-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 15519,
+"sha256": "d333e3d5ab548359ac7ca5ee16cd20cda4ca68ebf828022061fadd2713d3bf42"
+},
+{
+"path": "mochi-loop-judge-treatment-3180ab3da3-in-4225cbff/2026.11.25/manifest.json",
+"size": 2808,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3180ab3da3-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27291,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3180ab3da3-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 13825,
+"sha256": "431211cbec3471f0f42f472e7751718005f157015a0246d835a2237b3eba8443"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 17074659,
+"sha256": "d8fb584fe4ccb9f5c29e7a27afd7af4e959cb6544c2dc2c21be0ddbad0ef7436"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 20268,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 28027,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 2664136,
+"sha256": "6d1e2a036b92e4ae76066cc76972b6e1ecf0e4d473be5e95c7400591b27c1c0a"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 80204069,
+"sha256": "ac87f12bf37b474c71478dc9a1552e12bff87117a5d2e29168942583875782e5"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 70567255,
+"sha256": "de9fe4aa75a40052c7a0a57eaa68d0e72d5449386f6da1ba9f65da08d774bee4"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 78964252,
+"sha256": "865f997527eb41164995937a1f0d7ebd518a47d796e8cc05eb5b9815aeaeaa26"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 86148247,
+"sha256": "f49a62c60d9b6f1e2dc741d67805e5338d6cb17197ef283c3554e65ae78b5c9a"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 93959710,
+"sha256": "56c171a2963c130d0a638a8f8d9b1d83ed4c5c443d421c8d0dffa7ec4c968e91"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 89743545,
+"sha256": "258bd8b1937073e58c7040dd748495233d199175ea8e6e84a331b9a39718614e"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 74368288,
+"sha256": "aa078491d2af85cae5cb76b9db0d8bc4faa5d8a1e3b4bec8c9710d6e917f0dda"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 87084328,
+"sha256": "f79ce706449ddd9a19a7e7f41edd8adb8c98097964102317c8dd0fc21945aba9"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 86592787,
+"sha256": "3db18f9be3c82e87a593a1f03a7bec310ba9386c763a6bb2723d1be81b43b85a"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 84318674,
+"sha256": "9b539ff54c42b780266f04a01e353ea1e85dfdec9ce2582eb9348f0a8cd13307"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 85761528,
+"sha256": "fb08fe63e2bbec47308956d509e874f4748006a80875d9cb7a21583d17ef260c"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 79424893,
+"sha256": "2138a64af07edf28b8f2ef470005a36093408b318d63abedcce4eef544a540bb"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0012.parquet",
+"size": 80607870,
+"sha256": "003c62f47b7e69127536052cc9acee3f70744ecbee7958b6d940a6b3f87f549e"
+},
+{
+"path": "mochi-loop-judge-treatment-3fd5cf3c23-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0013.parquet",
+"size": 36012334,
+"sha256": "faa3a5314c0e034090b9d200ad800d8291ca4eef91d9e57e7a76c06aa67ad5ac"
+},
+{
+"path": "mochi-loop-judge-treatment-4082f1e431-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 11809,
+"sha256": "0d0d31b8d804df19e23d4f0476cc3aaf7474c7d68deaa2224fd88f8b4a63df1b"
+},
+{
+"path": "mochi-loop-judge-treatment-4082f1e431-in-4225cbff/2026.11.25/manifest.json",
+"size": 1452,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-4082f1e431-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14278,
+"sha256": "8e32a52e9eb9dea6fc31c926565dd4bc78c55f593429aeab642fe1a582bd447f"
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/judge-traces/manifest.json",
+"size": 600,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 100009,
+"sha256": "260aa8c3763aaab74843c1b13665fac7d10d0555bc70d89df293b28d008b151a"
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 5698,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27889,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 73043,
+"sha256": "2ef35a13467dc8dd3964cd5b47930ede2ff2156927f737312d7b5ce3d9abb5fa"
+},
+{
+"path": "mochi-loop-judge-treatment-48dc8573c3-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 8219379,
+"sha256": "56c3fe6bafc36653fa3d7f01bf0b31685c8d02f6cbd1f2543791b4480ecb07be"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14238,
+"sha256": "4b473221e365e725c0a7eb6a55aad98138fc25b32cdce3f0808e1e92dcc39ebe"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 11767805,
+"sha256": "6c85ed9194b60b6e2344ff0d0e7931719fb35ad6bb3414a4f4a7c584c7f4673f"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 26215,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27889,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 3676947,
+"sha256": "196cbf81ee4287fcd90f96418bd71bc29a206bf55ea18a8d00853c5ebdec36bb"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 71628855,
+"sha256": "6f14bc470cafdd56b02edd6ffbc6d3db1bb6b13cee9887e6cf9addfb08ed2f02"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 69393127,
+"sha256": "ccedc69d32abd1dcbdaa5aaa3de3e58b720f7ec2ffc1aaf586e1128edda02205"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 77913559,
+"sha256": "17e6aeff325c4d4544ab5f538c4e1b3244dd1f4d1c3b6a277f2281497ffd8d8e"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 75709825,
+"sha256": "a740a8d269026eb54b7c3936f63be6f21e5c2f9ad5f67df11f81e9602e311277"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 70576059,
+"sha256": "ddd504999913da9a8385f1de024daee30c4f20434048f6ec5800966f6caf901c"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 79923330,
+"sha256": "a9d7b3d61fdc4932f9980198c2e6075d3ac553225285a3b6d7ccd8f28ba6342b"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 81687039,
+"sha256": "c2b0419b114794cc0745692c7d9c5dfa6008f7134109e8a201ad0b343b28f3e2"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 74161880,
+"sha256": "d6d83c9a68d5a6ae4b90fdaab78b3af28e8c6d967dd455bb19fb1deb4361061e"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 82657162,
+"sha256": "c4ff6868c4aedac34fc723df7706357138aa59a9c6a7ee748c6d223149b24203"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 77786553,
+"sha256": "ae298ded6e31ba0c75adf649c3935e6134be3e37f84b492af6cba82d232a9421"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 73718875,
+"sha256": "dfe925dddbaafb3d31be95195901724792d0b8d47870117cbfc16dc8b0d4a43c"
+},
+{
+"path": "mochi-loop-judge-treatment-656b0b52c7-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 58490268,
+"sha256": "fb49f818ad0cea044bcd661ebdf6c70bb3284c52daf84695a4ed6b32b7e1834f"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/attempts/shard-0000.parquet",
+"size": 13889,
+"sha256": "009d9cd51ff87bfd7cfe8bc2d7062ef51278f142b65fa7fc08ada95e4cb71509"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/judge-traces/manifest.json",
+"size": 727,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 37999221,
+"sha256": "0e48a1e18bc9ed758e1f96e1a23532392ddc0c064e602caf0ab895698df91aa2"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/judge-traces/shard-0001.parquet",
+"size": 38796437,
+"sha256": "685b92730399c194f3a8ec6b00e410947c133e525e72ace1c2b8343ef33ddac3"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/judge-traces/shard-0002.parquet",
+"size": 10792482,
+"sha256": "9046a551fd789e61dc4f8c5552a3471335716b06d8ea9b12765c4ca93511bd26"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/manifest.json",
+"size": 13185,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27068,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 53690183,
+"sha256": "ca0521cb1d1c4aefdd9c05063fd21130a032de424e82f86468939b74fe818a59"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 75822552,
+"sha256": "78329690ec8d8af94c506602dfe344930e549290eb69f7575154ffae873489ac"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 84235386,
+"sha256": "573dcd13c33a1ad4d371469fb499a3da9d3421cb55628baf5e76a4180c857976"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 91923099,
+"sha256": "1f1769582e7a30228a992d7b95c05a0eb9ad178dd3b65bcff95fea07613d5637"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 74041097,
+"sha256": "a11daad0efaf87aac2a8ac49ace37d36be50f0c12c2f5683e3366fa0d69487de"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 75655656,
+"sha256": "82dce06720806e5f46bc9933dc6db299cac0ec35bb24792f92e07dbbad0900de"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 79027240,
+"sha256": "f21450d44a43c898e65fafd7a48389988bddd251632e970d74f44f6c5d9f0a6b"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 80321045,
+"sha256": "103de9b1dc54f352d9228675d1c1590f5cb9b6af14a015544887ccf65309cdeb"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 76849892,
+"sha256": "2c4e15382506333a75442c94d2461457c05f440c7df429d89da113d6170304e0"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 75632023,
+"sha256": "1e8a0be9a201d413a5066c759d749a5d8a58686bae10d4b76db52c89ccac468c"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 79115542,
+"sha256": "a889244d68ec6a05c890eb5fd64ea40823bfb00413068d061c810bfdcf662583"
+},
+{
+"path": "mochi-loop-judge-treatment-6db8a250d3-in-f0e2e612/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 81412439,
+"sha256": "4d4c099283ced83969169b6df2f99113963d1b958457ced831ec265f45b51c2d"
+},
+{
+"path": "mochi-loop-judge-treatment-71cc237625-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14260,
+"sha256": "21f13ddf48f854de75effc64b36cb4bbc9eb890fa42c57cfc26778d0579fcbd6"
+},
+{
+"path": "mochi-loop-judge-treatment-71cc237625-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 1994,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-71cc237625-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27848,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-71cc237625-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 16293,
+"sha256": "95ab1e239fb37d4409570a04f71f369407e505fcdfc4653945355d562eb5a50e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/judge-traces/manifest.json",
+"size": 708,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 72849445,
+"sha256": "22a136dfb08ae87139fc1682fca7fd8c81ad7e060f329a8a3625583f3a14a2bc"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/judge-traces/shard-0001.parquet",
+"size": 77508670,
+"sha256": "cf60221b68926017f0c7c28349850ee976243d5257e0c6eb7656f3e92affc60d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/judge-traces/shard-0002.parquet",
+"size": 74562489,
+"sha256": "34feeed90bf9a5e089eb126567e46211de836a71d1eb4f40457c1d86aee0880c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 145221,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/.artifact.json",
+"size": 27069,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/calibforge/pass-rate-by-family.json",
+"size": 4228,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/calibforge/sample.jsonl",
+"size": 5537824,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/calibforge/source-map.json",
+"size": 9778,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/calibforge/summary.json",
+"size": 1209,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/polaris/sample.jsonl",
+"size": 4300279,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/reasoning_gym/sample.jsonl",
+"size": 130432,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/reasoning_gym/summary.json",
+"size": 1379,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/failure-attribution/saturation/saturation.json",
+"size": 29475,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 28065,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/provenance/terminal.json",
+"size": 42116,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 32104444,
+"sha256": "ced2ac90acb3bd8739f5623cd5c0e2793a2eaa94e0c5e0a0bf95a64adb6ada01"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 98622289,
+"sha256": "f0dee5d34317bcc97ccb48969d698ad2955e5774402d7feeac48a20a699e4c01"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 101471019,
+"sha256": "0a412d785248216221ea48c36058f886909871a00e61255f9d5f21d68eb3715e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 98002029,
+"sha256": "32e47a2b9ba4f8db534a4d2dd93b13a10dd11d09affca30394c1b6b5a5d776be"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 96665925,
+"sha256": "3a3394cd38f630cecc5cbda3168eceb1de81ce283de94f333f3edec9c123f844"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 92558860,
+"sha256": "cffc182276716404555bf117e2a9f2f59e3a85bf00b0ae1571ac2452a710fa1d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 104258133,
+"sha256": "6ee866bdb7948a4377aeb72aff64e9f42bf1e6fcf8e7521003bef418cd028a10"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 98358745,
+"sha256": "94f9a44a8d6833067d3544f7323550a20999e3d71f32b8173c9f32a32ee672f2"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 98866501,
+"sha256": "790bc628d50e4c7611c2706dd249c753112d9c31bff5fa2408bcced1d460aab2"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 96868754,
+"sha256": "50a06fb4f0b6e156b39603354d03bdaab956df52c80f5578cd4c9a3c2a6ad942"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 100704988,
+"sha256": "d332f1909b02e00e948aac137f22b5b487fa7c45ed798cd28c7863239325314e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 91699528,
+"sha256": "8b7fc715ae13951c424a45a6b68bad2ccf6ee532a8d26c368ac9fca629715786"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 93666536,
+"sha256": "6b993215f1968d790b209307007d56b6a05465a8bf9e03f24a67823b7462919d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0012.parquet",
+"size": 99641505,
+"sha256": "b77c555c571820a1b7bda7a8842a4a11c53eeb2dac445f26f51b1cfb9584fb28"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0013.parquet",
+"size": 96260923,
+"sha256": "6d5a2780499b645d3a1cac545af8e39557ab73190b022aca233dd6e683933bbe"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0014.parquet",
+"size": 93192646,
+"sha256": "5f7f5f53df293dae956fc9fbb792cd5c87bf3b9ee6cd327e75b1442ac85ab0c5"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0015.parquet",
+"size": 97160454,
+"sha256": "b33d2cc97f8ac096b2dbc1cbd63d71441e7374f4022ee9350c427c92d91d3ba9"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0016.parquet",
+"size": 99297065,
+"sha256": "e1c6a4c11e935ab1e3873dc3353e4403a3309f9a09c1505259ab11767a8669e3"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0017.parquet",
+"size": 94341183,
+"sha256": "54b69c347887469cea5657a870001c486f282997c3275812a5e8b50d96b7fa3a"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0018.parquet",
+"size": 105087406,
+"sha256": "89d2712808d54bb13250e7fc86ae765e795e32c420fc5a7fe35a9901be11c26d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0019.parquet",
+"size": 92694849,
+"sha256": "04654c2430d652c03753ce53607794597dfbd3d1b65b98f16db30f1b64afd166"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0020.parquet",
+"size": 99633476,
+"sha256": "1be80e7d84744f211a3d37fa4f8ed00b8c56858c27de0d12ffdd5d0656918b36"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0021.parquet",
+"size": 99513083,
+"sha256": "4cc94aa5acd00f6c0928ac0d630d8b7065d42f29b60d69d06778caaf79567fc0"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0022.parquet",
+"size": 97035241,
+"sha256": "19dd23ad11aa8e591e04fc5e07d1f946c73d853dd9ef8aeb0c15d223230664c1"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0023.parquet",
+"size": 94917900,
+"sha256": "14da4a0859c20634a0b2b968534296f728a700b8cce357d574d3ecda91f3d9b3"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0024.parquet",
+"size": 99901008,
+"sha256": "f5ffe7f6ca183c56cd157027461cc6f2737df6d7f6ca4a47dcfa1b399dcc85e2"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0025.parquet",
+"size": 93352472,
+"sha256": "4542d8fff093677e2edf3213230e28e29bbb145ffa996be33eb68df79d625109"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0026.parquet",
+"size": 110051483,
+"sha256": "cc5769b42e6e6e4f76dc7d905cb336e2ee380c75a6b06c977c4bdc952675b34d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0027.parquet",
+"size": 98332342,
+"sha256": "f24e56c9e8566c8b3d72850a5880ae62af7d858a12605d14dc539ed71423ab19"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0028.parquet",
+"size": 91419158,
+"sha256": "e4b1e6556bccf12ed63dc4ecd8f33aa08797170605727353c13d56f340f53b72"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0029.parquet",
+"size": 100725476,
+"sha256": "1fc443d1390b90b23825c679a092ff39ba527dc600f7fddecef93d91fd407abb"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0030.parquet",
+"size": 92694902,
+"sha256": "abfa78cb471ab6869a366c73bc2d0a52adc0a41533e28e9ca068cdbb2a5b3ade"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0031.parquet",
+"size": 96029935,
+"sha256": "04d5a25177297d6146c53fd548f865ba5c7120953a645a957d6861c41a802d1c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0032.parquet",
+"size": 101751659,
+"sha256": "99bd1541eef1345183852dbfaef774911d315c071cc4b9d423b7c6795181c794"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0033.parquet",
+"size": 95321703,
+"sha256": "af0da83c2f0998827422c22192f625bbdb83ec98188ed0e87c1a5239e38f9fc2"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0034.parquet",
+"size": 95030954,
+"sha256": "bc757c312f73ce942089a0a3d05eb4e7bc557eeedc9581c00ce399a5ea234744"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0035.parquet",
+"size": 90008549,
+"sha256": "a5479674fe074d891698846472357fe967c55c2516dba3a40fe064f3a39d1fc5"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0036.parquet",
+"size": 103940364,
+"sha256": "a380c72f78cf38c0d0843933e246768a8cc7779f31dded00507eccbb1667003a"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0037.parquet",
+"size": 94198530,
+"sha256": "78d90db311029504ca9d3e64f2e9fec4a16224cfe9b244980be5c5c397e86343"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0038.parquet",
+"size": 103254753,
+"sha256": "4e534639ca6c023d926184a37aa43b7cc682b78af2be7b895188fc6e101b5fbe"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0039.parquet",
+"size": 103840851,
+"sha256": "364f4fd64ce749de59f5b1294ccc5853631cc24473ce993dc8d32be7ab86c288"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0040.parquet",
+"size": 97228015,
+"sha256": "f82cb6ea2a80c24c97e70efc42b90a7c593a25aa2f6d43fafc4be7ded319f50f"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0041.parquet",
+"size": 96535031,
+"sha256": "3ac2c2d05a54292189acccc93fb2e85eecc22e5bf4231a21bca20b0d8b12a940"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0042.parquet",
+"size": 89887592,
+"sha256": "796d49b27fc8497ff93bc40966dc7478a94cf7380ac38a825018248c7d7df2d7"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0043.parquet",
+"size": 95667162,
+"sha256": "e070556a69ee5b958ae83a432606bac786469f6d496be8e4344c183888c5b367"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0044.parquet",
+"size": 100979815,
+"sha256": "e4388e8a131c4fffe0ce16cc5264a73e42d216113ab037343507570e5aa9f908"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0045.parquet",
+"size": 99963546,
+"sha256": "09dd21abcd033bc82f1841e8741a2588fce5a082c9362987e843d6f9005f4dc2"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0046.parquet",
+"size": 90715101,
+"sha256": "87a8c38b98ca5be8c84b55fe0c2811feef3bcb3c178747169f6880513ea61ccc"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0047.parquet",
+"size": 91150536,
+"sha256": "69db041a5f9874019d9ed66c4feb089e7e794a992b270b0aa7126746543cc3b7"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0048.parquet",
+"size": 100380866,
+"sha256": "88b2637f74e843b958b8072e8cceb712e9063912f0051b67b489c74d69dc2ef3"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0049.parquet",
+"size": 92221926,
+"sha256": "1d18099f9f62f3ec7a46a5b348c975ff5397fb4146167946dfd657df02bed989"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0050.parquet",
+"size": 98707247,
+"sha256": "e7e0d7a72066eec219d4581a8d8de1886cd3a63317e5be107c39b804556e9e56"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0051.parquet",
+"size": 101318216,
+"sha256": "11bf920287a113a37278d10886289c0d7c8563f91439a13e8e9a97019278f9ab"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0052.parquet",
+"size": 99261197,
+"sha256": "7ca346d877a4692be8c88f815e11faf17046dfab9d3fcbfc6d193643bdb5acac"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0053.parquet",
+"size": 93746303,
+"sha256": "403b46264b148922539a999de5139cfd8c0b038eda8906526305d7bb685f5f95"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0054.parquet",
+"size": 97709107,
+"sha256": "c6a0544a49869e73e3ee02bd23f841df0d172b98caa95e9c0880c24ae26ac5c3"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0055.parquet",
+"size": 98834890,
+"sha256": "0c7dcd0bb3eaea47b816ef9e0d44af6e4a07310437b53d35a2b31c1fdeefa608"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0056.parquet",
+"size": 107263604,
+"sha256": "bd99f98f901bcb9a860665621d132d0b9f7dbaa410463b547b1d16aa41c9ce2d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0057.parquet",
+"size": 90331507,
+"sha256": "3ab195418221d05e253c416197e00f546015036b5674a4cef7941db78203d470"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0058.parquet",
+"size": 96089347,
+"sha256": "17b2eb6b40e1901b79ec2a7d39dca12ce1b8d5a7fa2a927e82a7bd5f548bc479"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0059.parquet",
+"size": 100410216,
+"sha256": "801c5b43ba949791b73df321469cebb646a6cca0312c5ab9dbbfe991eca6db7b"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0060.parquet",
+"size": 96214094,
+"sha256": "f6b4718a00251de9f5f5b94f0afc885aa192d5362b34a0c798794e7b052c62be"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0061.parquet",
+"size": 101032912,
+"sha256": "61db741c44452926f57b997c7e407aef4bd2d2e6037793fa052700bbcb94895e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0062.parquet",
+"size": 95124578,
+"sha256": "0efa1371bf058f3506063f9b6470eb1ff64b1acfc4d75df05cb965c99f932131"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0063.parquet",
+"size": 100981489,
+"sha256": "a08f0000a39afd75eeb8fd1a77b168c9743555cac463d01e6cc8bf514dc34925"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0064.parquet",
+"size": 95887743,
+"sha256": "acfa617603ac8522ab125074eee0d2b875fc5cc97262ef410b755efa781934ea"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0065.parquet",
+"size": 93427712,
+"sha256": "6a4a6e2b21c24e0ef2516ac693c24ecc8af3ad32af69e46a0ed8af7c44c0e73e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0066.parquet",
+"size": 87570015,
+"sha256": "0716dad8004f65289d0ffcbcb1ad772be1fdd213fee9326cef6cff6c3a4ca945"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0067.parquet",
+"size": 96195128,
+"sha256": "29c546b9a93ddce367b510f7b652b28e91891a61c1a57e281cc19897aaeb1c53"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0068.parquet",
+"size": 99301928,
+"sha256": "80a857cb9b0f0a94bfe2d871fd6e78b650a67f14889fc55b13d37e6752f3ad6e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0069.parquet",
+"size": 95629596,
+"sha256": "75f28047ec6f0785a390b99b98c805117a2c8b985aa0c6c0e4d6756ee3af1fee"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0070.parquet",
+"size": 98774569,
+"sha256": "4ab25db249dcd6c483475854a972a7c96060e012902acc32b03898715d761427"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0071.parquet",
+"size": 101563589,
+"sha256": "ed9cdf4bb8b3ed3b443af970a55f42df14ca06369394958976cedd98901f7aa4"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0072.parquet",
+"size": 96000583,
+"sha256": "7c641d4c73a3a31fa739bc6eea1bb0f4a3f403ef66d9253572003a8e0392eaec"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0073.parquet",
+"size": 98241534,
+"sha256": "55ef037f0092c6024aaae57dbe040c3ba869e1dcda1ad484716e48f65a218d0a"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0074.parquet",
+"size": 96585491,
+"sha256": "76c082491a093dd31c0e2ab4f56e2b51c3f2cb6cc520d03ec92faf86e7e30513"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0075.parquet",
+"size": 97085924,
+"sha256": "9d01c3299c01708e5aaee8e2b5d61d9be02ee833e8491ad54371e047dd2e2e3d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0076.parquet",
+"size": 98221175,
+"sha256": "13e0d8c84d434aa9781d1a7070162289d0e1f0711d8b5be1622777680209a786"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0077.parquet",
+"size": 106609769,
+"sha256": "84407f99a70c32d1de0d66f8f4ffe5dcb519c0348d6e7161f4b2b66fc031a34e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0078.parquet",
+"size": 95855637,
+"sha256": "2deb71faa30728ce5feb8b8466f96d6b8fdffc41799bd78a54353d74822c9f37"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0079.parquet",
+"size": 103439622,
+"sha256": "affb200e50fd1937889ae81909660a633d065fb71fc46145730d77ca4948b3cf"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0080.parquet",
+"size": 99464138,
+"sha256": "3a218499cdf7d34417a633dde3d09cd00b447013ce143015cefab589aac0221e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0081.parquet",
+"size": 96129688,
+"sha256": "3c2ac665ffca5ec7f203b746e1e310474a1a7b31af127a9b484f4240e8210493"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0082.parquet",
+"size": 107261626,
+"sha256": "b809cbcf51a9e6362145106a726b799f618139d0f8377ebb2d5f6ae147bbfdd6"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0083.parquet",
+"size": 99034144,
+"sha256": "92441691821feec86d72c48f79d3f558feb7344d16c3d0154c95209a3775b67b"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0084.parquet",
+"size": 100807700,
+"sha256": "a3649bb1019dc9335e45c1d9fe23780509bf0868dbf45463bd1e96151902be5b"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0085.parquet",
+"size": 94366976,
+"sha256": "6314ae429bd814e02b366da511db7b3f59e5e78a690daee9080afd07a86db468"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0086.parquet",
+"size": 86169301,
+"sha256": "c672b3e98c33f8c73892dd62ad72ed0c323fd476b0f0bc7bc4b9d99fa02a414c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0087.parquet",
+"size": 94968194,
+"sha256": "09f02ded7c2d9764d81ef9d111f25c4081233d5974fcbff5d38b21018bbc1a90"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0088.parquet",
+"size": 96798123,
+"sha256": "67a84e3a5f0e3dac5eca51a688272595c710b4be94ce78926318f23b7e7c7797"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0089.parquet",
+"size": 94193279,
+"sha256": "70c660a6154be7b805f6d19aed4707c39d6359a8487b3aef5fc6e60f2d6ddb12"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0090.parquet",
+"size": 101992923,
+"sha256": "78af71b16aa9dd0ebd56838ff94590b8df279f4cc88d768adfbe2d29596021f2"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0091.parquet",
+"size": 102776195,
+"sha256": "7e093cb58218be7d3babcb0310b3a031043a99642f6883a6f81712235d296a19"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0092.parquet",
+"size": 92143742,
+"sha256": "8fca8f42ea091ce3f6fdbfe1e067536d90261e3f9a064a82d70e932387d8b166"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0093.parquet",
+"size": 102997461,
+"sha256": "6eed409a588cb37a902e7ed72e9debfb7a5bec996407234b356e0227fbe5fa64"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0094.parquet",
+"size": 102193137,
+"sha256": "31ac585703bbba37a287b780450d91c14321418933187785333da8e7ff0f6065"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0095.parquet",
+"size": 102845940,
+"sha256": "a3e1fc56e1733ab6898ce261d00e628d7b3a6f7ede8f02f92fa2836e40bc8018"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0096.parquet",
+"size": 88762261,
+"sha256": "6c16d86bb08c4883cc5998440d9df334377428c38a7e1ee064d970f0da64c051"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0097.parquet",
+"size": 101198928,
+"sha256": "ba75db80d77028d2bbd8278c85165714cd1476a6f46cbbbad9c65269ccf35724"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0098.parquet",
+"size": 100956119,
+"sha256": "9364970e6235fb6958a3a7da2c14d5fb6d41951c91b74359400b5ccedfc02de0"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0099.parquet",
+"size": 95888915,
+"sha256": "f2990b24104d7904d8e019ce4cdf93cf36c81783ef572b02d88d97e318738c4c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0100.parquet",
+"size": 100861812,
+"sha256": "37c94e98a3f39a1626ee97628d0b8b8e4e975a378e566a5e1142eb4eb8797f53"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0101.parquet",
+"size": 99667483,
+"sha256": "13e0404c917915f93025ffe65b5ef4ac942de3cc09f176be22fdfc74342b4945"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0102.parquet",
+"size": 102172038,
+"sha256": "27b7eaf23747cbc0a7cb36f199b354afbf50bf9207037bda37cd4376db82bf78"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0103.parquet",
+"size": 99229005,
+"sha256": "c2e0fff0000b023256c3ccf8881e6c60ba51f6490cdc727e45dace658b8fcc39"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0104.parquet",
+"size": 97651259,
+"sha256": "a11d5372b0d4565c7a44a3ba77ab0ba13abb44ef823aad411494056000bad3ab"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0105.parquet",
+"size": 95322059,
+"sha256": "0b088d0ee81d6b98e3506a517e41ce9d32c5372579ca928057cf64cf1a907740"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0106.parquet",
+"size": 93846535,
+"sha256": "f4c2f622615f5f86d41bd846f1380c74fd2000f87fef9ddf8fe9db7383222a27"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0107.parquet",
+"size": 93058989,
+"sha256": "0b7789d5ef66a8f9006e02773a456cb79d7a9ebad68be8d3da4eeb361f44186c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0108.parquet",
+"size": 95952101,
+"sha256": "17eb686ad46e4a2d24d725c6cea7f4c6db021ca920771270f47a11542f00165d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0109.parquet",
+"size": 94557216,
+"sha256": "e8c3b68909bcd5117392ff6247117a601ef1dd5c2b48dac90e20348c9de4d3b3"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0110.parquet",
+"size": 101194325,
+"sha256": "1c3ceb4a8a184c6077db22778e25bf7519852b9ab3118f3c5de67fbf9cd6ab62"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0111.parquet",
+"size": 103825197,
+"sha256": "f86b8374afcd0ce090e12551f859b5b3af5cc5acd967c19f2fdedffcf497fc0c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0112.parquet",
+"size": 93747010,
+"sha256": "2714636e6f7cf9ed2995b790c33f61005b7e592f39234d9c558596feeefb5cd4"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0113.parquet",
+"size": 95093728,
+"sha256": "e366ddac5de37e7cae585103633272371418b511b7992fa397cacde87f64e8a8"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0114.parquet",
+"size": 105222676,
+"sha256": "97439727690c41077bd74133d07c999fd5559c0a6ba46a0ef889a0bdc9736f98"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0115.parquet",
+"size": 104865694,
+"sha256": "1a2370f83227dd8b6623fa95eacde943ff799dec8c3fd447bc3a8a049ccd9c12"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0116.parquet",
+"size": 99128745,
+"sha256": "9e00bab7ddf39c49fe47ec33de12be9e4e2e3dc8f295f9057281902b4e9bb69d"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0117.parquet",
+"size": 103397210,
+"sha256": "fd80820b61eecb54d3deb68695a69a7bc19eed8b4edccff459e20b8da403c901"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0118.parquet",
+"size": 91894399,
+"sha256": "1e813750c9bef0f8787010dacfdf3754cbca84385d6a456adc9172dad984e263"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0119.parquet",
+"size": 101112993,
+"sha256": "4e354c2f0e6ff959f006ce14c8303d9049ce406bfd7f72c30075529115f657de"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0120.parquet",
+"size": 84033874,
+"sha256": "e5b8bc9601c289eb299a65dae2a042823267a7597115d00128dd94b1f8cc20d8"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0121.parquet",
+"size": 104246351,
+"sha256": "de3ca33faeebc505fe5210bb70ec1e503f7cb7bdc963d3cb1f4ecd9e07d4747e"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0122.parquet",
+"size": 99330806,
+"sha256": "1548303da3d4bea6bd7a6ae8e4a73fcd8de542a4eac8bd99099f30231028bc75"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0123.parquet",
+"size": 104398257,
+"sha256": "cf18ef09a6aa94b3667ebf2d691b789f600b89f52abbfc45972391e2b0bc4191"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0124.parquet",
+"size": 97144784,
+"sha256": "f89a01035be66969d57facf47b4413c3825bac2b496961fc6f7aa3866db48689"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0125.parquet",
+"size": 95862587,
+"sha256": "9270854721aa36f32144828a4557b29a251d0038d7823dd130776e57d2b8cc1a"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0126.parquet",
+"size": 99134122,
+"sha256": "3c07862e7004ae7d05d757b939bd69bd2367bcb0a058c19363f5b2e2a11f4655"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0127.parquet",
+"size": 97352114,
+"sha256": "33f3714558ee04e9f0451bc87b049533658a9893dc952f7637da168e3cf30c4a"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0128.parquet",
+"size": 99745736,
+"sha256": "c9090cd046c419e38b29197e537330ad1a5f50d08261740212954d7fd73a9309"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0129.parquet",
+"size": 108020208,
+"sha256": "40ea5112c1932d045908199939c5bbe2181ebba7e4415ecf7e0e8e816e613c60"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0130.parquet",
+"size": 105179910,
+"sha256": "c4dc1db001e559743417087488e1429354b2ac2e9396932a0943be131653cb92"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0131.parquet",
+"size": 99607490,
+"sha256": "53bd8bce8772a01bd6f8ed93e27f421eed1bd230b0ceb2602139602f310c6711"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0132.parquet",
+"size": 96899226,
+"sha256": "e567cb4dfd3378192e08f21e737139f9278ff4c510a1079a8c4e112a11780034"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0133.parquet",
+"size": 100514970,
+"sha256": "d5de16294c06243c807c6a39451775a9d895aa5da98e28152c31a3bcff9e46f3"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0134.parquet",
+"size": 101567967,
+"sha256": "298a6f13d2817a49bfd26a920d0a53d0f60c28eef6cab7f3540144782de3b406"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0135.parquet",
+"size": 105189727,
+"sha256": "066b7e3594f3b3dce32cdd65d6dbd6d6d231173e36e22c8f10205252eb4273fa"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0136.parquet",
+"size": 105692131,
+"sha256": "2165c8ea087693dd610702bd47ed0b62954258d45f8684a7d9ced9b01a0d94c7"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0137.parquet",
+"size": 93845817,
+"sha256": "47992ceee9245715c0caa45ae2d020f3f6d0a293f6279b0168572e0ddf979d3f"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0138.parquet",
+"size": 81515293,
+"sha256": "2b8d04711ccef3ebb614d14a7a4541866de48b44e5af2de29a0cb963bd837e2c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0139.parquet",
+"size": 104007728,
+"sha256": "41dda5dbf8df5e1b090d5635f7b3ef8ba272b4dc9491744a454a2b6adc82c732"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0140.parquet",
+"size": 99626813,
+"sha256": "5ba9fa360e5f9a31bde602395ddfd5186282b783d66692cd96bc5c4ab0d33745"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0141.parquet",
+"size": 94043166,
+"sha256": "85d8882e6965685fa6f64a456f1d24c96d0c0a82fab1517d083c286d23e5c8c5"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0142.parquet",
+"size": 93966890,
+"sha256": "adfe11c2667d7d8c91fe477037478f0f390b05ba1d1c16403b80a3394a624612"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0143.parquet",
+"size": 94790271,
+"sha256": "02b34540a5b5b2a9cfbd86a8fd3f570c3430314a94b3308e9d2be58b15c63f29"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0144.parquet",
+"size": 98153878,
+"sha256": "77a122cf3da069490992ef66a64b077212d4a16b95f717f01570bf85a517ac5c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0145.parquet",
+"size": 98936543,
+"sha256": "5f148fe41ca73fd78fff749a936cb05067816dbaa3bf9c1d6f544155b40ff081"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0146.parquet",
+"size": 99934246,
+"sha256": "a127373612b7356a23db6f36239f1fc66e7bfa80850b89734d71ebe82814b67f"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0147.parquet",
+"size": 101956125,
+"sha256": "438a558fbdca4f47544bc5e3d099cd692124606596f6b40ec1823491378ae923"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0148.parquet",
+"size": 96148721,
+"sha256": "c90f9b37dd62bc0024b3ee65b1f8fd1f9cb9511ffacd645faac83c51fdd92790"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0149.parquet",
+"size": 91830099,
+"sha256": "0ceec9bc450fc34714f1d1b731c8148942203cb861aa84ff5ef04d6da0aa1745"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0150.parquet",
+"size": 104172769,
+"sha256": "9c607bded92d288b7a77a344863fc995f77429b1206e4ef9fa04d10e70491a9c"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0151.parquet",
+"size": 91567436,
+"sha256": "33e1758d168f1cc19af97c029ba7edcd8dc820c32e063d2e94ee1a9854e0d3c9"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0152.parquet",
+"size": 98936330,
+"sha256": "cf52a7449ab8a3af81a8ab6c27dcad777da0114f92441253bd6c70135b2db5eb"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0153.parquet",
+"size": 92362826,
+"sha256": "dc8831c0ac1e65b4fa4f1d6e52fcc6849a5ae8123081d15b4afd198dd6fd112f"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0154.parquet",
+"size": 99787392,
+"sha256": "6d2be93833b626aa472cadcf4c91ced07394953bd88ddb972e34213427ce9049"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0155.parquet",
+"size": 90617566,
+"sha256": "7b8a15b6c49c3c03bed47652d562f7ef92f5a7addb76eed42492a3b60d16fe11"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0156.parquet",
+"size": 99787470,
+"sha256": "248cd22a585e8e1702913e22a8647c72cba9a4e2f5b418337ddac6d7f1e9e130"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0157.parquet",
+"size": 93126090,
+"sha256": "9d52e71f3728bc367c0ee07acc947249b1d6daf2c98489d2da903b44f84429ad"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0158.parquet",
+"size": 106180554,
+"sha256": "319ace6d515ce23829b5395513d03ca34b4990b50d2324f17a69c0c90a0256e7"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0159.parquet",
+"size": 98680570,
+"sha256": "1c3444c80d4eff8d386c3fd3aba9934a8ebfbc00e36f1711b252af07491ba9ee"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0160.parquet",
+"size": 102979433,
+"sha256": "010b4537b840da4c1e4fbfa7d85b9d71db0b75b14082b0e2738871e71a94b443"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0161.parquet",
+"size": 92022271,
+"sha256": "e9e8403615b51247fad40c894c0e8c0e4c34bde4eb189fb274686792e56fbfeb"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0162.parquet",
+"size": 108560987,
+"sha256": "1fbd0589e762eeb50c94f3427a4a8af03ceee4916404653dd966bb0aa6673d61"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0163.parquet",
+"size": 97327499,
+"sha256": "1968a794e69b459927b4356233ba4d30e06b5514f3e6d89d37573700df0536c0"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0164.parquet",
+"size": 103446463,
+"sha256": "20c21f07742e6d12129e156d640bfc0158850064701595576330b76d1d487e35"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0165.parquet",
+"size": 95705175,
+"sha256": "901cfa721de55ba0cb8324538ee86c95406ae643d2118ada406ea0697e26b7bc"
+},
+{
+"path": "mochi-loop-judge-treatment-805ebafc4e-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0166.parquet",
+"size": 85710513,
+"sha256": "82ce4bbd38d2006bbb0d43fe7ee8762c97c38023403164c86deb95b8ab2a720f"
+},
+{
+"path": "mochi-loop-judge-treatment-8cb0f8ec6d-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 16003,
+"sha256": "57c8f6033391ab2a5c00695e4a57c61b0781d6802e51983d0805c6ce7757da86"
+},
+{
+"path": "mochi-loop-judge-treatment-8cb0f8ec6d-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 1689,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-8cb0f8ec6d-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27815,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-8cb0f8ec6d-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-8ed9aa14c1-in-f0e2e612/2026.11.25/attempts/shard-0000.parquet",
+"size": 13851,
+"sha256": "5a9c2f56759301dc4c5b6e92854e3cae1e41bf6879eda61b98b0bddea8a48709"
+},
+{
+"path": "mochi-loop-judge-treatment-8ed9aa14c1-in-f0e2e612/2026.11.25/manifest.json",
+"size": 2272,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-8ed9aa14c1-in-f0e2e612/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26935,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-8ed9aa14c1-in-f0e2e612/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 13797,
+"sha256": "13977995ab2d34cbf1de20be1bb9e165a9c70c8781eb50788326f3c653b2088a"
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 8687288,
+"sha256": "32b8257f94ab5fe73b5dff8e4a004a156d6689b1098ad8770508b74f4e60ba72"
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/manifest.json",
+"size": 93279,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26933,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 26698827,
+"sha256": "d0e1889c69ca2688e80532e9afed3a8f7f98e5be642c1e53defd5bf0b2498260"
+},
+{
+"path": "mochi-loop-judge-treatment-a130deb5c6-in-4225cbff/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 53936772,
+"sha256": "42e924ebd1628865336f37a9758646ad0109f0af1088081b59d304eae6d36921"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/attempts/shard-0000.parquet",
+"size": 13379,
+"sha256": "5f7509ac6327d47cec098edb5bd59f8633bd686c820bb8a065a61f463414026f"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/judge-traces/manifest.json",
+"size": 669,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 37231512,
+"sha256": "64318f1e04719daad6a7561a98b696b059b997f50e939d599ddbb56b54fd2c51"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/judge-traces/shard-0001.parquet",
+"size": 8042619,
+"sha256": "b1f48e0868932e500dff012be7923886bcbbf8ec0f7a06762f3e2d1af28734fd"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/manifest.json",
+"size": 17980,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26933,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 29487535,
+"sha256": "31b3950a23b0a75bce509fd2ba89219d4869ce7249354737b57b94b4be6ddb9a"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 75732044,
+"sha256": "e48009e1bfe1f42b1f70c8503b1937ebc9f08d8fe8500d8b71ed559136e55583"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 81101528,
+"sha256": "11909b09cb448fef0faeead91c96ab0bd764ace36168d5ead35f10ccc6f721b2"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 82084879,
+"sha256": "07d0755c03755611e425f3852103612e292f9261d0fa02db2a60e82f0ce3bf34"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 82485775,
+"sha256": "b3f2b1f0e15bed4567375ee8aa939c5a3c186caf29344aa1f3c13ff8d97bdbb0"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 87612289,
+"sha256": "f9f29e1c63da5bb802aa671cb375d69fa13c491a73c15bfc1f5c33f615194301"
+},
+{
+"path": "mochi-loop-judge-treatment-a7c6509b9a-in-f0e2e612/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 65678063,
+"sha256": "f186f4546c7638a54f5cb5219edbe3b082da8398889c9ccdc0b18bce1c83bf2e"
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14225,
+"sha256": "4e0202f24be3d47bf18d7302b1016227b04e5d99bbcb3ca10752e03a32c50af5"
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 6010333,
+"sha256": "1bf4d7ee85c65f0e31f79e705fe88e7305f6d39e0c39d197fad7b0caff6c86b8"
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 12545,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27848,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 388257,
+"sha256": "e52030417c287375a6b2f7a4112405a657dbeafbac467e0ac1cdbec03e34d7ac"
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 81845471,
+"sha256": "e71f2e9ea7ccd1631a0b4659dabd7ce1175955d7649ed1755baf074451e2d5c2"
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 70056804,
+"sha256": "2e3d909dff7ccac13125c5db9ea78ac3d4c84209b1977f6b4f2de2a02b754ce3"
+},
+{
+"path": "mochi-loop-judge-treatment-a80ee8779f-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 41925366,
+"sha256": "d0d9e53238fec555af479fa0e218660261f8ec828069cd2d0f3f77dadae3683e"
+},
+{
+"path": "mochi-loop-judge-treatment-b17a77d436-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 13784,
+"sha256": "c449b27daa6d962540122bd21f2040daf16a8ee66f864ef427fd880b0e12b60f"
+},
+{
+"path": "mochi-loop-judge-treatment-b17a77d436-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 1689,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b17a77d436-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27848,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b17a77d436-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 13865,
+"sha256": "31b54344e64e2cb2f6f79d7cc71f8b263969d90c49463b7352a28a5ae683cc00"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 8226634,
+"sha256": "88742de9a10fb969b9e6c5e01654517ff3b6052e9d867c088f6608bcd5596c0d"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 14279,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 28027,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 1965939,
+"sha256": "5079dc8aec542c3c46cbfbf0d4127a6a2797a4fc5d9420b97d60bae02ce14173"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 77791192,
+"sha256": "a22530c323d260b2a143fe59ad9d684b77922fcf27220cf3b1721d85711c57c1"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 77113601,
+"sha256": "ac8aefa040f5aabcb5ddc30b3baa332bc490bf8e9929dcec63c1bbf24aa0709c"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 79839092,
+"sha256": "c6a7c66c4d100251a388d3b1de3c4ad6153347941c9ac2a888199f388231094e"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 84755057,
+"sha256": "edf8afe8f4bd509987ea6fadb784565ef943110d344f0aacaf7a81075abd9738"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 81624964,
+"sha256": "2d8e47bdcb644e9fe3c67a216c350914393a7cb7748a2938134393e995393609"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 93205999,
+"sha256": "8a6a946b9bdcea92bb3ee3b5798763b94653881f5ad0e734cebc308e7b22b864"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 85952677,
+"sha256": "42a6d0e584486c945230ba468d7858097d65f812284b7913614f7164132dbd72"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 76723530,
+"sha256": "1bc9bf2d6ff24962745de15e3f72c0b27db9055fe94ffa241fe7aa45e69bac93"
+},
+{
+"path": "mochi-loop-judge-treatment-b7a207393b-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 46698337,
+"sha256": "9c4c16779bac1d1797faedfbfb136f12e7c06db2ba493a87a0269c00427a737a"
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/attempts/shard-0000.parquet",
+"size": 13955,
+"sha256": "899a392d7a907d0e0355c5802f609233acdf05382a3bf6ea7f8b7817eb0db508"
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 10074214,
+"sha256": "88d845fb7ef3d36b8f04c0959585e37cdbc955eaa6a58b55694a9a29d6e036d0"
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/manifest.json",
+"size": 10594,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27197,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 10966352,
+"sha256": "cd5c48daec2a1f8285e03c7af7e8d40c977cc66ced5a1decb958d58438c95975"
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 68081725,
+"sha256": "1db26e363aafe2e0da4d9c4791ea47b9ce08cfc648b6f5b3ada62dddd686b1b6"
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 74186201,
+"sha256": "7579be047287dfa69ef6941b20d293e2b6ce79eac58bad6cdd5c8b7da60454ba"
+},
+{
+"path": "mochi-loop-judge-treatment-b8b7b2190b-in-8a40ab89/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 17272139,
+"sha256": "5ffcc6a41578573f7c284367ab18ee7fc220b1db1baceea2ac1173f5fdd9c7d0"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 14320,
+"sha256": "5995cbf082c18bca25d04f6135521340de942e100c760569f1556a8be7480644"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 13593789,
+"sha256": "08d161161b7b94e7d97c3c8d505cf9fe1c8170466a6c6afa3f0568400e2f6553"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 23814,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 28027,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 4153437,
+"sha256": "b04067c708b083f6c27c382da4592ec6d23b48f2b11ef406707eea2f79a54168"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 68369747,
+"sha256": "579d09162126bb80c88fead0d7a3529af0bba059233bc236544df30a1eeafae0"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 76049143,
+"sha256": "1f9977b965951984f54345d4427191872f63da9e65ec86a5dd401b1fccc8c0d4"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0002.parquet",
+"size": 81315803,
+"sha256": "3642bd0b2f9f3d3fa15d6b838d2b805046e8dc314b3c470ff3a1121907f9b97d"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0003.parquet",
+"size": 83781078,
+"sha256": "a59ec0c843e5c3de9d4c6e4e39e3a756b657f3d91ae1c475b47655ec8dbfc3a5"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0004.parquet",
+"size": 84614618,
+"sha256": "f54ac4653d02902619564a3e38b5a271edddd372d9962b7e863b6e2a595a33ff"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0005.parquet",
+"size": 86802840,
+"sha256": "628aaa389a9e14adce6cbb760a8b8b2f2067af7969af81072527197a379e17b3"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0006.parquet",
+"size": 77557088,
+"sha256": "68453c567351274fc89a830f9adbed5e12b5fc60c9d6ce90e477afc69122db3a"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0007.parquet",
+"size": 75367094,
+"sha256": "7685db14b9cf3e8145e36d453130a6273cbc896b6ab93e82fd7a9a10bb7453f2"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0008.parquet",
+"size": 85395161,
+"sha256": "f09624417737746a461be8cd6e9e7c43d334a93d94a07d97f3a35cdadbd4f8dd"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0009.parquet",
+"size": 90928077,
+"sha256": "4727373b7215a818616b6f7357229e69de1590a5b3a25621c5d7827dc7cfe82c"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0010.parquet",
+"size": 79363889,
+"sha256": "5c57704e45a69d39845efec0b33b506ea36e448e7cff1fa2233ab6bd525b2370"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0011.parquet",
+"size": 90817544,
+"sha256": "6688676a47c5e98af548faf01ca587484bed1dd64341436939966c647017ccd7"
+},
+{
+"path": "mochi-loop-judge-treatment-b9cbdc6034-in-a45fbd4e/2026.11.25/rollout_conversations/shard-0012.parquet",
+"size": 42610872,
+"sha256": "7169b9868991be6b88a743b1382bcef13b3b3d31f49950f563d2864c4d3606bc"
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 15332,
+"sha256": "1a74fceb7a1290a418d907f17baaf253d83b987bf36d700aa544d58a5ee846d8"
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/judge-traces/manifest.json",
+"size": 608,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/judge-traces/shard-0000.parquet",
+"size": 11297604,
+"sha256": "d856b9f3cd563f2c564614a21e0abe3ddb2e7a1ee2b0193dd1802b2436373265"
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/manifest.json",
+"size": 10076,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26981,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/rollout_attempts/shard-0000.parquet",
+"size": 10542739,
+"sha256": "e25b5b80cfd81c4267385862a026077572c28a10f895141428fae8c977204426"
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/rollout_conversations/shard-0000.parquet",
+"size": 68445103,
+"sha256": "274dbbd812f741fb668380f88ec6d78388b38777531606f2428cea2899d1af6d"
+},
+{
+"path": "mochi-loop-judge-treatment-c3a8497cee-in-4225cbff/2026.11.25/rollout_conversations/shard-0001.parquet",
+"size": 48438228,
+"sha256": "ea2749372b49fad210045ebcfec5d0a01d348d5f240b24b551d5b5b4a0fb5615"
+},
+{
+"path": "mochi-loop-judge-treatment-ee146c2993-in-a45fbd4e/2026.11.25/attempts/shard-0000.parquet",
+"size": 13734,
+"sha256": "87af96ad2d29f886c20a1a70a57c2175972e53904d8166516a1abd0463d231a6"
+},
+{
+"path": "mochi-loop-judge-treatment-ee146c2993-in-a45fbd4e/2026.11.25/manifest.json",
+"size": 2042,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-ee146c2993-in-a45fbd4e/2026.11.25/provenance/resolved-launch.yaml",
+"size": 27848,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-ee146c2993-in-a45fbd4e/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-f94519db18-in-4225cbff/2026.11.25/attempts/shard-0000.parquet",
+"size": 13851,
+"sha256": "a1f370440f668b288e62f5f6dd20745d6b8aa98db9cdac44fe0085bc0caf1a08"
+},
+{
+"path": "mochi-loop-judge-treatment-f94519db18-in-4225cbff/2026.11.25/manifest.json",
+"size": 2272,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-f94519db18-in-4225cbff/2026.11.25/provenance/resolved-launch.yaml",
+"size": 26933,
+"sha256": null
+},
+{
+"path": "mochi-loop-judge-treatment-f94519db18-in-4225cbff/2026.11.25/provenance/run_inputs.json",
+"size": 354,
+"sha256": null
+}
+]
+}

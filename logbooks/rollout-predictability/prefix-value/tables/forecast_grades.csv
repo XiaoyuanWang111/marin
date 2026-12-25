@@ -1,0 +1,19 @@
+id,quantity,forecast,measured,n_pairs,n_tasks,point_held,event,event_occurred,note
+P2-a,polaris-53k completed f=0.5,"0.54 [0.50, 0.59]","0.511 [0.486, 0.537]",3969,324,True,,,
+P2-a,above chance,above chance 45%,"0.511 [0.486, 0.537]",,,,above chance 45%,False,
+P2-b,polaris-53k completed f=0.9,"0.58 [0.52, 0.65]","0.525 [0.497, 0.555]",3969,324,True,,,
+P2-b,above chance,above chance 70%,"0.525 [0.497, 0.555]",,,,above chance 70%,False,
+P2-c,reasoning_gym completed f=0.5,"0.57 [0.51, 0.64]","0.620 [0.596, 0.644]",5410,407,True,,,
+P2-c,reasoning_gym completed f=0.9,"0.63 [0.55, 0.72]","0.630 [0.605, 0.656]",5439,407,True,,,
+P2-c,above chance at f=0.5,above chance at 0.5: 65%,"0.620 [0.596, 0.644]",,,,above chance at 0.5: 65%,True,
+P2-d,agentic pooled completed f=0.5,"0.60 [0.54, 0.67]","0.521 [0.510, 0.532]",19230,1249,False,,,
+P2-d,above chance,above chance 85%,"0.521 [0.510, 0.532]",,,,above chance 85%,True,
+P2-e,all families not completed f=0.5,"0.72 [0.62, 0.82]","0.732 [0.717, 0.746]",19175,1171,True,,,
+P2-e,K1 alone within 0.04 of the best,K1 alone within 0.04 of the best: 60%,"best 0.732, K1 0.716, difference +0.016",,,,K1 alone within 0.04 of the best: 60%,True,
+P2-f,"no fall of 0.02 or more between successive f, every family with >= 1,000 completed pairs",80%,"contrastive_solver (6465 pairs): 0.516, 0.511, 0.507, 0.510, 0.486; falls 0.75->0.9 -0.024 | nemotron-terminal-pivot (5398 pairs): 0.478, 0.516, 0.560, 0.562, 0.566 | polaris-53k (3969 pairs): 0.501, 0.505, 0.511, 0.501, 0.525 | reasoning_gym (5448 pairs): 0.580, 0.609, 0.620, 0.632, 0.630 | swe-rebench-v2-1-repaired (2684 pairs): 0.505, 0.476, 0.499, 0.485, 0.493; falls 0.1->0.25 -0.029 | tasktrove-curriculum_easy (2050 pairs): 0.524, 0.488, 0.507, 0.527, 0.499; falls 0.1->0.25 -0.035; 0.75->0.9 -0.028 | tasktrove-dcagent-curriculum-easy (2384 pairs): 0.510, 0.512, 0.518, 0.513, 0.496",,,,80%,False,
+P2-g,K4 gain,+0.03 to +0.10; more than +0.02: 65%,not run (K4 was not fitted),,,,,,not run
+P2-h,polaris-53k f=0.5 within-group variance explained < 5% (stratum all),70%,"0.05% [0.00%, 0.38%]",,,,70%,True,"3566 attempts, 513 groups"
+P2-i,"polaris-53k completed: share of pairs where the passing attempt is shorter (ties half), all completed pairs","0.60 [0.52, 0.68]","0.458 [0.421, 0.496]",3969,,False,,,
+P2-j,polaris-53k completed f=0.9: length-matched accuracy lower by less than 0.03,60%,"all pairs 0.525, matched 0.510 [0.471, 0.550] (1135 pairs), drop +0.015",,,,60%,True,
+P2-k,polaris-53k f=0.9 completed: within-group variance explained,"3% [0%, 8%]","0.08% [0.00%, 0.59%]",,,True,,,"3480 attempts, 499 groups"
+P2-k,POOLED agentic f=0.9 completed: within-group variance explained,"8% [2%, 18%]","0.03% [0.00%, 0.14%]",,,False,,,"16302 attempts, 2518 groups"
