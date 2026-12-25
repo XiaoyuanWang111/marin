@@ -1,0 +1,31 @@
+source_row,polaris_key,ultradata_key,verdict,polaris_key_other_version,note
+237,216,252,polaris_wrong,False,"the overlap of a congruent square centred on a corner is a quarter, 36: 144 + 144 - 36 = 252"
+1152,126,0,statement_defective,False,"A to C is 11 unit steps, so no 12-step path exists (0); the shortest paths through B number 21 * 6 = 126"
+2161,2025,2017,statement_defective,False,"b = 0 makes ab = 0 a perfect square and a = 2017 prime; with b nonzero the answer is 2025 (a = 45^2, b = 44^2)"
+3001,1/36,\frac{5}{144},polaris_wrong,False,"the roots 5, 1/2, 3/4, 3/5 and -1/5 are distinct, and there are 144 candidates: 5/144"
+3598,1720,14227,polaris_wrong,False,the conic through the four points with an asymptote of slope 20/17 has the other slope -141/127: 14227 (recomputed here with sympy)
+4491,720,120,ultradata_wrong,False,initials are ordered: 10 * 9 * 8 = 720; UltraData's 120 counts unordered sets
+4510,12,13,polaris_wrong,False,distances from B to AC run from 420/29 to 20 and to 21: 6 + 7 = 13 integer lengths (AMC answer 13)
+13889,2/3,\dfrac{35}{54},polaris_wrong,False,"of 648 three-digit numbers with distinct digits, 228 are multiples of 3: 420/648 = 35/54"
+14456,0.16,0.19,polaris_wrong,False,"the lines cross at (1, 6): the region between them under p has area 3 of 16, 0.19; 0.16 subtracts the whole area under q"
+14681,242,2178,statement_defective,False,"'each having 10 Chinese, 9 math and 8 English books' gives 2178; the usual one-subject-per-shelf reading gives 242"
+14865,10,4,polaris_wrong,False,"equal raspberries force t1 = 3 t2; the bear eats 9 parts of pies to Masha's 1, so Masha eats 4 of 40"
+16590,15,Yes,polaris_wrong,True,"the question asks whether it can be done in under 20 minutes: yes, in 15; Polaris keys the time"
+17022,16,9,polaris_wrong,False,the king's-graph independent domination number of 8 x 8 is 9 (each mark covers a 3 x 3 block)
+17764,\frac{13}{2550},\frac{1}{204},polaris_wrong,False,"650 favourable ordered deals of 132,600 = 1/204; 13/2550 multiplies 13/52, 13/51 and 4/50 and ignores the kings of clubs and hearts"
+18220,281216000,-281216000,statement_defective,False,"false premise: Alpha issues 175,760,000 plates and Beta 456,976,000, so Alpha issues fewer; Polaris keys the size of the gap, UltraData the signed difference"
+20074,588,441,statement_defective,False,"the figure is missing; three 7 x 21 rectangles side by side make 21 x 21 = 441, and 588 needs a figure the text does not give"
+20195,13,26,polaris_wrong,True,"removing whole sheets forces 26 pages (19 to 44); 13 is the number of sheets, or one of three answers (13, 25, 26) if any run of pages may go"
+20371,26,49,polaris_wrong,False,only the heart must be even: 48 * 1 gives 49; 26 requires both factors even
+23101,25,15,polaris_wrong,False,"no triangle and no quadrilateral on 10 points allows 15 segments (Petersen graph); 25 is the triangle-free bound K(5,5), which has 4-cycles"
+24380,125,0,polaris_wrong,True,(sin t + i cos t)^n = i^n e^(-int) never equals i e^(-2int) for n >= 1: 0; 125 answers the original with sin(nt) + i cos(nt)
+24591,761,763,polaris_wrong,False,"Vasya eats 142 (9, 16, ..., 996), Petya 95 of the remaining 858: 763 remain"
+25529,10,11,polaris_wrong,False,"10 covered components at most (11 strips stacked on one, (21 - c) * L >= 1000 with L < 100), so 11 uncovered sections, and 11 is reached"
+26719,30,\frac{15(\sqrt{3}+\sqrt{11})}{2},statement_defective,False,'30 degrees north of east' gives 15(sqrt(3) + sqrt(11))/2; the bearing N30E (Chinese 'north by east 30') gives 30
+26738,\frac{11}{28},\frac{3}{7},polaris_wrong,False,"12 of the 28 pairs with a + b <= 8 contain a 2, counting (1, 1, 2): 3/7; 11/28 misses the third toss"
+27453,\frac{1}{8},2,polaris_wrong,True,"as written the sum runs over i <= j, so one nonzero variable forces c >= 2 and c = 2 suffices; 1/8 answers the original i < j (IMO 1999)"
+29412,3/4,\frac{5}{6},statement_defective,False,reading 'ab <= xy' as two-digit numbers gives 5/6; reading it as products a*b <= x*y gives Polaris's 3/4
+29704,15,8,polaris_wrong,False,"both monsters first rest together at hour 8 (A rests in [2,3) mod 3, B in [3,5) mod 5); 15 is the common period"
+30997,2020,\frac{8081}{4},polaris_wrong,False,"f(x) + f(2 - x) = 1, so 2019 pairs plus f(1) = 1/2 and f(2) = 3/4: 8081/4"
+32984,397,37,polaris_wrong,False,"every prime from 37 up is read alone, the largest unread first, and all smaller pages go earlier, so 37 is read last; 397 is read third"
+49319,18,33,polaris_wrong,False,33 over the whole day (17 from noon to midnight); 18 fits neither reading
